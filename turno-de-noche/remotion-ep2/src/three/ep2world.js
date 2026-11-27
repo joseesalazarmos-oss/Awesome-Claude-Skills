@@ -312,11 +312,11 @@ export function createWorld(W, H) {
         else if (t < 23) setCam(V(.08, 2.02, .62).add(handheld(t, .25)), V(0, 2.3, .02), 32);
         else setCam(V(.3, 1.58, .22).add(handheld(t, .5)), V(.05, 1.52, .95), 34);
       } else if (t < 36) {
-        const z = lerp(.95, -2.7, eio(p(t, 28.4, 34.8))); const moving = t > 28.4 && t < 34.8;
-        T.position.set(.1, 0, z); T.rotation.y = PI; walkPose(T, t, moving);
+        const z = lerp(.75, -2.7, eio(p(t, 27.6, 34.8))); const moving = t > 27.6 && t < 34.8;
+        T.position.set(-.2, 0, z); T.rotation.y = PI; walkPose(T, t, moving);
         const aim = t < 30.5 ? V(-1.6, .85, -3.2) : t < 33 ? vlerp(V(-1.6, .85, -3.2), V(1.7, .9, -3.1), eio(p(t, 30.5, 32.5))) : vlerp(V(1.7, .9, -3.1), V(-1.5, .9, -6.5), eio(p(t, 33, 35.5)));
         flash.aim(T, aim, 1);
-        setCam(V(.32, 1.72, 1.36).add(handheld(t, .6)), V(-.1, 1.05, -4.5), 44);
+        setCam(V(.58, 1.9, 1.42).add(handheld(t, .6)), V(-.1, .95, -4.5), 46);
       } else if (t < 39) {
         T.position.set(-2.5, 0, -3.95); T.rotation.y = -PI / 2; walkPose(T, t, false, 1.2);
         flash.aim(T, V(-4.98, 1.5, -4.3), 1, 80);
