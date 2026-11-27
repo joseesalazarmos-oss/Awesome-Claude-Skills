@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo de motion</title>
+<style>
+  :root {
+    --dur-instant: 100ms; --dur-fast: 180ms; --dur-base: 260ms;
+    --dur-slow: 400ms; --dur-expressive: 700ms;
+    --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    --ease-in: cubic-bezier(0.55, 0, 1, 0.45);
+    --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+    --shift-sm: 8px; --shift-md: 16px; --shift-lg: 32px;
+
+    --bg: #f6f5f2; --fg: #1b1b1f; --muted: #6b6b76; --surface: #ffffff; --accent: #4b5bdc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #121216; --fg: #ececf1; --muted: #9a9aa6; --surface: #1d1d23; --accent: #8a96ff; }
+  }
+  :root[data-theme="dark"] { --bg: #121216; --fg: #ececf1; --muted: #9a9aa6; --surface: #1d1d23; --accent: #8a96ff; }
+
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; background: var(--bg); color: var(--fg);
+         font: 16px/1.5 system-ui, sans-serif; display: grid; place-items: center; padding: 16px; }
+  .stage { width: min(640px, 100%); }
+  .controls { display: flex; gap: 8px; margin-top: 24px; }
+  button { font: inherit; padding: 8px 16px; border-radius: 8px; border: 0; cursor: pointer;
+           background: var(--accent); color: #fff;
+           transition: transform var(--dur-instant) var(--ease-out); }
+  button:active { transform: scale(0.97); }
+
+  /* ====== Animación de ejemplo: reemplázala ====== */
+  @keyframes enter { from { opacity: 0; transform: translateY(var(--shift-md)); } }
+  .card { background: var(--surface); border-radius: 12px; padding: 20px; margin-bottom: 12px;
+          animation: enter var(--dur-base) var(--ease-out) both;
+          animation-delay: calc(var(--i, 0) * 60ms); }
+  .card p { margin: 0; color: var(--muted); }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important;
+                             transition-duration: 0.01ms !important; }
+  }
+</style>
+</head>
+<body>
+  <main class="stage">
+    <div id="scene">
+      <div class="card" style="--i:0"><strong>Primero</strong><p>Entra con fade + slide.</p></div>
+      <div class="card" style="--i:1"><strong>Segundo</strong><p>60 ms después.</p></div>
+      <div class="card" style="--i:2"><strong>Tercero</strong><p>Y así sucesivamente.</p></div>
+    </div>
+    <div class="controls">
+      <button id="replay" type="button">Repetir</button>
+    </div>
+  </main>
+<script>
+  // Repite la animación re-insertando la escena (reinicia los @keyframes).
+  document.getElementById('replay').addEventListener('click', () => {
+    const scene = document.getElementById('scene');
+    scene.replaceWith(scene.cloneNode(true));
+  });
+</script>
+</body>
+</html>
