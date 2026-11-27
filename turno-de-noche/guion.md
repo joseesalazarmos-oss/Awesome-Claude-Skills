@@ -34,3 +34,31 @@
 | 0:36–0:46 | **Fotocopiadora.** Se enciende sola: luz verde, barrido de escaneo. Sale una hoja. | Tomás la recoge. Primer plano: es una foto de él, de espaldas, en ese pasillo. Hora impresa: **3:13 AM**. | Zumbido de la copiadora. Golpe musical. |
 | 0:46–0:54 | **Pasillo, plano largo.** | La linterna parpadea. Al fondo, La Inquilina, alta, ojos blancos. Los fluorescentes se apagan uno a uno hacia Tomás. | Clac… clac… clac… cada vez más rápido. |
 | 0:54–1:00 | **Negro.** | Solo se oye la radio de Tomás. | Radio (voz de mujer, susurro): *"Tomás… tu turno acaba de empezar."* Cartel: **Continuará — Ep. 2: La planta que no existe** |
+
+---
+
+## EPISODIO 2 — "La planta que no existe" (guion técnico, 60 s)
+
+| Tiempo | Plano | Acción | Sonido / texto |
+|---|---|---|---|
+| 0:00–0:05 | **Negro con estática.** | Destellos de la CAM 13 del episodio anterior. | Interferencias. Título: **TURNO DE NOCHE · Episodio 2 · La planta que no existe** |
+| 0:05–0:10 | **Cabina, cenital sobre el escritorio.** | Tomás despliega los planos azules de la Torre Ábaco bajo la lámpara y recorre las plantas con el dedo: 1, 2, 3… 12. | Papel que cruje, zumbido de la lámpara. |
+| 0:10–0:15 | **Cabina, plano medio.** | Tomás levanta la vista de los planos, serio. | Tomás: *"Doce plantas. Siempre han sido doce."* |
+| 0:15–0:19 | **Ascensor, interior.** | Tomás entra, linterna en mano, y pulsa el 12. Las puertas se cierran. | Motor del ascensor, música de ascensor. |
+| 0:19–0:23 | **Primer plano del panel.** | Sobre el 12 se enciende solo un botón que no estaba: **13**. El indicador sube: 11… 12… 13. | Zumbido eléctrico. |
+| 0:23–0:27 | **Ascensor, plano medio de Tomás.** | La luz parpadea. Tomás mira el botón. Suena el "ding" y las puertas empiezan a abrirse. | Tomás: *"Yo no he pulsado eso…"* · Ding. |
+| 0:27–0:36 | **Planta 13, desde el ascensor.** | Una oficina de los 80 congelada en el tiempo: escritorios con polvo, monitores de tubo, máquina de escribir, teléfono de disco. El polvo flota en el haz de la linterna. Tomás sale. | Silencio pesado, pasos sobre moqueta. |
+| 0:36–0:39 | **Inserto: calendario.** | Un calendario de **OCTUBRE 1987** con el día 13 rodeado en rojo. | Tono grave. |
+| 0:39–0:42 | **Teléfono de disco.** | El teléfono suena una vez y calla. Tomás se gira de golpe. | Un timbrazo seco. |
+| 0:42–0:46 | **Reloj de fichar en la pared.** | El reloj de fichar golpea solo, ¡KA-CHUNK!, y una tarjeta asoma brillando. | Golpe metálico. |
+| 0:46–0:52 | **Inserto: la tarjeta en las manos de Tomás.** | Tarjeta de fichar: *TORRE ÁBACO · PLANTA 13 · TOMÁS MÉNDEZ*. El último sello: **ENTRADA 28 NOV 03:13**, que es mañana. | Tomás (susurro): *"Eso… es mañana."* |
+| 0:52–0:56 | **Planta 13, Tomás de frente.** | Tomás mira la tarjeta. Detrás de él, al otro lado del cristal esmerilado de una puerta, pasa despacio la silueta de La Inquilina. Él no la ve. | Respiración, un susurro casi inaudible. |
+| 0:56–1:00 | **Negro.** | — | Cartel: **Continuará… · Episodio 3: Horas extra** |
+
+**Diálogos (para voces)**
+
+| Tiempo | Personaje | Texto |
+|---|---|---|
+| 0:10.6 | Tomás | Doce plantas. Siempre han sido doce. |
+| 0:23.6 | Tomás | Yo no he pulsado eso… |
+| 0:49.4 | Tomás | Eso… es mañana. |
