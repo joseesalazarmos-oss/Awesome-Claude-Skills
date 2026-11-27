@@ -144,7 +144,7 @@ export function createWorld(W, H) {
     return s;
   }
   const d1 = desk(-2, -3), d2 = desk(2, -3), d3 = desk(-2, -6.5), d4 = desk(2, -6.5), d5 = desk(-2, -9.0, 0);
-  crt(d1, -.15, -.15); crt(d2, .2, -.15); crt(d4, -.1, -.15); crt(d5, .1, -.15);
+  const crtScreens = [crt(d1, -.15, -.15), crt(d2, .2, -.15), crt(d4, -.1, -.15), crt(d5, .1, -.15)];
   // máquina de escribir
   { const g = new THREE.Group(); g.position.set(-.1, .77, 0); d3.add(g);
     mesh(new RoundedBoxGeometry(.42, .12, .32, 3, .03), M(0x2c3e33, .45, .2), [0, .06, 0], null, g);
@@ -366,5 +366,5 @@ export function createWorld(W, H) {
     const k = p(t, 46, 52);
     setCam(V(60 + Math.sin(t * 37) * .001, 1.2, .46 - k * .1), V(60, 1.19, 0), 34);
   }
-  return { root, camera, update, parts: { T, flash, sets, booth, office, doorL, doorR, elLight, elPanel, dust, fill, faceFill, monTex, monMeshes, desks: { d1, d2, d3, d4, d5 }, paintGlass, cardOnChest, officeAmb, glowCard, cardMat, popCard, pointer, boothChair, resetPose, sitPose, setCam } };
+  return { root, camera, update, parts: { T, flash, sets, booth, office, doorL, doorR, elLight, elPanel, dust, fill, faceFill, monTex, monMeshes, desks: { d1, d2, d3, d4, d5 }, paintGlass, cardOnChest, officeAmb, glowCard, cardMat, popCard, pointer, boothChair, resetPose, sitPose, setCam, crtScreens, buttons, b13Glow } };
 }

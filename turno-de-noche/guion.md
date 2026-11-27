@@ -88,3 +88,30 @@
 | 0:34.6 | Tomás | ¿Elena…? |
 | 0:36.2 | La Inquilina | Gracias por quedarte, Tomás. |
 | 0:51.4 | Tomás | Ese… soy yo. |
+
+---
+
+## EPISODIO 4 — "El relevo" (guion técnico, 60 s)
+
+| Tiempo | Plano | Acción | Sonido / texto |
+|---|---|---|---|
+| 0:00–0:05 | **Negro con estática.** | Destello del doble de Tomás girando la cabeza (ep. 3). | Interferencias. Título: **TURNO DE NOCHE · Episodio 4 · El relevo** |
+| 0:05–0:14 | **Planta 13.** | Tomás cruza la oficina hacia el fondo. Una lámpara de escritorio se enciende sola sobre un libro grueso de tapas verdes. Él lo abre. | Pasos, clic de la lámpara. |
+| 0:14–0:24 | **Inserto: el libro.** | *LIBRO DE RELEVOS · PLANTA 13*. Vigilantes desde 1979, cada uno relevado por el siguiente. La última línea: *13-10-1987 · ELENA RUIZ · RELEVO: ______*. La tinta empieza a escribir sola: **TOMÁS MÉNDEZ**. | Tomás: *"Libro de relevos… planta trece."* · La Inquilina (susurro): *"Treinta y siete años… esperando a mi relevo."* · Rasgueo de pluma. |
+| 0:24–0:34 | **Planta 13, contraplano.** | Tomás se gira. La Inquilina, Elena, está de pie a dos metros, quieta y triste. Levanta la mano hacia él. | La Inquilina: *"Te he elegido a ti, Tomás."* |
+| 0:34–0:44 | **Ascensor y salida.** | Tomás corre al ascensor: aporrea el botón y las puertas no se abren. Corre a la puerta de SALIDA: el pomo no cede. | Tomás: *"¡Abre! ¡Abre!"* · Golpes, pomo. |
+| 0:44–0:52 | **Relojes.** | El reloj de pared marca las 3:13 y el segundero tiembla sin avanzar. El reloj de fichar, también 3:13. Tomás, sin aliento. | Tic… tic… atascado. Tomás: *"Son las tres y trece… otra vez."* |
+| 0:52–0:56 | **Planta 13, plano general cenital.** | Todos los monitores de tubo se encienden a la vez con **03:13** en verde. Tomás, pequeño en el centro. Detrás, Elena. | Zumbido eléctrico creciente. |
+| 0:56–1:00 | **Negro.** | — | Cartel: **Continuará… · Episodio 5: Fin de turno** |
+
+**Diálogos (para voces)**
+
+| Tiempo | Personaje | Texto |
+|---|---|---|
+| 0:16.0 | Tomás | Libro de relevos… planta trece. |
+| 0:19.8 | La Inquilina | Treinta y siete años… esperando a mi relevo. |
+| 0:28.6 | La Inquilina | Te he elegido a ti, Tomás. |
+| 0:39.2 | Tomás | ¡Abre! ¡Abre! |
+| 0:49.4 | Tomás | Son las tres y trece… otra vez. |
+
+**Versión vertical (9:16):** reencuadre automático con Picsart que sigue a los personajes, para TikTok, Reels y Shorts.
