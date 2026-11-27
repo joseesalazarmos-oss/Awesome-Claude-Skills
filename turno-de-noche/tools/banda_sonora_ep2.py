@@ -75,7 +75,7 @@ duck = np.convolve(duck, np.ones(int(.12 * SR)) / int(.12 * SR), 'same')
 mix = np.tanh(out * 1.2) * duck + voice
 mix /= np.abs(mix).max() * 1.08
 st = np.stack([mix, np.roll(mix, 80)], 1)
-dst = os.path.join(BASE, 'remotion-ep2', 'public', 'ep2.wav')
+dst = os.path.join(BASE, 'remotion', 'public', 'ep2.wav')
 with wave.open(dst, 'wb') as w:
     w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((st * 32767).astype(np.int16).tobytes())
 print('ok', dst)

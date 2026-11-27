@@ -4,7 +4,7 @@ import { THREE, RoundedBoxGeometry, V, clamp, lerp, p, eo, eio, pulse, hash, vle
 
 const PI = Math.PI;
 
-function resetPose(T) {
+export function resetPose(T) {
   const u = T.userData;
   T.position.set(0, 0, 0); T.rotation.set(0, 0, 0);
   u.legs.forEach(l => { l.rotation.set(0, 0, 0); l.userData.knee.rotation.set(0, 0, 0); });
@@ -12,7 +12,7 @@ function resetPose(T) {
   u.arms.forEach((a, i) => { const s = i ? 1 : -1; a.g.rotation.set(0, 0, s * .12); a.el.rotation.set(-.15, 0, 0); });
   u.head.rotation.set(0, 0, 0); u.fl.visible = true; u.th.visible = false;
 }
-function sitPose(T) {
+export function sitPose(T) {
   T.userData.legs.forEach(l => { l.rotation.x = -1.5; l.rotation.z = l.position.x > 0 ? -.12 : .12; l.userData.knee.rotation.x = 1.5; });
 }
 
@@ -35,11 +35,12 @@ export function createWorld(W, H) {
   mesh(new THREE.PlaneGeometry(5, 5), M(0x2a221c, .9), [0, 3, 0], null, booth).rotation.x = PI / 2;
   mesh(new RoundedBoxGeometry(.95, .07, 3.2, 3, .02), M(0xffffff, .45, 0, { map: wood }), [-1.95, .78, 0], null, booth);
   for (const z of [-1.5, 1.5]) mesh(new RoundedBoxGeometry(.85, .74, .06, 2, .02), M(0x3a2a20, .6), [-1.95, .38, z], null, booth);
+  const monTex = [], monMeshes = [];
   ['CAM 01 · LOBBY', 'CAM 04 · PARKING', 'CAM 07 · ASCENSOR', 'CAM 13 · ???'].forEach((lab, i) => {
     const tx = ctex(512, 300, (x, w, h) => { x.fillStyle = '#0b1c24'; x.fillRect(0, 0, w, h); x.strokeStyle = 'rgba(140,230,235,.5)'; x.lineWidth = 2; x.strokeRect(w * .25, h * .3, w * .5, h * .4); for (let yy = 0; yy < h; yy += 4) { x.fillStyle = 'rgba(0,0,0,.22)'; x.fillRect(0, yy, w, 2); } x.globalAlpha = .15; x.drawImage(grains[i], 0, 0, w, h); x.globalAlpha = 1; x.font = `bold 22px ${MONO}`; x.fillStyle = i === 3 ? '#ff6a5a' : '#bfe'; x.fillText(lab, 14, 30); });
     const col = i % 2, row = Math.floor(i / 2), zc = col ? -.52 : .52, yc = row ? 1.36 : 2.02;
     mesh(new RoundedBoxGeometry(.12, .64, 1.0, 3, .03), M(0x141418, .35, .3), [-2.4, yc, zc], null, booth);
-    mesh(new THREE.PlaneGeometry(.94, .56), new THREE.MeshBasicMaterial({ map: tx, toneMapped: false, color: 0x9a9a9a }), [-2.335, yc, zc], null, booth, false).rotation.y = PI / 2;
+    const mm = mesh(new THREE.PlaneGeometry(.94, .56), new THREE.MeshBasicMaterial({ map: tx, toneMapped: false, color: 0x9a9a9a }), [-2.335, yc, zc], null, booth, false); mm.rotation.y = PI / 2; monTex.push(tx); monMeshes.push(mm);
   });
   booth.add((() => { const l = new THREE.PointLight(0x7ab8ff, 4, 5, 2); l.position.set(-1.7, 1.7, 0); return l; })());
   const lamp = new THREE.Group(); lamp.position.set(-2.05, .815, -1.05); booth.add(lamp);
@@ -365,5 +366,5 @@ export function createWorld(W, H) {
     const k = p(t, 46, 52);
     setCam(V(60 + Math.sin(t * 37) * .001, 1.2, .46 - k * .1), V(60, 1.19, 0), 34);
   }
-  return { root, camera, update };
+  return { root, camera, update, parts: { T, flash, sets, booth, office, doorL, doorR, elLight, elPanel, dust, fill, faceFill, monTex, monMeshes, desks: { d1, d2, d3, d4, d5 }, paintGlass, cardOnChest, officeAmb, glowCard, cardMat, popCard, pointer, boothChair, resetPose, sitPose, setCam } };
 }

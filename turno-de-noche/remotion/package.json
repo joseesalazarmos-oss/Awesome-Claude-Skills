@@ -4,7 +4,8 @@
   "version": "1.0.0",
   "scripts": {
     "studio": "remotion studio",
-    "render": "remotion render src/index.ts Ep2 out/turno-de-noche-ep2.mp4 --gl=swiftshader --concurrency=2"
+    "render": "remotion render src/index.ts Ep2 out/turno-de-noche-ep2.mp4 --gl=swiftshader --concurrency=2",
+    "render:ep3": "remotion render src/index.ts Ep3 out/turno-de-noche-ep3.mp4 --gl=swiftshader --concurrency=2"
   },
   "dependencies": {
     "@react-three/fiber": "9.3.0",

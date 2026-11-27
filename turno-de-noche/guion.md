@@ -62,3 +62,29 @@
 | 0:10.6 | Tomás | Doce plantas. Siempre han sido doce. |
 | 0:23.6 | Tomás | Yo no he pulsado eso… |
 | 0:49.4 | Tomás | Eso… es mañana. |
+
+---
+
+## EPISODIO 3 — "Horas extra" (guion técnico, 60 s)
+
+| Tiempo | Plano | Acción | Sonido / texto |
+|---|---|---|---|
+| 0:00–0:05 | **Negro con estática.** | Destellos de la tarjeta de fichar del episodio anterior. | Interferencias. Título: **TURNO DE NOCHE · Episodio 3 · Horas extra** |
+| 0:05–0:14 | **Archivo de la planta 13.** | Estanterías metálicas con cajas polvorientas. La linterna de Tomás recorre las etiquetas por años, 1985, 1986… **PERSONAL 1987**. Saca una carpeta. | Polvo, metal, pasos. |
+| 0:14–0:22 | **Inserto: el expediente.** | Ficha de personal con foto en blanco y negro: **ELENA RUIZ**, auxiliar administrativa, *turno de noche*. Cae un sello rojo: **DESAPARECIDA · 13-10-1987**. | Tomás (leyendo): *"Elena Ruiz… Turno de noche… Mil novecientos ochenta y siete."* · Golpe del sello. |
+| 0:22–0:30 | **Cabina de vigilancia.** | Sobre el escritorio humea una taza de café recién hecho y hay una nota: *"Para el turno de noche. — E."*. Tomás la mira, desconcertado. | Tomás: *"Yo no he hecho café…"* |
+| 0:30–0:38 | **Pasillo, oscuridad.** | Esta vez los fluorescentes se **encienden** uno a uno por delante de Tomás, como si alguien le abriera el camino. Se detiene. | Tomás (susurro): *"¿Elena…?"* · La Inquilina (susurro, muy cerca): *"Gracias por quedarte, Tomás."* · Las luces se apagan de golpe. |
+| 0:38–0:42 | **Cabina, monitores.** | Tomás vuelve a su silla. La CAM 13 parpadea y se enciende sola. | Zumbido, estática. |
+| 0:42–0:50 | **Pantalla completa: CAM 13.** | En la oficina de 1987, un vigilante está sentado de espaldas en un escritorio. Gira la cabeza despacio, demasiado, hacia la cámara. Es **Tomás**, con los ojos blancos. | Crujido, tono agudo, estática. |
+| 0:50–0:55 | **Primer plano de Tomás.** | Pálido, iluminado por el monitor. | Tomás: *"Ese… soy yo."* |
+| 0:55–1:00 | **Negro.** | — | Cartel: **Continuará… · Episodio 4: El relevo** |
+
+**Diálogos (para voces)**
+
+| Tiempo | Personaje | Texto |
+|---|---|---|
+| 0:16.0 | Tomás | Elena Ruiz… Turno de noche… Mil novecientos ochenta y siete. |
+| 0:25.4 | Tomás | Yo no he hecho café… |
+| 0:34.6 | Tomás | ¿Elena…? |
+| 0:36.2 | La Inquilina | Gracias por quedarte, Tomás. |
+| 0:51.4 | Tomás | Ese… soy yo. |
