@@ -1,0 +1,509 @@
+[
+{
+"line": 0,
+"start": 0.4,
+"end": 1.872,
+"words": [
+{
+"w": "Si",
+"t": 0.4,
+"hl": false
+},
+{
+"w": "notas",
+"t": 0.603,
+"hl": false
+},
+{
+"w": "que",
+"t": 0.958,
+"hl": false
+},
+{
+"w": "tu",
+"t": 1.212,
+"hl": false
+},
+{
+"w": "reflejo",
+"t": 1.415,
+"hl": false
+}
+]
+},
+{
+"line": 0,
+"start": 1.872,
+"end": 3.546,
+"words": [
+{
+"w": "tarda",
+"t": 1.872,
+"hl": false
+},
+{
+"w": "medio",
+"t": 2.227,
+"hl": true
+},
+{
+"w": "segundo",
+"t": 2.582,
+"hl": true
+},
+{
+"w": "más",
+"t": 3.039,
+"hl": false
+},
+{
+"w": "que",
+"t": 3.293,
+"hl": false
+}
+]
+},
+{
+"line": 0,
+"start": 3.546,
+"end": 5.052,
+"words": [
+{
+"w": "tú",
+"t": 3.546,
+"hl": false
+},
+{
+"w": "en",
+"t": 3.749,
+"hl": false
+},
+{
+"w": "moverse…",
+"t": 3.952,
+"hl": false
+}
+]
+},
+{
+"line": 0,
+"start": 5.18,
+"end": 7.01,
+"words": [
+{
+"w": "no",
+"t": 5.18,
+"hl": false
+},
+{
+"w": "lo",
+"t": 5.355,
+"hl": false
+},
+{
+"w": "mires",
+"t": 5.529,
+"hl": false
+},
+{
+"w": "a",
+"t": 5.835,
+"hl": false
+},
+{
+"w": "los",
+"t": 5.966,
+"hl": false
+},
+{
+"w": "ojos.",
+"t": 6.184,
+"hl": true
+}
+]
+},
+{
+"line": 0,
+"start": 7.01,
+"end": 8.035,
+"words": [
+{
+"w": "Sal",
+"t": 7.01,
+"hl": false
+},
+{
+"w": "de",
+"t": 7.215,
+"hl": false
+},
+{
+"w": "la",
+"t": 7.379,
+"hl": false
+},
+{
+"w": "habitación",
+"t": 7.543,
+"hl": false
+}
+]
+},
+{
+"line": 0,
+"start": 8.035,
+"end": 9.79,
+"words": [
+{
+"w": "sin",
+"t": 8.035,
+"hl": false
+},
+{
+"w": "darle",
+"t": 8.239,
+"hl": false
+},
+{
+"w": "la",
+"t": 8.526,
+"hl": false
+},
+{
+"w": "espalda.",
+"t": 8.69,
+"hl": true
+}
+]
+},
+{
+"line": 1,
+"start": 10.1,
+"end": 11.887,
+"words": [
+{
+"w": "Anoche",
+"t": 10.1,
+"hl": false
+},
+{
+"w": "me",
+"t": 10.486,
+"hl": false
+},
+{
+"w": "lavaba",
+"t": 10.68,
+"hl": false
+},
+{
+"w": "los",
+"t": 11.066,
+"hl": false
+},
+{
+"w": "dientes",
+"t": 11.308,
+"hl": false
+},
+{
+"w": "a",
+"t": 11.742,
+"hl": false
+}
+]
+},
+{
+"line": 1,
+"start": 11.887,
+"end": 13.76,
+"words": [
+{
+"w": "las",
+"t": 11.887,
+"hl": false
+},
+{
+"w": "tres",
+"t": 12.129,
+"hl": true
+},
+{
+"w": "de",
+"t": 12.419,
+"hl": false
+},
+{
+"w": "la",
+"t": 12.612,
+"hl": false
+},
+{
+"w": "mañana.",
+"t": 12.805,
+"hl": false
+}
+]
+},
+{
+"line": 1,
+"start": 13.76,
+"end": 15.344,
+"words": [
+{
+"w": "Estaba",
+"t": 13.76,
+"hl": false
+},
+{
+"w": "agotado…",
+"t": 14.244,
+"hl": false
+}
+]
+},
+{
+"line": 2,
+"start": 15.7,
+"end": 17.861,
+"words": [
+{
+"w": "Cuando",
+"t": 15.7,
+"hl": false
+},
+{
+"w": "bajé",
+"t": 16.171,
+"hl": false
+},
+{
+"w": "el",
+"t": 16.525,
+"hl": false
+},
+{
+"w": "cepillo…",
+"t": 16.761,
+"hl": true
+}
+]
+},
+{
+"line": 2,
+"start": 17.95,
+"end": 19.82,
+"words": [
+{
+"w": "el",
+"t": 17.95,
+"hl": false
+},
+{
+"w": "tipo",
+"t": 18.17,
+"hl": false
+},
+{
+"w": "del",
+"t": 18.5,
+"hl": false
+},
+{
+"w": "espejo",
+"t": 18.775,
+"hl": true
+},
+{
+"w": "tardó",
+"t": 19.215,
+"hl": false
+},
+{
+"w": "un",
+"t": 19.6,
+"hl": false
+}
+]
+},
+{
+"line": 2,
+"start": 19.82,
+"end": 22.295,
+"words": [
+{
+"w": "instante",
+"t": 19.82,
+"hl": true
+},
+{
+"w": "en",
+"t": 20.37,
+"hl": false
+},
+{
+"w": "bajar",
+"t": 20.59,
+"hl": false
+},
+{
+"w": "el",
+"t": 20.975,
+"hl": false
+},
+{
+"w": "suyo.",
+"t": 21.195,
+"hl": false
+}
+]
+},
+{
+"line": 3,
+"start": 22.3,
+"end": 24.4,
+"words": [
+{
+"w": "Pensé",
+"t": 22.3,
+"hl": false
+},
+{
+"w": "que",
+"t": 22.662,
+"hl": false
+},
+{
+"w": "era",
+"t": 22.921,
+"hl": false
+},
+{
+"w": "el",
+"t": 23.179,
+"hl": false
+},
+{
+"w": "sueño.",
+"t": 23.386,
+"hl": true
+}
+]
+},
+{
+"line": 3,
+"start": 24.4,
+"end": 26.1,
+"words": [
+{
+"w": "Hasta",
+"t": 24.4,
+"hl": false
+},
+{
+"w": "que",
+"t": 24.75,
+"hl": false
+},
+{
+"w": "parpadeé…",
+"t": 25.0,
+"hl": true
+}
+]
+},
+{
+"line": 3,
+"start": 26.13,
+"end": 28.055,
+"words": [
+{
+"w": "y",
+"t": 26.13,
+"hl": false
+},
+{
+"w": "él",
+"t": 26.276,
+"hl": false
+},
+{
+"w": "parpadeó",
+"t": 26.47,
+"hl": false
+},
+{
+"w": "después.",
+"t": 26.955,
+"hl": true
+}
+]
+},
+{
+"line": 4,
+"start": 29.6,
+"end": 37,
+"words": [
+{
+"w": "¿Cuándo",
+"t": 29.6,
+"hl": false
+},
+{
+"w": "fue",
+"t": 30.022,
+"hl": false
+},
+{
+"w": "la",
+"t": 30.257,
+"hl": false
+},
+{
+"w": "última",
+"t": 30.445,
+"hl": false
+},
+{
+"w": "vez",
+"t": 30.82,
+"hl": false
+},
+{
+"w": "que",
+"t": 31.055,
+"hl": false
+},
+{
+"w": "miraste",
+"t": 31.29,
+"hl": false
+},
+{
+"w": "bien",
+"t": 31.712,
+"hl": false
+},
+{
+"w": "tu",
+"t": 31.994,
+"hl": false
+},
+{
+"w": "espejo",
+"t": 32.181,
+"hl": true
+},
+{
+"w": "de",
+"t": 32.557,
+"hl": false
+},
+{
+"w": "noche?",
+"t": 32.745,
+"hl": true
+}
+]
+}
+]
