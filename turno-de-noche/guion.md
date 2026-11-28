@@ -115,3 +115,34 @@
 | 0:49.4 | Tomás | Son las tres y trece… otra vez. |
 
 **Versión vertical (9:16):** reencuadre automático con Picsart que sigue a los personajes, para TikTok, Reels y Shorts.
+
+---
+
+## EPISODIO 5 — "Fin de turno" (guion técnico, 60 s) · FINAL
+
+| Tiempo | Plano | Acción | Sonido / texto |
+|---|---|---|---|
+| 0:00–0:05 | **Negro con estática.** | Destello de los monitores con 03:13 (ep. 4). | Título: **TURNO DE NOCHE · Episodio 5 · Fin de turno** |
+| 0:05–0:09 | **Planta 13.** | Tomás, sentado en el suelo contra la pared, derrotado. Elena, de pie, inmóvil. | Silencio, acordes graves. |
+| 0:09–0:12 | **Primer plano de Tomás.** | Levanta la vista hacia el casillero de tarjetas. Lo entiende. | Tomás: *"Nunca fichaste la salida…"* |
+| 0:12–0:14 | **Casillero.** | Una tarjeta brilla: **E. RUIZ · Nº 0413**. | |
+| 0:14–0:18 | **Reloj de fichar.** | Tomás mete la tarjeta de Elena en el reloj. ¡KA-CHUNK! | Golpe metálico. |
+| 0:18–0:22 | **Inserto: la tarjeta.** | *13 OCT · ENTRADA 22:00 · SALIDA* → se estampa **03:14**. Por fin, un minuto más. | Tomás: *"Tu turno ha terminado, Elena."* |
+| 0:22–0:30 | **Inserto: el libro de relevos.** | En la línea de Elena, la pluma escribe *"SALIDA: 03:14 · Fin de turno — T. M."*. Su propio nombre como relevo se borra. | Rasgueo de pluma, música cálida. |
+| 0:30–0:33 | **Primer plano de Elena.** | Su piel recupera el color; el pelo se aparta del rostro; sonríe. | Caja de música. |
+| 0:33–0:38 | **Planta 13.** | Suena el ding y el ascensor se abre solo: entra la luz dorada del amanecer. Elena camina hacia ella y se deshace en motas de luz. | La Inquilina: *"Gracias, Tomás."* |
+| 0:38–0:40 | **Reloj de pared.** | El segundero vuelve a avanzar: 3:14, 3:14 y un segundo… | Tic… tac. |
+| 0:40–0:46 | **Ascensor.** | Tomás baja. El indicador cuenta 13, 12… 1. Cierra los ojos, en paz. | Motor, pitidos suaves. |
+| 0:46–0:52 | **Cabina al amanecer.** | Sol por la ventana. CAM 13: *SIN SEÑAL*. Tomás da un sorbo de café y sonríe. | Pájaros. Tomás: *"Aquí nunca pasa nada."* |
+| 0:52–0:54 | **Negro.** | *Una noche después…* | |
+| 0:54–0:58 | **Panel del ascensor.** | La mano del nuevo vigilante pulsa el 12. Encima, sin que nadie lo pulse, se enciende un botón nuevo: **14**. | Pitido, estática, golpe grave. |
+| 0:58–1:00 | **Negro.** | — | **FIN · Turno de Noche** |
+
+**Diálogos (para voces)**
+
+| Tiempo | Personaje | Texto |
+|---|---|---|
+| 0:09.6 | Tomás | Nunca fichaste la salida… |
+| 0:19.6 | Tomás | Tu turno ha terminado, Elena. |
+| 0:33.6 | La Inquilina | Gracias, Tomás. |
+| 0:49.6 | Tomás | Aquí nunca pasa nada. |

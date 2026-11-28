@@ -203,5 +203,5 @@ export function createWorld(W, H) {
     const k = eio(p(t, 52, 56));
     setCam(V(3.9 - k * .3, 2.6, -.9 - k * .3).add(handheld(t, .3)), V(-.4, .3, -5.6), 56 - k * 8);
   }
-  return { root, camera, update };
+  return { root, camera, update, parts: { P, G, gArms, gHead, ghostKey, bookG, hinge, cover, lamp, lampL, lampFill, bulb, ins, spread, bookT, secHand, crtGlow, callBtn, exitDoor, handle, show } };
 }

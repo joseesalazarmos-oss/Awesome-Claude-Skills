@@ -366,5 +366,5 @@ export function createWorld(W, H) {
     const k = p(t, 46, 52);
     setCam(V(60 + Math.sin(t * 37) * .001, 1.2, .46 - k * .1), V(60, 1.19, 0), 34);
   }
-  return { root, camera, update, parts: { T, flash, sets, booth, office, doorL, doorR, elLight, elPanel, dust, fill, faceFill, monTex, monMeshes, desks: { d1, d2, d3, d4, d5 }, paintGlass, cardOnChest, officeAmb, glowCard, cardMat, popCard, pointer, boothChair, resetPose, sitPose, setCam, crtScreens, buttons, b13Glow } };
+  return { root, camera, update, parts: { T, flash, sets, booth, office, doorL, doorR, elLight, elPanel, dust, fill, faceFill, monTex, monMeshes, desks: { d1, d2, d3, d4, d5 }, paintGlass, cardOnChest, officeAmb, glowCard, cardMat, popCard, pointer, boothChair, resetPose, sitPose, setCam, crtScreens, buttons, b13Glow, paintInd, panel, elev, plate, panelT, panelT2, lampL } };
 }
