@@ -47,6 +47,7 @@ function buildBathroom(g, mirrorSide) {
   const key = new THREE.SpotLight(0xffd0a0, 6, 5, .9, .7, 1.5); key.position.set(0, 2.3, .35); key.target.position.set(0, 1.2, .9); key.castShadow = !mirrorSide; key.shadow.mapSize.set(1024, 1024); key.shadow.bias = -.0004; g.add(key, key.target);
   const amb = new THREE.HemisphereLight(0x4a5878, 0x1a1614, .35); g.add(amb);
   const rim = new THREE.PointLight(0x7f9fd8, 1.6, 4, 1.6); rim.position.set(-.6, 2.1, 2.3); g.add(rim);
+  const fill = new THREE.PointLight(0xffe2c8, 1.1, 3, 1.8); fill.position.set(.2, 1.35, 1.25); g.add(fill);
   // puerta (pared del fondo) con cerrojo
   const door = new THREE.Group(); door.position.set(.5, 0, RD - .02); door.rotation.y = PI; g.add(door);
   mesh(new RoundedBoxGeometry(.85, 2.05, .05, 2, .01), M(0xe8e4da, .55), [0, 1.025, 0], null, door);
@@ -58,7 +59,7 @@ function buildBathroom(g, mirrorSide) {
   const win = mesh(new THREE.PlaneGeometry(.55, .7), winM, [RW / 2 - .01, 1.75, 1.4], null, g, false); win.rotation.y = -PI / 2;
   mesh(new RoundedBoxGeometry(.04, .78, .63, 2, .01), M(0xeeeeee, .5), [RW / 2 - .015, 1.75, 1.4], null, g);
   const sun = new THREE.SpotLight(0xfff0d0, 0, 7, .6, .8, 1.2); sun.position.set(RW / 2 + .3, 2.2, 1.4); sun.target.position.set(-.3, .8, .7); sun.castShadow = !mirrorSide; g.add(sun, sun.target);
-  Object.assign(R, { vanity, key, amb, bulbM, sun, winM, door, rim });
+  Object.assign(R, { vanity, key, amb, bulbM, sun, winM, door, rim, fill });
   return R;
 }
 
@@ -98,10 +99,51 @@ export function createWorld(W, H) {
     for (const R of [RR, MR]) {
       R.vanity.intensity = 3.2 * on * flick; R.key.intensity = 6 * on * flick; R.bulbM.emissiveIntensity = 1.5 * on * flick;
       R.amb.intensity = .35 * (on ? 1 : .25) + morning * .9; R.amb.color.set(morning ? 0xdfe8ff : 0x4a5878);
-      R.rim.intensity = 1.6 * (on ? 1 : .35);
+      R.rim.intensity = 1.6 * (on ? 1 : .35); R.fill.intensity = 1.1 * on * flick;
       R.sun.intensity = 40 * morning; R.winM.color.set(morning ? 0xffffff : 0x101418);
     }
   }
   function setCam(pos, look, fov = 40) { camera.position.copy(pos); camera.lookAt(look); camera.fov = fov; camera.updateProjectionMatrix(); }
-  return { root, camera, faceFill, D, Rf, real, mirror, setGlass, lights, setCam, sheet, glass, faceD, resetPoseD, brushPose };
+
+  // ---------- DORMITORIO (x = 20) ----------
+  const bed = new THREE.Group(); bed.position.set(20, 0, 0); root.add(bed);
+  const woodT = ctex(256, 256, (x, w, h) => { for (let i = 0; i < 8; i++) { x.fillStyle = ['#3a2a20', '#33241b', '#40302a', '#2e2119'][i % 4]; x.fillRect(0, i * 32, w, 32); x.fillStyle = 'rgba(0,0,0,.3)'; x.fillRect(0, i * 32, w, 2); } }, [4, 4]);
+  mesh(new THREE.PlaneGeometry(4, 4), M(0xffffff, .7, 0, { map: woodT }), [0, 0, 0], null, bed).rotation.x = -PI / 2;
+  const bw = M(0x3a4150, .95);
+  mesh(new THREE.PlaneGeometry(4, 2.6), bw, [0, 1.3, -1.9], null, bed);
+  mesh(new THREE.PlaneGeometry(4, 2.6), bw, [-2, 1.3, 0], null, bed).rotation.y = PI / 2;
+  mesh(new THREE.PlaneGeometry(4, 2.6), bw, [2, 1.3, 0], null, bed).rotation.y = -PI / 2;
+  mesh(new THREE.PlaneGeometry(4, 4), M(0x2a2e36, .9), [0, 2.6, 0], null, bed).rotation.x = PI / 2;
+  mesh(new RoundedBoxGeometry(1.6, .3, 2.1, 3, .03), M(0x2b2420, .7), [.3, .17, -.8], null, bed);
+  mesh(new RoundedBoxGeometry(1.5, .2, 2.0, 4, .06), M(0xd8d6d0, .9), [.3, .42, -.8], null, bed);
+  mesh(new RoundedBoxGeometry(1.52, .12, 1.3, 4, .06), M(0x3e5068, .95), [.3, .54, -.45], null, bed);
+  mesh(new RoundedBoxGeometry(1.6, 1.0, .08, 3, .02), M(0x2b2420, .7), [.3, .7, -1.85], null, bed);
+  mesh(new RoundedBoxGeometry(.6, .16, .35, 4, .07), M(0xe8e6e0, .95), [.3, .6, -1.6], null, bed);
+  mesh(new RoundedBoxGeometry(.45, .55, .4, 3, .02), M(0x2b2420, .7), [1.45, .275, -1.55], null, bed);
+  // puerta entreabierta (pared del fondo, izquierda) con pasillo oscuro
+  mesh(new THREE.PlaneGeometry(.9, 2.1), new THREE.MeshBasicMaterial({ color: 0x050608 }), [-1.05, 1.05, -1.89], null, bed, false);
+  for (const [w2, h2, x2, y2] of [[1.02, .07, -1.05, 2.13], [.07, 2.16, -1.53, 1.06], [.07, 2.16, -.57, 1.06]]) mesh(new RoundedBoxGeometry(w2, h2, .08, 2, .01), M(0x8a8478, .6), [x2, y2, -1.87], null, bed);
+  const doorLeaf = mesh(new RoundedBoxGeometry(.85, 2.05, .04, 2, .01), M(0x8a8478, .6), [-.62, 1.03, -1.55], null, bed); doorLeaf.rotation.y = -1.1;
+  // ventana con luna
+  const moonWin = mesh(new THREE.PlaneGeometry(.8, 1.0), new THREE.MeshBasicMaterial({ color: 0x5a7099, toneMapped: false }), [1.99, 1.5, -.3], null, bed, false); moonWin.rotation.y = -PI / 2;
+  const moon = new THREE.SpotLight(0x8fa8ff, 28, 7, .8, .8, 1.2); moon.position.set(2.3, 1.8, -.3); moon.target.position.set(-.3, .5, .2); bed.add(moon, moon.target);
+  bed.add(new THREE.HemisphereLight(0x3a4870, 0x0a0a0c, .7));
+  // teléfono
+  const phone = new THREE.Group(); bed.add(phone);
+  mesh(new RoundedBoxGeometry(.078, .16, .009, 3, .008), new THREE.MeshPhysicalMaterial({ color: 0x15161a, roughness: .3, metalness: .6, clearcoat: 1 }), [0, 0, 0], null, phone);
+  const screenM = new THREE.MeshBasicMaterial({ color: 0x0a0b0d, toneMapped: false });
+  const screen = mesh(new THREE.PlaneGeometry(.07, .15), screenM, [0, 0, .0047], null, phone, false);
+  const screenL = new THREE.PointLight(0xbcd0ff, 0, 1.6, 1.6); phone.add(screenL); screenL.position.set(0, 0, .15);
+  const Dp = makeDani(); bed.add(Dp); Dp.visible = false;   // Dani en el dormitorio
+  const Rd = makeDani(); bed.add(Rd); Rd.visible = false;   // "el otro" en la puerta
+  // mundo de la pantalla negra: una cara que refleja (x = 60)
+  const pw = new THREE.Group(); pw.position.set(60, 0, 0); root.add(pw);
+  const Rp = makeDani(); pw.add(Rp); Rp.userData.brush.visible = false;
+  const pwKey = new THREE.PointLight(0xa8b8d8, 3, 2, 1.6); pwKey.position.set(.25, 1.75, .6); pw.add(pwKey);
+  pw.add(new THREE.HemisphereLight(0x303848, 0x000000, .15));
+  const pcam = new THREE.PerspectiveCamera(30, .07 / .15, .02, 10); pcam.position.set(60, 1.58, .78); pcam.lookAt(60, 1.565, 0);
+  const rt = new THREE.WebGLRenderTarget(280, 600); rt.texture.wrapS = THREE.RepeatWrapping; rt.texture.repeat.x = -1;
+  function renderPhone(gl, scene) { if (!gl) return; gl.setRenderTarget(rt); gl.render(scene, pcam); gl.setRenderTarget(null); }
+  return { root, camera, faceFill, D, Rf, real, mirror, setGlass, lights, setCam, sheet, glass, faceD, resetPoseD, brushPose,
+    bed, phone, screen, screenM, screenL, Dp, Rd, pw, Rp, pcam, rt, renderPhone };
 }

@@ -13,13 +13,14 @@ const SERIF = '"DejaVu Serif", serif';
 
 const World: React.FC<{ world: any; i: number; part?: string }> = ({ world, i, part }) => {
   const scene = useThree((s) => s.scene);
+  const gl = useThree((s) => s.gl);
   const set = useThree((s) => s.set);
   const size = useThree((s) => s.size);
   React.useLayoutEffect(() => { set({ camera: world.camera }); }, [world, set]);
   if (world.root.parent !== scene) scene.add(world.root);
   scene.background = new THREE.Color(0x050505);
   world.camera.aspect = size.width / size.height;
-  applyShot(world, i, part);
+  applyShot(world, i, part, gl, scene);
   return <primitive object={world.root} />;
 };
 
@@ -77,7 +78,26 @@ export const Storyboard: React.FC = () => {
         <filter id="gr"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves={1} seed={frame} /><feColorMatrix type="saturate" values="0" /></filter>
         <rect width="100%" height="100%" filter="url(#gr)" />
       </svg>
-      {s.kind === 'cta' ? (
+      {s.kind === 'selfie' && (
+        <>
+          <div style={{ position: 'absolute', top: 210, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}>
+            <div style={{ fontFamily: SANS, fontWeight: 700, fontSize: 30, color: '#fff', background: 'rgba(220,40,40,.85)', borderRadius: 10, padding: '6px 18px' }}>● 03:13</div>
+          </div>
+          <div style={{ position: 'absolute', bottom: 150, left: 0, right: 0, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 140 }}>
+            <div style={{ width: 70, height: 70, borderRadius: 14, border: '3px solid rgba(255,255,255,.7)' }} />
+            <div style={{ width: 140, height: 140, borderRadius: 70, border: '8px solid #fff', boxSizing: 'border-box', background: 'rgba(255,255,255,.15)' }} />
+            <div style={{ width: 70, height: 70, borderRadius: 35, border: '3px solid rgba(255,255,255,.7)' }} />
+          </div>
+          <div style={{ position: 'absolute', bottom: 320, left: 0, right: 0, textAlign: 'center', fontFamily: SANS, fontWeight: 700, fontSize: 28, letterSpacing: 4, color: '#ffd24a' }}>FOTO</div>
+        </>
+      )}
+      {s.kind === 'black' ? (
+        <AbsoluteFill style={{ backgroundColor: 'rgba(0,0,0,.72)', justifyContent: 'center', alignItems: 'center', padding: 90 }}>
+          <div style={{ marginTop: 760, fontFamily: SERIF, fontWeight: 700, fontSize: 64, lineHeight: 1.2, color: '#f4efe6', textAlign: 'center' }}>Bloquea tu pantalla ahora.</div>
+          <div style={{ marginTop: 26, fontFamily: SERIF, fontWeight: 700, fontSize: 64, lineHeight: 1.2, color: '#ff5a4e', textAlign: 'center' }}>¿Tu reflejo tardó medio segundo?</div>
+          <div style={{ marginTop: 50, fontFamily: SANS, fontWeight: 700, fontSize: 38, letterSpacing: 10, color: 'rgba(255,255,255,.6)' }}>FIN</div>
+        </AbsoluteFill>
+      ) : s.kind === 'cta' ? (
         <AbsoluteFill style={{ backgroundColor: 'rgba(0,0,0,.62)', justifyContent: 'center', alignItems: 'center', padding: 90 }}>
           <div style={{ fontFamily: SERIF, fontWeight: 700, fontSize: 78, lineHeight: 1.2, color: '#f4efe6', textAlign: 'center', textShadow: '0 0 30px rgba(255,90,78,.35)' }}>{s.text}</div>
           <div style={{ marginTop: 60, fontFamily: SANS, fontWeight: 700, fontSize: 40, letterSpacing: 6, color: '#ff5a4e' }}>{s.reel < 5 ? `PARTE ${s.reel + 1} →` : 'FIN'}</div>

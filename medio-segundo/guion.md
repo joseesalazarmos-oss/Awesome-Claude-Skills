@@ -52,8 +52,11 @@
 ## Reel 5 — "Sin darle la espalda" (final)
 | Tiempo | Imagen | Narración |
 |---|---|---|
-| 0:00–0:03 | **Gancho:** el reflejo se mueve **antes** que Dani. | *"Ya no iba medio segundo tarde."* |
-| 0:03–0:12 | Noche. Dani tapa todos los espejos de la casa con sábanas. | *"Tapé todos los espejos de la casa."* |
-| 0:12–0:20 | En el baño, la sábana resbala sola. El reflejo sonríe **primero**. | *"Pero la sábana del baño se cayó. Y esta vez, él sonrió primero."* |
-| 0:20–0:30 | **Giro:** cambio de lado. Ahora vemos a Dani **dentro del espejo**, golpeando el cristal, y al otro, fuera, dándose la vuelta. | *"Recuerda la regla: sal sin darle la espalda. Yo se la di."* |
-| 0:30–0:36 | El "otro" mira a cámara y sonríe. CTA. | **"¿Estás seguro de que eres el que está de este lado del espejo?"** · *FIN* |
+| 0:00–0:03 | **Gancho:** pantalla negra de un móvil… y en ella, una cara que sonríe. | *"Esta es la última vez que te lo cuento."* |
+| 0:03–0:10 | Dani tapa el espejo del baño con una sábana, con los brazos en alto. Por encima del borde, el reflejo **sonríe**; él no. | *"Tapé todos los espejos de la casa."* |
+| 0:10–0:18 | Dormitorio, de noche. Sentado en la cama, Dani mira su móvil apagado. En la pantalla negra, su reflejo **sonríe**. Él no. | *"Pero olvidé uno."* |
+| 0:18–0:26 | **Susto:** la cámara frontal se abre sola (● 03:13). Dani, aterrado… y detrás, en la puerta del cuarto, **está él**, con los ojos demasiado abiertos y la sonrisa fija. | *"Ya no necesita un espejo."* |
+| 0:26–0:30 | Corte a negro. Silencio. Un susurro muy cerca: *"medio segundo…"* | |
+| 0:30–0:36 | **Rompe la cuarta pared:** la pantalla del espectador queda en negro y, en ella, aparece lentamente una cara que sonríe. | **"Bloquea tu pantalla ahora. ¿Tu reflejo tardó medio segundo?"** · *FIN* |
+
+**Por qué funciona en redes:** el final obliga al espectador a mirar su propia pantalla en negro (su "espejo" más cercano), y eso genera comentarios, que lo vuelvan a ver y que lo compartan.

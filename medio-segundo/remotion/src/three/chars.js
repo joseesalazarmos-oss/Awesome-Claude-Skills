@@ -49,7 +49,7 @@ export function makeDani() {
   }
   // pelo despeinado
   mesh(new THREE.SphereGeometry(HR * 1.06, 48, 24, 0, PI * 2, 0, PI * .5), hairM, [0, .05, -.012], [.86, .8, 1.0], fc);
-  mesh(new THREE.SphereGeometry(HR * 1.045, 48, 24, PI * .9, PI * 1.2, PI * .45, PI * .25), hairM, [0, 0, 0], [.86, 1, .96], fc);
+  mesh(new THREE.SphereGeometry(HR * 1.05, 48, 24, PI * .85, PI * 1.3, PI * .18, PI * .5), hairM, [0, .012, -.004], [.87, 1, .97], fc);
   const fringe = mesh(new THREE.SphereGeometry(1, 32, 16, 0, PI * 2, 0, PI * .5), hairM, [0, .1, .06], [.1, .035, .065], fc); fringe.rotation.x = .7;
   for (const sx of [-1, 1]) { const sd = mesh(new THREE.SphereGeometry(1, 24, 12), hairM, [sx * .102, .065, .0], [.028, .05, .065], fc); sd.rotation.z = sx * .3; }
   // nariz
@@ -59,7 +59,7 @@ export function makeDani() {
   // boca: interior, labio recto y arco de sonrisa
   const mouth = mesh(new THREE.SphereGeometry(1, 20, 12), M(0x2a0c0c, .7), [0, -.072, .125], [.02, .003, .01], fc, false);
   const lip = mesh(new THREE.CapsuleGeometry(.0055, .028, 4, 10), M(0xb06a5c, .45), [0, -.078, .128], null, fc); lip.rotation.z = PI / 2;
-  const smileArc = mesh(new THREE.TorusGeometry(.036, .0065, 8, 24, 1.3), M(0x9a4a40, .45), [0, -.08 + .036, .133], null, fc, false); smileArc.rotation.z = -PI / 2 - .65; smileArc.visible = false;
+  const smileArc = mesh(new THREE.TorusGeometry(.036, .0075, 8, 24, 1.4), M(0x7a2a26, .45), [0, -.08 + .036, .139], null, fc, false); smileArc.rotation.z = -PI / 2 - .65; smileArc.visible = false;
   // ojos
   const eyes = [];
   const white = new THREE.MeshPhysicalMaterial({ color: 0xf4f1ec, roughness: .1, clearcoat: 1, clearcoatRoughness: .05 });
