@@ -1,0 +1,271 @@
+[
+{
+"line": 0,
+"start": 0.59,
+"end": 3.0,
+"words": [
+{
+"w": "Él",
+"t": 0.59,
+"hl": false
+},
+{
+"w": "no",
+"t": 0.889,
+"hl": true
+},
+{
+"w": "sonrió.",
+"t": 1.188,
+"hl": true
+}
+]
+},
+{
+"line": 1,
+"start": 3.4,
+"end": 5.737,
+"words": [
+{
+"w": "Me",
+"t": 3.4,
+"hl": false
+},
+{
+"w": "quedé",
+"t": 3.598,
+"hl": false
+},
+{
+"w": "quieto",
+"t": 3.944,
+"hl": false
+},
+{
+"w": "para",
+"t": 4.34,
+"hl": false
+},
+{
+"w": "comprobarlo.",
+"t": 4.637,
+"hl": false
+}
+]
+},
+{
+"line": 1,
+"start": 5.79,
+"end": 7.29,
+"words": [
+{
+"w": "Levanté",
+"t": 5.79,
+"hl": false
+},
+{
+"w": "la",
+"t": 6.226,
+"hl": false
+},
+{
+"w": "mano…",
+"t": 6.42,
+"hl": true
+}
+]
+},
+{
+"line": 1,
+"start": 7.29,
+"end": 8.39,
+"words": [
+{
+"w": "despacio.",
+"t": 7.29,
+"hl": true
+}
+]
+},
+{
+"line": 2,
+"start": 9.6,
+"end": 11.37,
+"words": [
+{
+"w": "Sonreí",
+"t": 9.6,
+"hl": true
+},
+{
+"w": "lentamente.",
+"t": 10.27,
+"hl": false
+}
+]
+},
+{
+"line": 2,
+"start": 12.04,
+"end": 13.49,
+"words": [
+{
+"w": "Él",
+"t": 12.04,
+"hl": false
+},
+{
+"w": "no",
+"t": 12.228,
+"hl": true
+},
+{
+"w": "sonrió.",
+"t": 12.416,
+"hl": true
+}
+]
+},
+{
+"line": 2,
+"start": 13.49,
+"end": 14.71,
+"words": [
+{
+"w": "Se",
+"t": 13.49,
+"hl": false
+},
+{
+"w": "quedó",
+"t": 13.675,
+"hl": false
+},
+{
+"w": "serio,",
+"t": 13.999,
+"hl": false
+}
+]
+},
+{
+"line": 2,
+"start": 14.71,
+"end": 16.38,
+"words": [
+{
+"w": "mirándome",
+"t": 14.71,
+"hl": false
+},
+{
+"w": "fijo…",
+"t": 15.364,
+"hl": true
+}
+]
+},
+{
+"line": 2,
+"start": 16.38,
+"end": 19.05,
+"words": [
+{
+"w": "con",
+"t": 16.38,
+"hl": false
+},
+{
+"w": "los",
+"t": 16.671,
+"hl": false
+},
+{
+"w": "ojos",
+"t": 16.962,
+"hl": false
+},
+{
+"w": "demasiado",
+"t": 17.311,
+"hl": true
+},
+{
+"w": "abiertos.",
+"t": 17.95,
+"hl": true
+}
+]
+},
+{
+"line": 3,
+"start": 19.5,
+"end": 21.537,
+"words": [
+{
+"w": "Y",
+"t": 19.5,
+"hl": false
+},
+{
+"w": "entonces",
+"t": 19.716,
+"hl": false
+},
+{
+"w": "parpadeó.",
+"t": 20.437,
+"hl": true
+}
+]
+},
+{
+"line": 3,
+"start": 22.03,
+"end": 23.517,
+"words": [
+{
+"w": "Yo",
+"t": 22.03,
+"hl": true
+},
+{
+"w": "no.",
+"t": 22.417,
+"hl": true
+}
+]
+},
+{
+"line": 4,
+"start": 24.0,
+"end": 30,
+"words": [
+{
+"w": "¿Tú",
+"t": 24.0,
+"hl": false
+},
+{
+"w": "parpadeaste",
+"t": 24.246,
+"hl": true
+},
+{
+"w": "al",
+"t": 24.885,
+"hl": false
+},
+{
+"w": "leer",
+"t": 25.081,
+"hl": false
+},
+{
+"w": "esto?",
+"t": 25.376,
+"hl": false
+}
+]
+}
+]
