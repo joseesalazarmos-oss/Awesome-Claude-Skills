@@ -33,10 +33,10 @@ type Chunk = { line: number; start: number; end: number; words: Word[] };
 const Captions: React.FC<{ t: number }> = ({ t }) => {
   const c = (CAPS as Chunk[]).find((k) => t >= k.start - .05 && t < k.end);
   if (!c) return null;
-  const hook = c.line === 0, cta = c.line === 4; const split = t >= TL.split && t < TL.eyes;
+  const hook = c.line === 0, cta = c.line === 4; const split = t >= TL.split && t < TL.eyes; const close = t < TL.hookEnd || (t >= TL.eyes && t < TL.cta);
   const exit = interpolate(t, [c.end - .15, c.end], [1, 0], clamp);
   return (
-    <div style={{ position: 'absolute', left: 70, right: 70, top: hook ? 1230 : cta ? 760 : split ? 175 : 1180, textAlign: 'center', opacity: exit,
+    <div style={{ position: 'absolute', left: 70, right: 70, top: close ? 1740 : cta ? 760 : split ? 175 : 1180, textAlign: 'center', opacity: exit,
       fontFamily: cta ? SERIF : SANS, fontWeight: 800, fontSize: hook ? 82 : cta ? 84 : split ? 62 : 72, lineHeight: 1.18 }}>
       {c.words.map((w, i) => {
         const k = interpolate(t, [w.t, w.t + .22], [0, 1], { ...clamp, easing: ease });
