@@ -36,6 +36,7 @@ class Engine:
         self.risk = risk
         self.broker = broker
         self.pos: OpenPosition | None = None
+        self.pending_exit: str | None = None   # venta que falló y hay que reintentar
 
     # -- acciones --------------------------------------------------------
     def open_long(self, price: float, atr_value: float, time: str, vol: float | None = None) -> None:
@@ -53,11 +54,16 @@ class Engine:
             log.info("%s COMPRA %.6f @ %.2f  stop %.2f  tp %s", time, t.qty, t.price, stop,
                      f"{take:.2f}" if take else "-")
 
-    def close(self, price: float, time: str, reason: str) -> None:
+    def close(self, price: float, time: str, reason: str) -> bool:
         t = self.broker.sell_all(price, time, reason)
         if t:
             log.info("%s VENTA  %.6f @ %.2f  (%s)", time, t.qty, t.price, reason)
-        self.pos = None
+        if self.broker.position > 0:          # la venta no se completó: se reintentará
+            self.pending_exit = reason
+            log.warning("%s venta pendiente (%s); se reintentará", time, reason)
+            return False
+        self.pos, self.pending_exit = None, None
+        return True
 
     def _trail(self, bar) -> None:
         k = getattr(self.strategy.cfg, "trail_atr", None)
@@ -84,6 +90,9 @@ class Engine:
 
     # -- modo en vivo -----------------------------------------------------
     def check_stops(self, price: float, time: str) -> None:
+        if self.pending_exit:
+            self.close(price, time, self.pending_exit)
+            return
         if self.pos is None:
             return
         if price <= self.pos.stop:

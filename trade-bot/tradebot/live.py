@@ -41,7 +41,10 @@ def run_portfolio(engines: dict[str, Engine], interval: str, poll_seconds: int =
                     log.error("FRENO DE CARTERA: %s. Cerrando todo.", reason)
                     for s, e in engines.items():
                         if e.pos is not None or e.broker.position > 0:
-                            e.close(prices[s], "ahora", f"STOP DEL BOT: {reason}")
+                            try:
+                                e.close(prices[s], "ahora", f"STOP DEL BOT: {reason}")
+                            except Exception as ex:
+                                log.critical("%s: NO SE PUDO CERRAR (%s). Revisa la cuenta.", s, ex)
                         e.risk.halted, e.risk.halt_reason = True, reason
             if prices:
                 _save_state(state_file, engines, prices)
@@ -55,7 +58,7 @@ def run_portfolio(engines: dict[str, Engine], interval: str, poll_seconds: int =
 
 
 def step(symbol: str, engine: Engine, interval: str, last_seen: dict, prices: dict) -> None:
-    if engine.risk.halted:
+    if engine.risk.halted and not engine.pending_exit:
         return
     strategy = engine.strategy
     try:
@@ -67,7 +70,12 @@ def step(symbol: str, engine: Engine, interval: str, last_seen: dict, prices: di
     price = float(df["close"].iloc[-1])         # precio actual
     prices[symbol] = price
     now = str(df.index[-1])
-    engine.check_stops(price, now)
+    try:
+        engine.check_stops(price, now)
+    except Exception as e:                      # nunca dejar caer el bucle por un activo
+        log.exception("%s: error comprobando stops: %s", symbol, e)
+    if engine.risk.halted:
+        return
     t = closed.index[-1]
     if t == last_seen[symbol]:
         return
@@ -75,7 +83,10 @@ def step(symbol: str, engine: Engine, interval: str, last_seen: dict, prices: di
     if last_seen[symbol] is None:
         log.info("%s listo. Última vela cerrada %s  close %.4f", symbol, t, bar["close"])
     else:
-        engine.on_live_close(bar, price, now)
+        try:
+            engine.on_live_close(bar, price, now)
+        except Exception as e:
+            log.exception("%s: error ejecutando la señal: %s", symbol, e)
         log.info("%s %s close %.4f  señal %+d  capital %.2f", symbol, t, bar["close"],
                  int(bar["signal"]), engine.broker.equity(price))
         if engine.risk.halted:
@@ -96,6 +107,8 @@ def _save_state(path: str | None, engines: dict[str, Engine], prices: dict[str, 
         state[sym] = {
             "capital": eq, "efectivo": b.cash, "posicion": b.position, "precio": p,
             "stop": e.pos.stop if e.pos else None,
+            "take_profit": e.pos.take if e.pos else None,
+            "venta_pendiente": e.pending_exit,
             "detenido": e.risk.halt_reason or None,
             "operaciones": [t.__dict__ for t in b.trades],
         }
@@ -119,8 +132,9 @@ def restore_state(path: str, engines: dict[str, Engine]) -> bool:
         e.broker.cash = st["efectivo"]
         e.broker.position = st["posicion"]
         e.broker.trades = [Trade(**t) for t in st["operaciones"]]
+        e.pending_exit = st.get("venta_pendiente")
         if st["posicion"] > 0 and st.get("stop") is not None:
             last_buy = next((t for t in reversed(e.broker.trades) if t.side == "buy"), None)
-            e.pos = OpenPosition(last_buy.price if last_buy else st["precio"], st["stop"], None)
+            e.pos = OpenPosition(last_buy.price if last_buy else st["precio"], st["stop"], st.get("take_profit"))
         log.info("%s reanudado: efectivo %.2f, posición %.6f", sym, e.broker.cash, e.broker.position)
     return True

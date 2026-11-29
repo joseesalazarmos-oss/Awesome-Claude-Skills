@@ -37,13 +37,27 @@ python validate.py --config config.recommended.json  # pruebas de estrés de una
 # 3) Backtest rápido de un símbolo
 python bot.py --config config.recommended.json backtest --symbol ETHUSDT --interval 4h --bars 5000 --trades
 
-# 4) Órdenes reales (UN símbolo): primero en la testnet
+# 4) Modo live de la cartera de 10 monedas, en tres escalones
+python bot.py --config config.recommended.json live --simulate --capital 1000   # ensayo: exchange simulado, precios reales, sin claves
 pip install ccxt
 export TRADEBOT_API_KEY=...  TRADEBOT_API_SECRET=...
-python bot.py --config config.recommended.json live --exchange binance --symbol BTC/USDT --sandbox
+python bot.py --config config.recommended.json live --sandbox --capital 1000    # testnet de Binance
+python bot.py --config config.recommended.json live --capital 500 --i-understand-the-risk   # DINERO REAL
+python bot.py --config config.recommended.json live --capital 500 --i-understand-the-risk --resume   # tras reiniciar
+python bot.py status --state estado_live.json
 ```
 
-Para operar con dinero real hay que quitar `--sandbox` **y** añadir `--i-understand-the-risk`. Las claves se leen solo de variables de entorno: crea claves **sin permiso de retiro**.
+### Cómo funciona el modo live
+
+- **Una cuenta, diez subcuentas.** `--capital` es el máximo de USDT que puede usar el bot, y se reparte a partes iguales entre las monedas. Cada subcuenta lleva su propio libro (USDT y monedas compradas por el bot). **Nunca vende monedas que ya tuvieras** en la cuenta.
+- **Reglas del exchange:** redondea las cantidades al paso de cada mercado, omite órdenes por debajo del mínimo (unos 5 USDT en Binance) y nunca gasta más USDT de los libres.
+- **Comisiones reales:** anota la comisión en la moneda en que se cobra (BTC al comprar, USDT al vender, o BNB si lo tienes activado).
+- **Fallos de red:** nunca reintenta una orden a ciegas. Si falla, comprueba el saldo para saber si se ejecutó y concilia el libro. Si falla una venta, la reintenta en cada consulta hasta completarla.
+- **Estado y reanudación:** todo se guarda en `estado_live.json` (o `estado_testnet.json` / `estado_ensayo.json`). Si existe un estado, se niega a arrancar sin `--resume` o `--fresh`. Al reanudar, comprueba que el saldo cubre los libros.
+- **Freno de cartera:** si el capital total del bot cae un 30 %, cierra todo y se detiene.
+- **Datos de mercado:** las señales salen de los datos públicos de Binance (mainnet), también en la testnet, cuyas velas no son representativas.
+- **Seguridad:** usa claves **sin permiso de retiro** y limitadas a tu IP. Para dinero real hace falta `--i-understand-the-risk`.
+- **Capital mínimo razonable:** unos 500 USDT (50 por moneda). Con menos, muchas órdenes quedarían por debajo del mínimo del exchange.
 
 ## Estrategias disponibles
 
@@ -59,7 +73,7 @@ Todas admiten `stop_atr`, `take_profit_atr`, `trail_atr` y `trend_period`. El ri
 ## Estructura
 
 ```
-bot.py                  CLI: backtest / paper / status / live
+bot.py                  CLI: backtest / paper / status / live (cartera)
 research.py             búsqueda de parámetros + walk-forward + deflated Sharpe
 validate.py             pruebas de estrés de una configuración, como la ejecuta el bot
 config.recommended.json configuración elegida
@@ -67,10 +81,12 @@ reports/                INFORME.md y resultados (CSV/JSON)
 tradebot/indicators.py  EMA, RSI, ATR, ADX, Donchian, volatilidad
 tradebot/strategy.py    estrategias
 tradebot/risk.py        tamaño de posición y frenos
-tradebot/broker.py      PaperBroker y CcxtBroker
+tradebot/broker.py      PaperBroker
+tradebot/exchange.py    SleeveBroker: subcuentas en un exchange real vía ccxt
+tradebot/fake_exchange.py exchange simulado con reglas de Binance (ensayo y pruebas)
 tradebot/engine.py      motor común (backtest y vivo) + métricas
 tradebot/live.py        bucle en vivo para varios símbolos, con guardado y reanudación del estado
 tradebot/stats.py       deflated Sharpe, PSR, bootstrap
 tradebot/data.py        datos de Binance (con caché), CSV o sintéticos
-tests/                  16 pruebas (pytest), incluidas la ausencia de sesgo de futuro y la paridad vivo/backtest
+tests/                  25 pruebas (pytest): ausencia de sesgo de futuro, paridad vivo/backtest/paper y fallos de red
 ```

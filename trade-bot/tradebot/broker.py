@@ -2,7 +2,6 @@
 from __future__ import annotations
 
 import logging
-import os
 from dataclasses import dataclass, field
 
 log = logging.getLogger(__name__)
@@ -58,54 +57,4 @@ class PaperBroker:
         self.trades.append(t)
         return t
 
-
-class CcxtBroker:
-    """Broker real. Solo se activa con --live y las variables de entorno de la API.
-
-    Requiere `pip install ccxt`. Las claves se leen de TRADEBOT_API_KEY y
-    TRADEBOT_API_SECRET; nunca se guardan en archivos.
-    """
-
-    def __init__(self, exchange: str, symbol: str, sandbox: bool = True):
-        import ccxt  # import diferido: dependencia opcional
-
-        key, secret = os.getenv("TRADEBOT_API_KEY"), os.getenv("TRADEBOT_API_SECRET")
-        if not key or not secret:
-            raise RuntimeError("Faltan TRADEBOT_API_KEY / TRADEBOT_API_SECRET")
-        self.ex = getattr(ccxt, exchange)({"apiKey": key, "secret": secret, "enableRateLimit": True})
-        if sandbox:
-            self.ex.set_sandbox_mode(True)
-        self.symbol = symbol
-        self.base, self.quote = symbol.split("/")
-        self.trades: list[Trade] = []
-
-    @property
-    def cash(self) -> float:
-        return float(self.ex.fetch_balance()["free"].get(self.quote, 0.0))
-
-    @property
-    def position(self) -> float:
-        return float(self.ex.fetch_balance()["free"].get(self.base, 0.0))
-
-    def equity(self, price: float) -> float:
-        return self.cash + self.position * price
-
-    def buy(self, qty: float, price: float, time: str, reason: str = "") -> Trade | None:
-        qty = float(self.ex.amount_to_precision(self.symbol, qty))
-        if qty <= 0:
-            return None
-        o = self.ex.create_market_buy_order(self.symbol, qty)
-        t = Trade("buy", float(o.get("filled") or qty), float(o.get("average") or price), 0.0, time, reason)
-        self.trades.append(t)
-        log.info("ORDEN REAL %s", o.get("id"))
-        return t
-
-    def sell_all(self, price: float, time: str, reason: str = "") -> Trade | None:
-        qty = float(self.ex.amount_to_precision(self.symbol, self.position))
-        if qty <= 0:
-            return None
-        o = self.ex.create_market_sell_order(self.symbol, qty)
-        t = Trade("sell", float(o.get("filled") or qty), float(o.get("average") or price), 0.0, time, reason)
-        self.trades.append(t)
-        log.info("ORDEN REAL %s", o.get("id"))
-        return t
+# El broker real para carteras está en tradebot/exchange.py (SleeveBroker).

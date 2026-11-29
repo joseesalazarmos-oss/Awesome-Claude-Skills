@@ -107,3 +107,11 @@ def fetch_history(symbol: str, interval: str = "1d", start: str = "2017-01-01",
         path.parent.mkdir(parents=True, exist_ok=True)
         df.to_csv(path)
     return df
+
+
+def fetch_price(symbol: str) -> float:
+    """Último precio público (sin claves)."""
+    r = requests.get(BINANCE_URL.replace("klines", "ticker/price"),
+                     params={"symbol": symbol.replace("/", "")}, timeout=10)
+    r.raise_for_status()
+    return float(r.json()["price"])

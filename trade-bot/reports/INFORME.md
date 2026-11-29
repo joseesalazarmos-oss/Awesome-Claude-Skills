@@ -95,14 +95,14 @@ El freno de emergencia original (drawdown ≥ X %) se aplicaba **a cada moneda p
    ```
    Ojo: ahora mismo (29-11-2026) **ninguna de las 10 monedas está en tendencia alcista**, así que el bot está en efectivo y puede pasar semanas sin operar. Eso es lo correcto. Las semanas de paper comprueban que la mecánica funciona, no que sea rentable.
 2. **Comprobar la paridad:** las operaciones en paper deben coincidir con las del backtest del mismo periodo. Hay una prueba automática que lo verifica con datos sintéticos.
-3. **Testnet:** `bot.py live --sandbox` con claves de la testnet de Binance, durante 2 semanas. Sirve para comprobar órdenes reales, tamaños mínimos (unos 5–10 USDT por orden) y precisión decimal.
+3. **Ensayo y testnet:** primero `bot.py live --simulate --capital 1000` (mismo código que en real, con un exchange simulado). Después `bot.py live --sandbox` con claves de la testnet de Binance, durante 2 semanas. Sirve para comprobar órdenes reales, tamaños mínimos (unos 5 USDT por orden) y precisión decimal.
 4. **Dinero real, poco:** solo una cantidad que puedas perder por completo. Usa claves de API **sin permiso de retiro** y limitadas a tu IP.
 5. **Reglas para parar:**
    - Automático: el freno de cartera al 30 %.
    - Manual: revisar si la caída supera el 20 % (peor que el 5 % peor del bootstrap) o si pasan 12 meses sin nuevo máximo de capital.
    - No reoptimizar los parámetros por haber tenido una mala racha: eso es sobreajuste en vivo.
 
-**Limitación actual:** el modo `live` con órdenes reales opera **un solo símbolo**. La cartera de 10 monedas solo funciona en `paper`. Para operarla en real hay que repartir un saldo USDT compartido entre varios activos en ccxt. Ese es el siguiente paso de desarrollo, y debe probarse en testnet.
+**Modo live de cartera:** `bot.py live` opera las 10 monedas con un saldo USDT compartido, repartido en subcuentas (ver el README). Se ha verificado con un exchange simulado con las reglas de Binance y con el analizador de órdenes de ccxt sobre respuestas con el formato real de la API. **No se ha probado contra la testnet ni contra Binance real**, porque el entorno de desarrollo no tiene acceso. Ese es precisamente el paso 3.
 
 ## Cómo reproducirlo
 

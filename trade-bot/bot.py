@@ -7,19 +7,23 @@ Ejemplos:
   python bot.py backtest --synthetic
   python bot.py paper --symbol ETHUSDT --interval 15m
   python bot.py --config config.recommended.json paper --resume     # cartera recomendada
-  python bot.py live --exchange binance --symbol BTC/USDT --sandbox   # órdenes reales (testnet)
+  python bot.py --config config.recommended.json live --simulate --capital 1000   # ensayo sin claves
+  python bot.py --config config.recommended.json live --sandbox --capital 1000    # testnet
+  python bot.py --config config.recommended.json live --capital 500 --i-understand-the-risk  # REAL
 """
 from __future__ import annotations
 
 import argparse
 import json
 import logging
+import os
 import sys
+from pathlib import Path
 
-from tradebot.broker import CcxtBroker, PaperBroker
-from tradebot.data import fetch_binance, load_csv, synthetic
+from tradebot.broker import PaperBroker
+from tradebot.data import fetch_binance, fetch_price, load_csv, synthetic
 from tradebot.engine import Engine, backtest
-from tradebot.live import restore_state, run_live, run_portfolio
+from tradebot.live import restore_state, run_portfolio
 from tradebot.risk import RiskConfig, RiskManager
 from tradebot.strategy import STRATEGIES, make_strategy
 
@@ -94,17 +98,70 @@ def cmd_status(args, cfg):
     for sym, a in st["activos"].items():
         ops = a["operaciones"]
         n_ops += sum(1 for t in ops if t["side"] == "sell")
-        pos = f"posición {a['posicion']:.6f} @ {a['precio']:.4f} (stop {a['stop']:.4f})" if a["posicion"] > 0 else "en efectivo"
+        stop = f" (stop {a['stop']:.4f})" if a.get("stop") is not None else ""
+        pos = f"posición {a['posicion']:.6f} @ {a['precio']:.4f}{stop}" if a["posicion"] > 0 else "en efectivo"
         print(f"  {sym:<10} {a['capital']:>10,.2f}  {pos}{'  DETENIDO: ' + a['detenido'] if a['detenido'] else ''}")
     print(f"Operaciones cerradas: {n_ops}")
 
 
 def cmd_live(args, cfg):
-    if not args.sandbox and not args.i_understand_the_risk:
-        sys.exit("Modo real sin sandbox: añade --i-understand-the-risk si de verdad quieres operar dinero real.")
-    strategy, risk = build(cfg)
-    broker = CcxtBroker(args.exchange, args.symbol, sandbox=args.sandbox)
-    run_live(Engine(strategy, risk, broker), args.symbol.replace("/", ""), args.interval, args.poll)
+    """Cartera real (o testnet, o ensayo simulado) con un saldo compartido repartido por moneda."""
+    from tradebot.exchange import ExchangeClient, SleeveBroker, reconcile
+    from tradebot.fake_exchange import FakeExchange
+
+    if not (args.simulate or args.sandbox or args.i_understand_the_risk):
+        sys.exit("Dinero real: añade --i-understand-the-risk. Para practicar usa --simulate o --sandbox.")
+    if not args.capital or args.capital <= 0:
+        sys.exit("Indica cuánto capital (USDT) puede usar el bot: --capital 500")
+    mode = "ENSAYO SIMULADO" if args.simulate else ("TESTNET" if args.sandbox else "DINERO REAL")
+    state = args.state or ("estado_ensayo.json" if args.simulate else
+                           "estado_testnet.json" if args.sandbox else "estado_live.json")
+    if Path(state).exists() and not (args.resume or args.fresh):
+        sys.exit(f"Ya existe {state} (puede haber posiciones abiertas). Usa --resume para continuar "
+                 f"o --fresh para empezar de cero (las monedas compradas antes NO se venderán).")
+    symbols = [s.replace("/", "") for s in (args.symbols or cfg.get("symbols") or [args.symbol])]
+    fee = cfg.get("broker", {}).get("fee_rate", 0.001)
+
+    if args.simulate:
+        saved = json.load(open(state)).get("activos", {}) if (args.resume and Path(state).exists()) else {}
+        balances = {"USDT": sum(a["efectivo"] for a in saved.values()) if saved else args.capital}
+        for sym, a in saved.items():
+            balances[sym[:-4]] = a["posicion"]
+        ex = FakeExchange(fetch_price, balances, fee_rate=fee,
+                          slippage=cfg.get("broker", {}).get("slippage", 0.0005),
+                          bases=[s[:-4] for s in symbols])
+        client = ExchangeClient(ex)
+    else:
+        key, secret = os.getenv("TRADEBOT_API_KEY"), os.getenv("TRADEBOT_API_SECRET")
+        if not key or not secret:
+            sys.exit("Faltan las variables de entorno TRADEBOT_API_KEY y TRADEBOT_API_SECRET")
+        client = ExchangeClient.from_ccxt(args.exchange, key, secret, sandbox=args.sandbox)
+
+    quote = client.market(symbols[0])["quote"]
+    free_quote = client.free().get(quote, 0.0)
+    if not args.resume and free_quote < args.capital:
+        sys.exit(f"La cuenta solo tiene {free_quote:,.2f} {quote} libres y pediste --capital {args.capital:,.2f}")
+    each = args.capital / len(symbols)
+    min_cost = max(client.min_cost(s) for s in symbols)
+    if each * 0.1 < min_cost:
+        print(f"AVISO: {each:,.2f} {quote} por moneda es poco; con volatilidad alta las órdenes pueden "
+              f"quedar por debajo del mínimo del exchange ({min_cost} {quote}) y no ejecutarse.")
+    engines, brokers = {}, {}
+    for sym in symbols:
+        strategy, risk = build(cfg)
+        brokers[sym] = SleeveBroker(client, sym, cash=each, fee_rate=fee)
+        engines[sym] = Engine(strategy, risk, brokers[sym])
+    if args.resume:
+        restore_state(state, engines)
+    problems = reconcile(brokers)
+    for pr in problems:
+        print("CONCILIACIÓN:", pr)
+    if any(pr.startswith("Faltan") for pr in problems):
+        sys.exit("El saldo de la cuenta no cubre lo que el bot tiene reservado. Revisa la cuenta antes de seguir.")
+    print(f"== {mode} == {args.exchange}  {len(symbols)} monedas  velas {args.interval}  "
+          f"capital {args.capital:,.2f} {quote} ({each:,.2f} por moneda)  estado en {state}")
+    print(f"Estrategia: {engines[symbols[0]].strategy!r}")
+    run_portfolio(engines, args.interval, args.poll, state)
 
 
 def main(argv=None):
@@ -136,12 +193,18 @@ def main(argv=None):
     stt = sub.add_parser("status", help="resumen de la sesión de paper trading")
     stt.add_argument("--state", default="estado_bot.json")
 
-    lv = sub.add_parser("live", help="opera con órdenes reales vía ccxt")
-    common(lv, "BTC/USDT")
+    lv = sub.add_parser("live", help="opera la cartera con órdenes reales vía ccxt")
+    common(lv)
+    lv.add_argument("--symbols", nargs="+", help="por defecto, los de la config")
+    lv.add_argument("--capital", type=float, help="USDT que puede usar el bot (se reparte entre las monedas)")
     lv.add_argument("--exchange", default="binance")
+    lv.add_argument("--simulate", action="store_true", help="ensayo: exchange simulado con precios reales, sin claves")
     lv.add_argument("--sandbox", action="store_true", help="usa la testnet del exchange")
-    lv.add_argument("--i-understand-the-risk", action="store_true")
-    lv.add_argument("--poll", type=int, default=30)
+    lv.add_argument("--i-understand-the-risk", action="store_true", help="necesario para dinero real")
+    lv.add_argument("--state", help="archivo de estado (por defecto según el modo)")
+    lv.add_argument("--resume", action="store_true", help="continúa desde el archivo de estado")
+    lv.add_argument("--fresh", action="store_true", help="empieza de cero aunque exista un estado")
+    lv.add_argument("--poll", type=int, default=60)
 
     args = p.parse_args(argv)
     level = logging.INFO if (args.verbose or args.cmd != "backtest") else logging.WARNING
