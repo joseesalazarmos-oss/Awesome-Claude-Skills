@@ -104,6 +104,7 @@ export function faceD(T, o) {
 
 export function resetPoseD(T) {
   const u = T.userData;
+  u.arms.forEach(a => a.hand.rotation.set(0, 0, 0));
   u.legs.forEach(l => { l.rotation.set(0, 0, 0); l.userData.knee.rotation.set(0, 0, 0); });
   u.torso.position.set(0, 0, 0); u.torso.rotation.set(0, 0, 0);
   u.arms.forEach((a, i) => { const s = i ? 1 : -1; a.g.rotation.set(0, 0, s * .1); a.el.rotation.set(-.15, 0, 0); });
@@ -111,9 +112,45 @@ export function resetPoseD(T) {
 }
 
 // Pose de cepillarse los dientes: k = 0 (brazo abajo) .. 1 (cepillo en la boca); scrub = vaivén
+// Resuelve (una vez por personaje) la pose de cepillado: la cabeza del cepillo dentro de la boca
+// y el mango saliendo hacia el lado de la mano. Búsqueda por coordenadas sobre hombro, codo y muñeca.
+function solveBrush(T) {
+  const u = T.userData, a = u.arms[1];
+  const save = { p: T.position.clone(), r: T.rotation.clone(), s: T.scale.clone(), par: T.parent, hx: u.head.rotation.x };
+  T.position.set(0, 0, 0); T.rotation.set(0, 0, 0); T.scale.set(1, 1, 1); u.head.rotation.set(.12, 0, 0);
+  const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
+  const tipL = V3(0, -.11, .006), endL = V3(0, .05, 0);
+  const want = V3(.7, -.35, .6).normalize();
+  const P = [-1.0, -.55, -2.35, -.35, 0, 0, 0];       // g.x, g.z, el.x, el.z, wrist x,y,z
+  const apply = (q) => { a.g.rotation.set(q[0], 0, q[1]); a.el.rotation.set(q[2], 0, q[3]); a.hand.rotation.set(q[4], q[5], q[6]); };
+  const cost = (q) => {
+    apply(q); T.updateMatrixWorld(true);
+    const target = u.fc.localToWorld(V3(0, -.076, .118));
+    const tip = u.brush.localToWorld(tipL.clone()), end = u.brush.localToWorld(endL.clone());
+    const dir = end.clone().sub(tip).normalize();
+    const elb = a.el.getWorldPosition(V3(0, 0, 0));
+    const elbCost = (elb.x - .26) ** 2 * 6 + Math.max(0, elb.y - 1.1) ** 2 * 10 + (elb.z - .12) ** 2 * 3;
+    return tip.distanceToSquared(target) * 400 + (1 - dir.dot(want)) * .5 + elbCost;
+  };
+  let best = cost(P), step = .3;
+  for (let it = 0; it < 60 && step > .002; it++) {
+    let improved = false;
+    for (let i = 0; i < P.length; i++) for (const d of [step, -step]) {
+      const q = P.slice(); q[i] += d; const c = cost(q);
+      if (c < best) { best = c; P[i] = q[i]; improved = true; }
+    }
+    if (!improved) step *= .5;
+  }
+  T.position.copy(save.p); T.rotation.copy(save.r); T.scale.copy(save.s); u.head.rotation.x = save.hx;
+  u.brushSol = P; u.brushErr = best;
+  return P;
+}
 export function brushPose(T, k, scrub = 0) {
-  const a = T.userData.arms[1];
-  a.g.rotation.x = -lerp(.25, 1.0, k); a.g.rotation.z = lerp(.1, -.55, k);
-  a.el.rotation.x = -lerp(.3, 2.35, k) + Math.sin(scrub) * .06 * k; a.el.rotation.z = -.35 * k;
-  a.el.rotation.y = Math.sin(scrub) * .1 * k;
+  const u = T.userData, a = u.arms[1];
+  const P = u.brushSol || solveBrush(T);
+  const R = [-.25, .1, -.3, 0, 0, 0, 0];               // brazo en reposo
+  const q = R.map((r, i) => lerp(r, P[i], k));
+  // vaivén de cepillado desde la muñeca (el cepillo no sale de la boca)
+  q[5] += Math.sin(scrub) * .12 * k; q[6] += Math.sin(scrub * .5) * .05 * k;
+  a.g.rotation.set(q[0], 0, q[1]); a.el.rotation.set(q[2], 0, q[3]); a.hand.rotation.set(q[4], q[5], q[6]);
 }

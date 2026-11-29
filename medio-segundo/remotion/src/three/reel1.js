@@ -41,10 +41,11 @@ export function updateReel1(w, t) {
   const fearD = eo(p(t, TL.lower + 1.0, TL.lower + 2.4));
   const blD = Math.abs(t - TL.blinkD) < .09 ? 1 : (Math.abs(t - 12.2) < .08 ? 1 : 0);
   const blR = Math.abs(t - TL.blinkR) < .09 ? 1 : (Math.abs(t - 12.2 - lag) < .08 ? 1 : 0);
-  faceD(D, { blink: Math.max(tired * (1 - fearD), blD), fear: fearD * .6, wide: fearD * .25 });
+  const mB = (tt) => tt < TL.lower ? .28 + .06 * Math.sin(tt * 13) : 0;
+  faceD(D, { blink: Math.max(tired * (1 - fearD), blD), fear: fearD * .6, wide: fearD * .25, mouth: mB(t) });
   // el reflejo: tras el retraso deja de imitar el miedo y se queda mirando fijo
   const stare = eo(p(t, TL.lower + TL.delay + .8, TL.lower + TL.delay + 2.2));
-  faceD(Rf, { blink: Math.max(tired * (1 - stare), blR), wide: stare * .35 + (t > TL.blinkR + .2 ? .3 * eo(p(t, TL.blinkR + .2, TL.blinkR + 1.2)) : 0) });
+  faceD(Rf, { mouth: mB(tr), blink: Math.max(tired * (1 - stare), blR), wide: stare * .35 + (t > TL.blinkR + .2 ? .3 * eo(p(t, TL.blinkR + .2, TL.blinkR + 1.2)) : 0) });
   D.userData.head.rotation.x = t < TL.lower ? .12 : lerp(.12, -.02, eo(p(t, TL.lower, TL.lower + .8)));
   Rf.userData.head.rotation.x = tr < TL.lower ? .12 : lerp(.12, -.02, eo(p(tr, TL.lower, TL.lower + .8)));
   if (t > TL.lower + TL.delay + 1.2) Rf.userData.head.rotation.z = .06 * eo(p(t, TL.lower + TL.delay + 1.2, TL.lower + TL.delay + 3));
