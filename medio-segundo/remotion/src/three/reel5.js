@@ -51,7 +51,8 @@ const phoneCam = (w, fov = 34) => { w.camera.position.copy(w.pcam.position); w.c
 export function updateReel5(w, t, gl, scene) {
   const { D, Rf, setCam, lights, setGlass, faceD } = w;
   w.Dp.visible = false; w.Rd.visible = false; w.phone.visible = false; w.faceFill.intensity = 0;
-  w.screenM.map = null; w.screenM.color.set(0x0a0b0d); w.screenL.intensity = 0;
+  if (w.screenM.map !== w.rt.texture) { w.screenM.map = w.rt.texture; w.screenM.needsUpdate = true; }
+  w.screenM.color.set(0x050506); w.screenL.intensity = 0;
   for (const T of [D, Rf]) { w.resetPoseD(T); T.position.set(0, 0, .8); T.rotation.set(0, Math.PI, 0); T.visible = true; T.userData.brush.visible = false; }
   w.root.visible = true; setGlass({ fog: 0, hands: false, writing: 0, breath: 0 });
   w.resetPoseD(w.Rp); w.Rp.userData.brush.visible = false;
@@ -105,7 +106,7 @@ export function updateReel5(w, t, gl, scene) {
     setCam(vlerp(V(20.8, 1.42, 2.4), V(20.68, 1.38, 2.15), k), V(20.3, 1.0, .5), 46);
   } else if (!selfie) {
     // sobre el hombro: en la pantalla negra, su reflejo sonríe; él no
-    w.renderPhone(gl, scene); w.screenM.map = w.rt.texture; w.screenM.color.set(0x8a94a6); w.screenL.intensity = .9;
+    w.renderPhone(gl, scene); w.screenM.color.set(0x8a94a6); w.screenL.intensity = .9;
     const k = eio(p(t, TL5.screen, TL5.cam));
     setCam(vlerp(V(20.82, 1.45, .5), V(20.6, 1.34, .64), k), V(20.29, 1.02, .88), lerp(40, 24, k));
   } else {
