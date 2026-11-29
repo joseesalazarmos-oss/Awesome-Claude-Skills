@@ -35,7 +35,7 @@ const Captions: React.FC<{ t: number }> = ({ t }) => {
   if (!c) return null;
   const cta = c.line === 4, sfx = c.line === 9;
   const close = t < TL.hookEnd || (t >= TL.close && t < TL.door);
-  const top = sfx ? 880 : cta ? 760 : close ? 1740 : t < TL.wide ? 1560 : t >= TL.door ? 1500 : 1600;
+  const top = sfx ? 880 : cta ? 300 : (t >= TL.close && t < TL.door) ? 330 : close ? 1740 : t < TL.wide ? 1560 : t >= TL.door ? 1500 : 1600;
   const exit = interpolate(t, [c.end - .15, c.end], [1, 0], clamp);
   return (
     <div style={{ position: 'absolute', left: 70, right: 70, top, textAlign: 'center', opacity: exit,
@@ -109,7 +109,7 @@ export const Reel3: React.FC = () => {
         MEDIO SEGUNDO · PARTE 3/5
       </div>
       {t > 26.3 && (
-        <div style={{ position: 'absolute', top: 1290, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}>
+        <div style={{ position: 'absolute', top: 1640, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}>
           <div style={{ transform: `scale(${part})`, opacity: Math.min(1, part * 1.4), fontFamily: SANS, fontWeight: 800, fontSize: 46, letterSpacing: 6, color: '#fff', background: RED, borderRadius: 60, padding: '18px 46px', boxShadow: '0 0 40px rgba(255,77,66,.45)' }}>
             PARTE 4 →
           </div>
