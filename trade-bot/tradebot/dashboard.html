@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Panel del trade bot</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<meta name="theme-color" content="#257de0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Trade bot">
 <style>
   :root {
     color-scheme: light;
@@ -137,10 +144,54 @@
   .grid2 { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .grid2 > * { min-width: 0; }
   .chart text.halo { paint-order: stroke; stroke: var(--surface-1); stroke-width: 4px; stroke-linejoin: round; }
+  .controls { display: none; margin-bottom: 14px; }
+  .controls.show { display: block; }
+  .controls .row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  .run-state { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; margin-right: auto; }
+  .run-state small { font-weight: 400; color: var(--text-secondary); }
+  .btn {
+    appearance: none; font: inherit; font-weight: 600; min-height: 44px; padding: 0 16px; border-radius: 10px;
+    border: 1px solid var(--border); background: var(--surface-1); color: var(--text-primary); cursor: pointer;
+    touch-action: manipulation;
+  }
+  .btn:hover { background: var(--hover); }
+  .btn.primary { background: var(--series-1); border-color: transparent; color: #fff; }
+  .btn.danger { background: var(--status-critical); border-color: transparent; color: #fff; }
+  .btn.primary:hover, .btn.danger:hover { filter: brightness(1.06); }
+  .btn.small { min-height: 36px; padding: 0 12px; font-size: 13px; }
+  .btn:disabled { opacity: .5; cursor: default; }
+  .btn:focus-visible { outline: 2px solid var(--series-1); outline-offset: 2px; }
+  .orders { margin: 12px 0 0; padding: 0; list-style: none; font-size: 13px; color: var(--text-secondary); }
+  .orders li { display: flex; gap: 8px; align-items: flex-start; padding: 4px 0; }
+  .orders li svg { margin-top: 2px; flex: none; }
+  .orders b { color: var(--text-primary); font-weight: 600; }
+  dialog {
+    border: 1px solid var(--border); border-radius: 14px; background: var(--surface-1); color: var(--text-primary);
+    padding: 20px; width: min(92vw, 380px); box-shadow: 0 12px 40px rgba(0,0,0,.25);
+  }
+  dialog::backdrop { background: rgba(0,0,0,.45); }
+  dialog h3 { margin: 0 0 8px; font-size: 17px; }
+  dialog p { margin: 0 0 16px; color: var(--text-secondary); }
+  dialog .actions { display: flex; gap: 10px; justify-content: flex-end; }
+  dialog input {
+    width: 100%; min-height: 44px; font: inherit; font-size: 16px; padding: 0 12px; margin: 0 0 12px;
+    border-radius: 10px; border: 1px solid var(--axis); background: var(--page); color: var(--text-primary);
+  }
+  dialog .err { color: var(--bad-text); margin: 10px 0 0; font-size: 13px; min-height: 1em; }
+  .toast {
+    position: fixed; left: 50%; bottom: max(20px, env(safe-area-inset-bottom)); transform: translate(-50%, 20px);
+    opacity: 0; transition: opacity .2s, transform .2s; pointer-events: none; z-index: 10;
+    background: var(--text-primary); color: var(--surface-1); padding: 10px 16px; border-radius: 10px;
+    font-size: 14px; max-width: calc(100vw - 32px); box-shadow: 0 6px 20px rgba(0,0,0,.2);
+  }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+  td.act { text-align: right; }
   footer { margin-top: 18px; color: var(--text-secondary); font-size: 12px; }
   footer code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; overflow-wrap: anywhere; }
   .stale { opacity: .55; transition: opacity .2s; }
   @media (max-width: 560px) {
+    .run-state { width: 100%; }
+    .controls .row .btn { flex: 1 1 0; }
     .hero .value { font-size: 40px; }
     .chart { height: 220px; }
     .hide-sm { display: none; }
@@ -157,6 +208,15 @@
   </header>
 
   <div class="banner" id="banner" role="status"></div>
+
+  <section class="card controls" id="controls" aria-label="Control del bot">
+    <div class="row">
+      <span class="run-state" id="run-state"></span>
+      <button class="btn" id="btn-pause" type="button">Pausar</button>
+      <button class="btn danger" id="btn-closeall" type="button">Vender todo</button>
+    </div>
+    <ul class="orders" id="orders"></ul>
+  </section>
 
   <section class="card hero" aria-label="Capital">
     <div>
@@ -207,7 +267,7 @@
         <table>
           <thead><tr>
             <th>Moneda</th><th>Estado</th><th class="num">Capital</th><th class="num">Resultado</th>
-            <th class="num hide-sm">Precio</th><th class="num">Stop</th><th>Señal de compra</th>
+            <th class="num hide-sm">Precio</th><th class="num">Stop</th><th>Señal de compra</th><th class="act" id="act-col"><span class="hide-sm">Acción</span></th>
           </tr></thead>
           <tbody id="coins"></tbody>
         </table>
@@ -231,6 +291,20 @@
 
   <footer id="footer"></footer>
 </div>
+
+<dialog id="dlg">
+  <form method="dialog">
+    <h3 id="dlg-title"></h3>
+    <p id="dlg-text"></p>
+    <input id="dlg-input" type="password" autocomplete="current-password" placeholder="Contraseña del panel" hidden>
+    <div class="actions">
+      <button class="btn" value="cancel" type="submit" formnovalidate>Cancelar</button>
+      <button class="btn primary" id="dlg-ok" value="ok" type="submit">Confirmar</button>
+    </div>
+    <p class="err" id="dlg-err" role="alert"></p>
+  </form>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
 "use strict";
@@ -332,7 +406,11 @@ function drawChart(hist, killLevel) {
   for (const v of ticks) {
     add("line", { x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v), stroke: v === y0 ? "var(--axis)" : "var(--grid)", "stroke-width": 1 });
     const tx = add("text", { x: m.l - 8, y: Y(v) + 4, "text-anchor": "end" });
-    tx.textContent = compact ? new Intl.NumberFormat("es-ES", { notation: "compact", maximumFractionDigits: 1 }).format(v) : nf0.format(v);
+    const stepT = ticks.length > 1 ? ticks[1] - ticks[0] : 1;
+    const dec = stepT >= 1 ? 0 : Math.min(4, Math.ceil(-Math.log10(stepT)));
+    tx.textContent = compact && stepT >= 1000
+      ? new Intl.NumberFormat("es-ES", { notation: "compact", maximumFractionDigits: 1 }).format(v)
+      : new Intl.NumberFormat("es-ES", { minimumFractionDigits: dec, maximumFractionDigits: dec }).format(v);
   }
   const nx = Math.max(2, Math.min(6, Math.floor((W - m.l - m.r) / 110)));
   const spanDays = (t1 - t0) / 864e5;
@@ -426,6 +504,7 @@ function render(s) {
   if (kind === "crit") msgs.push(["crit", "El bot no actualiza el estado desde ", ago(s.actualizado) + ". ¿Está en marcha?"]);
   if (halted.length) msgs.push(["crit", "Bot detenido: ", halted[0][1].detenido]);
   if (pending.length) msgs.push(["warn", "Venta pendiente de reintento en ", pending.map(([k]) => coin(k)).join(", ")]);
+  if (meta.pausado) msgs.push(["warn", "Bot en pausa: ", "no abrirá posiciones nuevas. Los stops y las ventas siguen activos."]);
   if (mode === "DEMO") msgs.push(["warn", "Datos de ejemplo: ", `repetición de la estrategia sobre ${meta.demo_periodo || "datos históricos"}. No es tu bot.`]);
   if (msgs.length) {
     banner.className = "banner show";
@@ -520,7 +599,9 @@ function render(s) {
       el("td", { class: "num " + dirClass(res) }, signedMoney(res), el("div", { class: "muted", style: "font-size:12px" }, pct1.format(resPct))),
       el("td", { class: "num hide-sm" }, price(a.precio)),
       stopCell,
-      el("td", {}, vote)));
+      el("td", {}, vote),
+      ...(s.control ? [el("td", { class: "act" }, a.posicion > 0 && a.stop != null && !a.venta_pendiente
+        ? sellButton(sym) : "")] : [])));
   }
   $("coins-sub").textContent = `Capital inicial por moneda ${money(perStart)} USDT · la marca vertical de cada barra indica los votos necesarios para comprar`;
 
@@ -545,8 +626,116 @@ function render(s) {
   $("footer").replaceChildren(
     el("div", {}, "Archivo de estado: ", el("code", {}, s.archivo || "")),
     el("div", {}, "Estrategia: ", el("code", {}, meta.estrategia || "—")),
-    el("div", {}, `Se actualiza cada ${REFRESH_MS / 1000} s. Este panel solo muestra datos: no envía órdenes.`));
+    el("div", {}, `Se actualiza cada ${REFRESH_MS / 1000} s. ` + (s.control
+      ? "Controles activos: pausar, reanudar y vender a USDT. Desde aquí no se puede comprar."
+      : "Panel de solo lectura (arráncalo con --control para operar).")));
+  renderControls(s);
 }
+
+/* ---------- controles (pausar / reanudar / vender) ---------- */
+let token = null;
+try { token = sessionStorage.getItem("tb_token"); } catch (e) { /* almacenamiento no disponible */ }
+function saveToken(t) { token = t; try { t ? sessionStorage.setItem("tb_token", t) : sessionStorage.removeItem("tb_token"); } catch (e) {} }
+
+function toast(text) {
+  const t = $("toast"); t.textContent = text; t.classList.add("show");
+  clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove("show"), 3500);
+}
+
+function ask({ title, text, ok = "Confirmar", danger = false, password = false, error = "" }) {
+  const dlg = $("dlg");
+  $("dlg-title").textContent = title;
+  $("dlg-text").textContent = text;
+  $("dlg-err").textContent = error;
+  const input = $("dlg-input"); input.hidden = !password; input.value = ""; input.required = password;
+  const okBtn = $("dlg-ok"); okBtn.textContent = ok; okBtn.className = "btn " + (danger ? "danger" : "primary");
+  return new Promise((resolve) => {
+    dlg.addEventListener("close", () => resolve(dlg.returnValue === "ok" ? (password ? input.value : "ok") : null), { once: true });
+    dlg.returnValue = "";
+    dlg.showModal();
+    (password ? input : okBtn).focus();
+  });
+}
+
+async function ensureLogin() {
+  if (token) return true;
+  let error = "";
+  for (let i = 0; i < 5; i++) {
+    const pw = await ask({ title: "Contraseña del panel", text: "Necesaria para enviar órdenes al bot.", ok: "Entrar", password: true, error });
+    if (pw === null) return false;
+    try {
+      const r = await fetch("api/login", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ password: pw }) });
+      const d = await r.json();
+      if (r.ok) { saveToken(d.token); return true; }
+      error = d.error || "No se pudo entrar";
+      if (r.status === 429) { toast(error); return false; }
+    } catch (e) { toast("Sin conexión con el panel"); return false; }
+  }
+  return false;
+}
+
+async function sendCommand(accion, simbolo) {
+  for (let attempt = 0; attempt < 2; attempt++) {
+    if (!(await ensureLogin())) return;
+    try {
+      const r = await fetch("api/command", { method: "POST",
+        headers: { "Content-Type": "application/json", "Authorization": "Bearer " + token },
+        body: JSON.stringify({ accion, simbolo }) });
+      const d = await r.json();
+      if (r.status === 401) { saveToken(null); continue; }
+      if (!r.ok) { toast(d.error || "No se pudo enviar la orden"); return; }
+      toast("Orden enviada. El bot la ejecuta en unos segundos.");
+      setTimeout(load, 1500); setTimeout(load, 4000);
+      return;
+    } catch (e) { toast("Sin conexión con el panel"); return; }
+  }
+}
+
+function sellButton(sym) {
+  const b = el("button", { class: "btn small", type: "button" }, "Vender");
+  b.setAttribute("aria-label", `Vender ${coin(sym)}`);
+  b.addEventListener("click", async () => {
+    const ok = await ask({ title: `¿Vender ${coin(sym)}?`, text: `Se vende toda la posición de ${coin(sym)} a USDT a precio de mercado. El bot no la volverá a comprar hasta una nueva señal.`, ok: `Vender ${coin(sym)}`, danger: true });
+    if (ok) sendCommand("cerrar", sym);
+  });
+  return b;
+}
+
+const ACTION_LABEL = { pausar: "Pausar", reanudar: "Reanudar", cerrar: "Vender", cerrar_todo: "Vender todo" };
+function renderControls(s) {
+  const box = $("controls");
+  box.className = "card controls" + (s.control ? " show" : "");
+  $("act-col").style.display = s.control ? "" : "none";
+  if (!s.control) return;
+  const paused = !!(s.meta || {}).pausado;
+  const st = $("run-state"); st.replaceChildren();
+  st.append(icon(paused ? "warn" : "ok"), paused ? "En pausa" : "Operando",
+    el("small", {}, paused ? " · no abre posiciones nuevas" : " · sigue las señales"));
+  const pb = $("btn-pause");
+  pb.textContent = paused ? "Reanudar" : "Pausar";
+  pb.className = "btn" + (paused ? " primary" : "");
+  pb.dataset.accion = paused ? "reanudar" : "pausar";
+  const list = $("orders"); list.replaceChildren();
+  if (s.ordenes_en_cola) list.append(el("li", {}, icon("warn"), `${s.ordenes_en_cola} orden(es) esperando a que el bot las lea…`));
+  for (const c of (s.comandos || []).slice(-3).reverse()) {
+    list.append(el("li", {}, icon(c.ok ? "ok" : "crit"),
+      el("span", {}, el("b", {}, `${ACTION_LABEL[c.accion] || c.accion}${c.simbolo ? " " + coin(c.simbolo) : ""}`),
+        ` · ${fmtDate(c.ejecutada || c.hora)} · ${c.origen} — ${c.resultado || ""}`)));
+  }
+}
+
+$("btn-pause").addEventListener("click", async () => {
+  const accion = $("btn-pause").dataset.accion || "pausar";
+  if (accion === "pausar") {
+    const ok = await ask({ title: "¿Pausar el bot?", text: "No abrirá posiciones nuevas. Las que tiene abiertas siguen protegidas por sus stops y se venden con normalidad.", ok: "Pausar" });
+    if (!ok) return;
+  }
+  sendCommand(accion);
+});
+$("btn-closeall").addEventListener("click", async () => {
+  const ok = await ask({ title: "¿Vender todo?", text: "Se venden TODAS las monedas del bot a USDT a precio de mercado y el bot queda en pausa. Las monedas que ya tuvieras fuera del bot no se tocan.", ok: "Vender todo", danger: true });
+  if (ok) sendCommand("cerrar_todo");
+});
 
 function renderError(msg) {
   const banner = $("banner");

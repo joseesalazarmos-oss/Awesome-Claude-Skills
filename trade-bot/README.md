@@ -78,7 +78,63 @@ python bot.py dashboard --demo                       # datos de ejemplo: la estr
 - cada moneda con su estado, stop y lo cerca que está de la señal de compra (votos del ensamble)
 - últimas operaciones con su resultado
 
-Avisa si el bot deja de actualizar, si hay una venta pendiente o si se ha detenido. Solo muestra datos: no puede enviar órdenes. Por defecto solo es accesible desde tu equipo (`127.0.0.1`). Con `--host 0.0.0.0` se ve desde la red local, pero **no tiene contraseña**.
+Avisa si el bot deja de actualizar, si está en pausa, si hay una venta pendiente o si se ha detenido. Por defecto solo muestra datos; con `--control` añade botones (ver abajo). Por defecto solo es accesible desde tu equipo (`127.0.0.1`). Con `--host 0.0.0.0` se ve desde la red local, pero **no tiene contraseña**.
+
+## Control desde el móvil
+
+Hay tres vías, y todas usan el mismo buzón de órdenes del bot. **Solo existen cuatro órdenes, y ninguna puede comprar, retirar fondos ni cambiar la configuración:**
+
+| Orden | Qué hace |
+|---|---|
+| pausar | no abre posiciones nuevas; los stops y las ventas siguen funcionando |
+| reanudar | vuelve a operar con las señales |
+| cerrar BTC | vende ya esa moneda a USDT |
+| cerrar_todo | vende todas las monedas a USDT y pausa el bot |
+
+El bot ejecuta las órdenes en unos 3 segundos. La pausa se mantiene aunque reinicies el bot.
+
+### 1. Telegram (recomendado: funciona desde cualquier sitio, sin abrir puertos)
+
+```bash
+# una sola vez: crea un bot con @BotFather en Telegram y copia el token
+export TRADEBOT_TELEGRAM_TOKEN="123456:ABC..."
+python bot.py telegram-setup                 # envía /start a tu bot y te dice tu chat id
+export TRADEBOT_TELEGRAM_CHAT="123456789"
+
+# arranca el bot con --telegram (paper o live)
+python bot.py --config config.recommended.json paper --telegram
+python bot.py --config config.recommended.json live --capital 500 --i-understand-the-risk --telegram
+```
+
+En el chat aparece un teclado con 📊 Estado, 🪙 Monedas, ⏸ Pausar, ▶️ Reanudar y 🛑 Vender todo. También se puede escribir `/cerrar BTC`. Además, el bot **te avisa** de cada compra, cada venta, los frenos y los arranques.
+
+Seguridad:
+- Solo obedece a tu chat id.
+- Vender pide confirmación con un botón que caduca a los 60 s.
+- El token nunca aparece en los registros.
+
+### 2. Panel web con botones (misma wifi, o desde cualquier sitio con Tailscale)
+
+```bash
+export TRADEBOT_PANEL_PASSWORD="una-contraseña-larga"
+python bot.py dashboard --control --host 0.0.0.0 --state estado_live.json
+# muestra la dirección para el móvil, p. ej. http://192.168.1.20:8050
+```
+
+El panel añade un botón para pausar o reanudar, otro de "Vender todo" y un "Vender" en cada moneda con posición. Todo pide confirmación, y la contraseña se pide una vez por sesión. Desde el navegador del móvil, "Añadir a pantalla de inicio" lo deja como una app.
+
+Seguridad:
+- Bloquea durante 10 minutos tras 5 contraseñas incorrectas.
+- Rechaza peticiones de otras webs (CSRF).
+- La conexión es HTTP sin cifrar: úsalo en la wifi de casa o con [Tailscale](https://tailscale.com) (VPN gratuita) para verlo fuera. **Nunca abras el puerto en el router.**
+
+### 3. Terminal (por SSH, por ejemplo con Termius)
+
+```bash
+python bot.py orden pausar --state estado_live.json
+python bot.py orden cerrar BTC --state estado_live.json
+python bot.py status --state estado_live.json
+```
 
 ## Estrategias disponibles
 
@@ -94,7 +150,7 @@ Todas admiten `stop_atr`, `take_profit_atr`, `trail_atr` y `trend_period`. El ri
 ## Estructura
 
 ```
-bot.py                  CLI: backtest / paper / status / live (cartera) / dashboard
+bot.py                  CLI: backtest / paper / status / live (cartera) / dashboard / orden / telegram-setup
 research.py             búsqueda de parámetros + walk-forward + deflated Sharpe
 validate.py             pruebas de estrés de una configuración, como la ejecuta el bot
 config.recommended.json configuración elegida
@@ -107,8 +163,10 @@ tradebot/exchange.py    SleeveBroker: subcuentas en un exchange real vía ccxt
 tradebot/fake_exchange.py exchange simulado con reglas de Binance (ensayo y pruebas)
 tradebot/engine.py      motor común (backtest y vivo) + métricas
 tradebot/live.py        bucle en vivo para varios símbolos, con guardado y reanudación del estado
-tradebot/dashboard.py   panel web local (servidor + dashboard.html)
+tradebot/dashboard.py   panel web (servidor + dashboard.html), con controles opcionales
+tradebot/control.py     buzón de órdenes manuales (pausar / reanudar / vender)
+tradebot/telegram.py    avisos y control por Telegram
 tradebot/stats.py       deflated Sharpe, PSR, bootstrap
 tradebot/data.py        datos de Binance (con caché), CSV o sintéticos
-tests/                  26 pruebas (pytest): ausencia de sesgo de futuro, paridad vivo/backtest/paper y fallos de red
+tests/                  39 pruebas (pytest): ausencia de sesgo de futuro, paridad vivo/backtest/paper y fallos de red
 ```

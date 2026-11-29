@@ -9,6 +9,9 @@ Ejemplos:
   python bot.py --config config.recommended.json paper --resume     # cartera recomendada
   python bot.py --config config.recommended.json live --simulate --capital 1000   # ensayo sin claves
   python bot.py dashboard --state estado_bot.json                                 # panel web
+  python bot.py dashboard --control --host 0.0.0.0                                # panel con botones (móvil)
+  python bot.py --config config.recommended.json paper --telegram                 # control por Telegram
+  python bot.py orden pausar                                                      # orden desde la terminal
   python bot.py --config config.recommended.json live --sandbox --capital 1000    # testnet
   python bot.py --config config.recommended.json live --capital 500 --i-understand-the-risk  # REAL
 """
@@ -76,6 +79,21 @@ def cmd_backtest(args, cfg):
         print(f"\nGráfico guardado en {args.plot}")
 
 
+def make_notifier(args, state: str):
+    """Arranca Telegram si se pidió con --telegram. Devuelve el notificador (o None)."""
+    if not getattr(args, "telegram", False):
+        return None
+    from tradebot.telegram import TelegramBot
+
+    token, chat = os.getenv("TRADEBOT_TELEGRAM_TOKEN"), os.getenv("TRADEBOT_TELEGRAM_CHAT")
+    if not token or not chat:
+        sys.exit("Para --telegram define TRADEBOT_TELEGRAM_TOKEN y TRADEBOT_TELEGRAM_CHAT "
+                 "(ver `python bot.py telegram-setup`).")
+    tg = TelegramBot(token, chat, state)
+    tg.start()
+    return tg
+
+
 def cmd_paper(args, cfg):
     symbols = args.symbols or cfg.get("symbols") or [args.symbol]
     engines = {}
@@ -89,13 +107,16 @@ def cmd_paper(args, cfg):
     if args.resume:
         restore_state(args.state, engines)
     meta = {"modo": "PAPER", "estrategia": repr(engines[symbols[0]].strategy), "exchange": None}
-    run_portfolio(engines, args.interval, args.poll, args.state, meta=meta, resume=args.resume)
+    notifier = make_notifier(args, args.state)
+    run_portfolio(engines, args.interval, args.poll, args.state, meta=meta, resume=args.resume,
+                  notifier=notifier)
 
 
 def cmd_status(args, cfg):
     """Resumen de la sesión de paper trading guardada."""
     st = json.load(open(args.state, encoding="utf-8"))
-    print(f"Capital total: {st['capital_total']:,.2f}")
+    print(f"Capital total: {st['capital_total']:,.2f}"
+          + ("   ⏸ EN PAUSA (no abre posiciones nuevas)" if (st.get("meta") or {}).get("pausado") else ""))
     n_ops = 0
     for sym, a in st["activos"].items():
         ops = a["operaciones"]
@@ -104,19 +125,63 @@ def cmd_status(args, cfg):
         pos = f"posición {a['posicion']:.6f} @ {a['precio']:.4f}{stop}" if a["posicion"] > 0 else "en efectivo"
         print(f"  {sym:<10} {a['capital']:>10,.2f}  {pos}{'  DETENIDO: ' + a['detenido'] if a['detenido'] else ''}")
     print(f"Operaciones cerradas: {n_ops}")
+    for c in (st.get("comandos") or [])[-5:]:
+        print(f"  orden {c['accion']} {c.get('simbolo') or ''} ({c['origen']}, {c.get('ejecutada', '')[:16]}): "
+              f"{'OK' if c.get('ok') else 'ERROR'} – {c.get('resultado', '')}")
 
 
 def cmd_dashboard(args, cfg):
     from tradebot.dashboard import demo_state, serve
 
     state = args.state
+    password = None
+    if args.control:
+        if args.demo:
+            sys.exit("--control no tiene sentido con --demo: no hay ningún bot que ejecute las órdenes.")
+        password = os.getenv("TRADEBOT_PANEL_PASSWORD")
+        if password and len(password) < 8:
+            sys.exit("TRADEBOT_PANEL_PASSWORD debe tener al menos 8 caracteres.")
+        if not password:
+            import secrets
+            password = secrets.token_urlsafe(9)
+            print(f"Contraseña del panel para esta sesión: {password}\n"
+                  f"(fija una propia con: export TRADEBOT_PANEL_PASSWORD=...)")
     if args.demo:
         if not cfg:
             cfg = load_config("config.recommended.json")
         state = state if state != "estado_bot.json" else "estado_demo.json"
         print(f"Generando datos de ejemplo desde {args.demo_desde}…")
         demo_state(cfg, args.demo_desde, args.demo_hasta, state)
-    serve(state, args.host, args.port, open_browser=not args.no_browser)
+    serve(state, args.host, args.port, open_browser=not args.no_browser, control_password=password)
+
+
+def cmd_orden(args, cfg):
+    """Envía una orden al bot en marcha (por ejemplo, por SSH desde el móvil)."""
+    from tradebot.control import Inbox, inbox_path
+
+    if not Path(args.state).exists():
+        sys.exit(f"No existe {args.state}: ¿está el bot en marcha con ese archivo de estado?")
+    cmd = Inbox(inbox_path(args.state)).put(args.accion, args.simbolo, origin="terminal")
+    print(f"Orden enviada ({cmd['accion']} {cmd['simbolo'] or ''}). El bot la ejecuta en unos segundos; "
+          f"mira el resultado con: python bot.py status --state {args.state}")
+
+
+def cmd_telegram_setup(args, cfg):
+    from tradebot.telegram import TelegramError, discover_chat_id
+
+    token = os.getenv("TRADEBOT_TELEGRAM_TOKEN")
+    if not token:
+        sys.exit("Primero crea un bot con @BotFather en Telegram y haz:\n"
+                 "  export TRADEBOT_TELEGRAM_TOKEN=\"123456:ABC...\"")
+    try:
+        chat = discover_chat_id(token)
+    except TelegramError as ex:
+        sys.exit(f"Telegram rechazó el token o no responde ({ex}).")
+    if not chat:
+        sys.exit("No llegó ningún mensaje. Envía /start a tu bot y vuelve a probar.")
+    print(f"Tu chat id es {chat}. Guárdalo:\n  export TRADEBOT_TELEGRAM_CHAT=\"{chat}\"\n"
+          "Después arranca el bot con --telegram, por ejemplo:\n"
+          "  python bot.py --config config.recommended.json paper --telegram")
 
 
 def cmd_live(args, cfg):
@@ -183,7 +248,8 @@ def cmd_live(args, cfg):
     print(f"Estrategia: {engines[symbols[0]].strategy!r}")
     meta = {"modo": mode, "estrategia": repr(engines[symbols[0]].strategy), "exchange": args.exchange,
             "capital_asignado": args.capital}
-    run_portfolio(engines, args.interval, args.poll, state, meta=meta, resume=args.resume)
+    notifier = make_notifier(args, state)
+    run_portfolio(engines, args.interval, args.poll, state, meta=meta, resume=args.resume, notifier=notifier)
 
 
 def main(argv=None):
@@ -211,6 +277,7 @@ def main(argv=None):
     pp.add_argument("--poll", type=int, default=60, help="segundos entre consultas")
     pp.add_argument("--state", default="estado_bot.json", help="archivo donde se guarda el estado")
     pp.add_argument("--resume", action="store_true", help="reanuda desde el archivo de estado")
+    pp.add_argument("--telegram", action="store_true", help="avisos y control desde Telegram")
 
     stt = sub.add_parser("status", help="resumen de la sesión de paper trading")
     stt.add_argument("--state", default="estado_bot.json")
@@ -222,9 +289,18 @@ def main(argv=None):
     db.add_argument("--port", type=int, default=8050)
     db.add_argument("--host", default="127.0.0.1", help="0.0.0.0 para verlo desde otros equipos (sin contraseña)")
     db.add_argument("--no-browser", action="store_true", help="no abrir el navegador")
+    db.add_argument("--control", action="store_true",
+                    help="añade botones para pausar/reanudar/vender (con contraseña)")
     db.add_argument("--demo", action="store_true", help="datos de ejemplo: repite la estrategia sobre el pasado")
     db.add_argument("--demo-desde", default="2024-01-01")
     db.add_argument("--demo-hasta", default="2024-12-31")
+
+    od = sub.add_parser("orden", help="envía una orden al bot en marcha")
+    od.add_argument("accion", choices=["pausar", "reanudar", "cerrar", "cerrar_todo"])
+    od.add_argument("simbolo", nargs="?", help="para 'cerrar': BTC, ETH…")
+    od.add_argument("--state", default="estado_bot.json", help="archivo de estado del bot (p. ej. estado_live.json)")
+
+    sub.add_parser("telegram-setup", help="averigua tu chat id para el control por Telegram")
 
     lv = sub.add_parser("live", help="opera la cartera con órdenes reales vía ccxt")
     common(lv)
@@ -238,6 +314,7 @@ def main(argv=None):
     lv.add_argument("--resume", action="store_true", help="continúa desde el archivo de estado")
     lv.add_argument("--fresh", action="store_true", help="empieza de cero aunque exista un estado")
     lv.add_argument("--poll", type=int, default=60)
+    lv.add_argument("--telegram", action="store_true", help="avisos y control desde Telegram")
 
     args = p.parse_args(argv)
     level = logging.INFO if (args.verbose or args.cmd != "backtest") else logging.WARNING
@@ -246,7 +323,7 @@ def main(argv=None):
     if hasattr(args, "interval"):
         args.interval = args.interval or cfg.get("interval", "1h")
     {"backtest": cmd_backtest, "paper": cmd_paper, "live": cmd_live, "status": cmd_status,
-     "dashboard": cmd_dashboard}[args.cmd](args, cfg)
+     "dashboard": cmd_dashboard, "orden": cmd_orden, "telegram-setup": cmd_telegram_setup}[args.cmd](args, cfg)
 
 
 if __name__ == "__main__":

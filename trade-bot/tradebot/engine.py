@@ -38,6 +38,7 @@ class Engine:
         self.pos: OpenPosition | None = None
         self.pending_exit: str | None = None   # venta que falló y hay que reintentar
         self.last_info: dict = {}               # última vela vista (para el panel)
+        self.paused = False                     # orden manual: no abrir posiciones nuevas
 
     # -- acciones --------------------------------------------------------
     def open_long(self, price: float, atr_value: float, time: str, vol: float | None = None) -> None:
@@ -103,7 +104,9 @@ class Engine:
 
     def on_live_close(self, bar, price: float, time: str) -> None:
         """Vela recién cerrada: ejecuta su señal al precio actual de mercado."""
-        if bar["signal"] == 1 and self.pos is None:
+        if bar["signal"] == 1 and self.pos is None and self.paused:
+            log.info("%s señal de compra ignorada: bot en pausa", time)
+        elif bar["signal"] == 1 and self.pos is None:
             self.open_long(price, bar["atr"], time, bar.get("vol"))
         elif bar["signal"] == -1 and self.pos is not None:
             self.close(price, time, "señal de salida")
