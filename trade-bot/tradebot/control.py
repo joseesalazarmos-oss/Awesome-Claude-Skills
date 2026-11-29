@@ -134,6 +134,10 @@ def execute(cmd: dict, engines: dict, prices: dict, session: dict, price_fn=None
     return result
 
 
+def _es(v: float) -> str:
+    return f"{v:,.6g}".replace(",", "X").replace(".", ",").replace("X", ".")
+
+
 def _close_one(sym: str, engine, prices: dict, price_fn, origin: str) -> tuple[bool, str]:
     coin = sym[:-4]
     if engine.broker.position <= 0 and engine.pos is None:
@@ -146,5 +150,5 @@ def _close_one(sym: str, engine, prices: dict, price_fn, origin: str) -> tuple[b
     before = engine.broker.position
     done = engine.close(price, _now(), f"manual ({origin})")
     if done:
-        return True, f"{coin} vendido ({before:.6g} a ~{price:.6g})"
+        return True, f"{coin} vendido ({_es(before)} a ~{_es(price)} USDT)"
     return False, f"{coin}: la venta no se completó; se reintentará sola"

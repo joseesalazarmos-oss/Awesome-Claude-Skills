@@ -93,25 +93,53 @@ Hay tres vías, y todas usan el mismo buzón de órdenes del bot. **Solo existen
 
 El bot ejecuta las órdenes en unos 3 segundos. La pausa se mantiene aunque reinicies el bot.
 
-### 1. Telegram (recomendado: funciona desde cualquier sitio, sin abrir puertos)
+### 1. Telegram (recomendado: avisos y control desde cualquier sitio, sin abrir puertos)
 
-```bash
-# una sola vez: crea un bot con @BotFather en Telegram y copia el token
-export TRADEBOT_TELEGRAM_TOKEN="123456:ABC..."
-python bot.py telegram-setup                 # envía /start a tu bot y te dice tu chat id
-export TRADEBOT_TELEGRAM_CHAT="123456789"
+**Configuración (una vez, ~2 minutos):**
 
-# arranca el bot con --telegram (paper o live)
-python bot.py --config config.recommended.json paper --telegram
-python bot.py --config config.recommended.json live --capital 500 --i-understand-the-risk --telegram
-```
+1. En Telegram, busca **@BotFather**, envíale `/newbot` y elige nombre y usuario. Te dará un token.
+2. Ejecuta el asistente:
+   ```bash
+   python bot.py telegram-setup
+   ```
+   El asistente:
+   - te pide el token (no se muestra al escribirlo) y lo valida;
+   - te pide abrir tu bot y pulsar **Iniciar**, y así detecta tu chat;
+   - guarda las credenciales en `.telegram.env` (solo legible por tu usuario y excluido de git);
+   - te envía un mensaje de prueba con ejemplos de cada aviso.
+3. Arranca el bot con `--telegram`:
+   ```bash
+   python bot.py --config config.recommended.json paper --telegram
+   python bot.py --config config.recommended.json live --capital 500 --i-understand-the-risk --telegram
+   python bot.py vigilante --state estado_bot.json     # opcional, en otra terminal: avisa si el bot se cae
+   ```
 
-En el chat aparece un teclado con 📊 Estado, 🪙 Monedas, ⏸ Pausar, ▶️ Reanudar y 🛑 Vender todo. También se puede escribir `/cerrar BTC`. Además, el bot **te avisa** de cada compra, cada venta, los frenos y los arranques.
+**Avisos** (sección `"notificaciones"` de la configuración):
 
-Seguridad:
-- Solo obedece a tu chat id.
+| Aviso | Por defecto | Ejemplo |
+|---|---|---|
+| Compras y ventas, con importe, stop y resultado | sí | 🔴 Venta ETH · stop-loss · ❌ Resultado −12,40 USDT (−3,1 %) en 2 días |
+| Alertas de caída desde el máximo | 10 % y 20 % | 📉 Caída del 10,4 % desde el máximo… el freno vende todo al 30 % |
+| Resumen diario | 21:00 | 📊 Capital, variación del día y desde el inicio, posiciones, operaciones |
+| Errores del bot (sin repetir el mismo en 30 min) | sí | ⚠️ BTCUSDT: 5 consultas seguidas sin datos de mercado… |
+| Moneda a 1 voto de la señal de compra | no | 👀 SOL está a 1 voto de la señal de compra (2/4) |
+| Frenos, ventas fallidas, arranque, parada y caídas del bot | siempre | 🚨 FRENO DE CARTERA… · 💥 El bot se ha caído… |
+| Vigilante (proceso aparte) | al usarlo | ⏰ El bot no da señales desde hace 15 min… |
+
+`"zona_horaria"` acepta, por ejemplo, `"America/Mexico_City"` o `"Europe/Madrid"`. Si la dejas en `null`, usa la hora del ordenador.
+
+**En el chat** aparece un teclado con:
+- 📊 Estado y 🪙 Monedas
+- ⏸ Pausar y ▶️ Reanudar
+- 🔕 Silenciar 2 h (los avisos urgentes siguen llegando) y 🔔 Avisos
+- 🛑 Vender todo
+
+También se puede escribir `/cerrar BTC` o `/silenciar 8`.
+
+**Seguridad:**
+- Solo obedece a tu chat.
 - Vender pide confirmación con un botón que caduca a los 60 s.
-- El token nunca aparece en los registros.
+- El token nunca aparece en los registros ni en los mensajes de error.
 
 ### 2. Panel web con botones (misma wifi, o desde cualquier sitio con Tailscale)
 
@@ -150,7 +178,7 @@ Todas admiten `stop_atr`, `take_profit_atr`, `trail_atr` y `trend_period`. El ri
 ## Estructura
 
 ```
-bot.py                  CLI: backtest / paper / status / live (cartera) / dashboard / orden / telegram-setup
+bot.py                  CLI: backtest / paper / status / live (cartera) / dashboard / orden / telegram-setup / vigilante
 research.py             búsqueda de parámetros + walk-forward + deflated Sharpe
 validate.py             pruebas de estrés de una configuración, como la ejecuta el bot
 config.recommended.json configuración elegida
@@ -165,8 +193,9 @@ tradebot/engine.py      motor común (backtest y vivo) + métricas
 tradebot/live.py        bucle en vivo para varios símbolos, con guardado y reanudación del estado
 tradebot/dashboard.py   panel web (servidor + dashboard.html), con controles opcionales
 tradebot/control.py     buzón de órdenes manuales (pausar / reanudar / vender)
-tradebot/telegram.py    avisos y control por Telegram
+tradebot/telegram.py    control por Telegram, asistente de configuración y vigilante
+tradebot/notify.py      notificaciones (operaciones, caídas, resumen diario, errores)
 tradebot/stats.py       deflated Sharpe, PSR, bootstrap
 tradebot/data.py        datos de Binance (con caché), CSV o sintéticos
-tests/                  39 pruebas (pytest): ausencia de sesgo de futuro, paridad vivo/backtest/paper y fallos de red
+tests/                  53 pruebas (pytest): ausencia de sesgo de futuro, paridad vivo/backtest/paper y fallos de red
 ```

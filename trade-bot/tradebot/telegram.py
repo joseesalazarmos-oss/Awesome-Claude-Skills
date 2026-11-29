@@ -32,11 +32,13 @@ API = "https://api.telegram.org/bot{token}/{method}"
 CONFIRM_SECONDS = 60
 
 KEYBOARD = {
-    "keyboard": [["📊 Estado", "🪙 Monedas"], ["⏸ Pausar", "▶️ Reanudar"], ["🛑 Vender todo"]],
+    "keyboard": [["📊 Estado", "🪙 Monedas"], ["⏸ Pausar", "▶️ Reanudar"],
+                 ["🔕 Silenciar 2 h", "🔔 Avisos"], ["🛑 Vender todo"]],
     "resize_keyboard": True, "is_persistent": True,
 }
 BUTTON_TEXT = {"📊 Estado": "/estado", "🪙 Monedas": "/monedas", "⏸ Pausar": "/pausar",
-               "▶️ Reanudar": "/reanudar", "🛑 Vender todo": "/cerrar_todo"}
+               "▶️ Reanudar": "/reanudar", "🛑 Vender todo": "/cerrar_todo",
+               "🔕 Silenciar 2 h": "/silenciar 2", "🔔 Avisos": "/avisos"}
 
 HELP = (
     "Órdenes:\n"
@@ -45,7 +47,9 @@ HELP = (
     "/pausar – no abrir posiciones nuevas (los stops siguen activos)\n"
     "/reanudar – volver a operar\n"
     "/cerrar BTC – vender una moneda a USDT (pide confirmación)\n"
-    "/cerrar_todo – vender todo y pausar (pide confirmación)\n\n"
+    "/cerrar_todo – vender todo y pausar (pide confirmación)\n"
+    "/avisos – qué notificaciones tienes activas\n"
+    "/silenciar 2 – silencia 2 h los avisos no urgentes · /activar – los reactiva\n\n"
     "Por seguridad, desde aquí no se puede comprar ni retirar fondos."
 )
 
@@ -69,6 +73,7 @@ class TelegramBot:
         self._stop = threading.Event()
         self._thread: threading.Thread | None = None
         self._warned_chats: set[str] = set()
+        self.notifications = None              # Notifications enlazado por bot.py (para /silenciar)
 
     # --- API --------------------------------------------------------------
     def api(self, method: str, _http_timeout: float = 15, **params):
@@ -165,6 +170,24 @@ class TelegramBot:
             self._ask_confirm("cerrar", args[0])
         elif cmd in ("cerrar_todo", "vender_todo"):
             self._ask_confirm("cerrar_todo", None)
+        elif cmd == "silenciar":
+            try:
+                hours = float(args[0].replace(",", ".")) if args else 2.0
+            except ValueError:
+                hours = 2.0
+            hours = max(0.25, min(hours, 72))
+            if self.notifications is None:
+                self.send("Las notificaciones no están activas en este bot.")
+                return
+            self.notifications.mute(hours)
+            self.send(f"🔕 Avisos no urgentes silenciados hasta las {self.notifications.muted_text()}.\n"
+                      "Los urgentes (frenos, caídas, errores de venta) seguirán llegando. /activar para reactivarlos.")
+        elif cmd in ("activar", "desilenciar"):
+            if self.notifications is not None:
+                self.notifications.unmute()
+            self.send("🔔 Avisos reactivados.")
+        elif cmd in ("avisos", "notificaciones"):
+            self.send(self.notifications_text())
         else:
             self.send("Orden desconocida.\n\n" + HELP)
 
@@ -237,6 +260,27 @@ class TelegramBot:
             lines.append(f"🛑 Detenido: {halted[0]}")
         return "\n".join(lines)
 
+    def notifications_text(self) -> str:
+        n = self.notifications
+        if n is None:
+            return "Las notificaciones no están activas."
+        c = n.cfg
+        on = lambda b: "✅" if b else "❌"  # noqa: E731
+        dd = ", ".join(f"{x * 100:.0f} %" for x in (c.alertas_caida or [])) or "ninguna"
+        lines = ["🔔 Notificaciones",
+                 f"{on(c.operaciones)} Compras y ventas",
+                 f"✅ Frenos, ventas fallidas, arranque y caídas del bot (siempre)",
+                 f"{on(bool(c.alertas_caida))} Alertas de caída desde el máximo: {dd}",
+                 f"{on(bool(c.resumen_diario))} Resumen diario" + (f" a las {c.resumen_diario}" if c.resumen_diario else ""),
+                 f"{on(c.senal_cerca)} Moneda a 1 voto de comprar",
+                 f"{on(c.errores)} Errores del bot",
+                 f"Enviados en esta sesión: {n.sent_count}"]
+        muted = n.muted_text()
+        if muted:
+            lines.append(f"🔕 Silenciados (no urgentes) hasta las {muted}")
+        lines.append("\nSe cambian en la sección \"notificaciones\" del archivo de configuración.")
+        return "\n".join(lines)
+
     def coins(self) -> tuple[str, list]:
         s = self._state()
         if not s:
@@ -275,3 +319,81 @@ def discover_chat_id(token: str, wait_seconds: int = 120) -> str | None:
                 return str(chat["id"])
     return None
 
+
+
+# --- credenciales -------------------------------------------------------------
+CRED_FILE = ".telegram.env"
+
+
+def load_credentials(path: str = CRED_FILE) -> tuple[str | None, str | None]:
+    """Variables de entorno primero; si no, el archivo .telegram.env que crea telegram-setup."""
+    import os
+
+    token, chat = os.getenv("TRADEBOT_TELEGRAM_TOKEN"), os.getenv("TRADEBOT_TELEGRAM_CHAT")
+    p = Path(path)
+    if (not token or not chat) and p.exists():
+        vals = {}
+        for line in p.read_text(encoding="utf-8").splitlines():
+            if "=" in line and not line.lstrip().startswith("#"):
+                k, v = line.split("=", 1)
+                vals[k.strip()] = v.strip().strip('"').strip("'")
+        token = token or vals.get("TRADEBOT_TELEGRAM_TOKEN")
+        chat = chat or vals.get("TRADEBOT_TELEGRAM_CHAT")
+    return token, chat
+
+
+def save_credentials(token: str, chat: str, path: str = CRED_FILE) -> None:
+    import os
+
+    content = ("# Credenciales de Telegram del trade bot. NO lo compartas ni lo subas a git.\n"
+               f"TRADEBOT_TELEGRAM_TOKEN={token}\nTRADEBOT_TELEGRAM_CHAT={chat}\n")
+    fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+    with os.fdopen(fd, "w", encoding="utf-8") as f:
+        f.write(content)
+    os.chmod(path, 0o600)
+
+
+EXAMPLES = (
+    "Así se verán los avisos (ejemplos, no son operaciones reales):\n\n"
+    "🟢 Compra ETH\n0,25 a 3.200 = 800,00 USDT (8,0 % del capital)\nStop 2.950 (−7,8 %)\n\n"
+    "🔴 Venta ETH · señal de salida\n0,25 a 3.650 = 912,50 USDT\n✅ Resultado +111,60 USDT (+13,9 %) en 12 días\n\n"
+    "📉 Caída del 10,0 % desde el máximo (11.000,00 → 9.900,00 USDT).\n\n"
+    "📊 Resumen del día · capital, variación del día, posiciones y operaciones"
+)
+
+
+def watch_state(bot: "TelegramBot", state_path: str, minutes: int = 15, check_seconds: int = 60,
+                max_checks: int | None = None) -> None:
+    """Vigilante: avisa si el bot deja de actualizar su estado (ordenador apagado, programa caído…).
+
+    Debe ejecutarse como proceso aparte (o en otro equipo que vea el archivo).
+    """
+    from datetime import datetime, timezone
+
+    alerted = False
+    checks = 0
+    print(f"Vigilando {state_path}: aviso por Telegram si pasa más de {minutes} min sin actualizarse.")
+    while max_checks is None or checks < max_checks:
+        checks += 1
+        p = Path(state_path)
+        age = None
+        if p.exists():
+            try:
+                upd = json.loads(p.read_text(encoding="utf-8")).get("actualizado")
+                age = (datetime.now(timezone.utc) - datetime.fromisoformat(upd)).total_seconds() / 60
+            except Exception:
+                age = None
+        stale = age is None or age > minutes
+        try:
+            if stale and not alerted:
+                what = f"desde hace {age:.0f} min" if age is not None else "(no encuentro su archivo de estado)"
+                bot.send(f"⏰ El bot no da señales {what}.\n¿Se ha apagado el ordenador, se ha caído el "
+                         "programa o no hay internet? Las posiciones abiertas no están vigiladas.")
+                alerted = True
+            elif not stale and alerted:
+                bot.send("✅ El bot vuelve a dar señales de vida.")
+                alerted = False
+        except TelegramError as ex:
+            log.warning("Vigilante: no se pudo avisar (%s)", ex)
+        if max_checks is None or checks < max_checks:
+            time.sleep(check_seconds)

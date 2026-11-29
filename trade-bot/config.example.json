@@ -17,5 +17,16 @@
   "broker": {
     "fee_rate": 0.001,
     "slippage": 0.0005
+  },
+  "notificaciones": {
+    "operaciones": true,
+    "alertas_caida": [
+      0.1,
+      0.2
+    ],
+    "resumen_diario": "21:00",
+    "zona_horaria": null,
+    "senal_cerca": false,
+    "errores": true
   }
 }

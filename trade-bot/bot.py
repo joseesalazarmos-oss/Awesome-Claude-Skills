@@ -79,19 +79,25 @@ def cmd_backtest(args, cfg):
         print(f"\nGráfico guardado en {args.plot}")
 
 
-def make_notifier(args, state: str):
-    """Arranca Telegram si se pidió con --telegram. Devuelve el notificador (o None)."""
+def make_notifier(args, state: str, cfg: dict | None = None):
+    """Arranca Telegram si se pidió con --telegram. Devuelve las notificaciones (o None)."""
     if not getattr(args, "telegram", False):
         return None
-    from tradebot.telegram import TelegramBot
+    from tradebot.notify import Notifications, NotifyConfig
+    from tradebot.telegram import TelegramBot, load_credentials
 
-    token, chat = os.getenv("TRADEBOT_TELEGRAM_TOKEN"), os.getenv("TRADEBOT_TELEGRAM_CHAT")
+    token, chat = load_credentials()
     if not token or not chat:
-        sys.exit("Para --telegram define TRADEBOT_TELEGRAM_TOKEN y TRADEBOT_TELEGRAM_CHAT "
-                 "(ver `python bot.py telegram-setup`).")
+        sys.exit("Telegram no está configurado. Ejecuta una vez:  python bot.py telegram-setup")
+    try:
+        ncfg = NotifyConfig(**(cfg or {}).get("notificaciones", {}))
+    except TypeError as ex:
+        sys.exit(f"Sección 'notificaciones' de la configuración no válida: {ex}")
     tg = TelegramBot(token, chat, state)
+    notif = Notifications(tg, ncfg)
+    tg.notifications = notif
     tg.start()
-    return tg
+    return notif
 
 
 def cmd_paper(args, cfg):
@@ -107,7 +113,7 @@ def cmd_paper(args, cfg):
     if args.resume:
         restore_state(args.state, engines)
     meta = {"modo": "PAPER", "estrategia": repr(engines[symbols[0]].strategy), "exchange": None}
-    notifier = make_notifier(args, args.state)
+    notifier = make_notifier(args, args.state, cfg)
     run_portfolio(engines, args.interval, args.poll, args.state, meta=meta, resume=args.resume,
                   notifier=notifier)
 
@@ -167,21 +173,62 @@ def cmd_orden(args, cfg):
 
 
 def cmd_telegram_setup(args, cfg):
-    from tradebot.telegram import TelegramError, discover_chat_id
+    """Asistente: token → chat id → guarda credenciales → mensaje de prueba."""
+    import getpass
 
-    token = os.getenv("TRADEBOT_TELEGRAM_TOKEN")
-    if not token:
-        sys.exit("Primero crea un bot con @BotFather en Telegram y haz:\n"
-                 "  export TRADEBOT_TELEGRAM_TOKEN=\"123456:ABC...\"")
+    from tradebot.telegram import (CRED_FILE, EXAMPLES, TelegramBot, TelegramError, discover_chat_id,
+                                   load_credentials, save_credentials)
+
+    print("== Configuración de Telegram ==\n"
+          "1) En Telegram busca @BotFather, envíale /newbot y sigue los pasos (nombre y usuario del bot).\n"
+          "2) BotFather te dará un token parecido a 123456789:AAH...\n")
+    token, chat = load_credentials()
+    if token:
+        print("Usando el token ya configurado.")
+    elif sys.stdin.isatty():
+        token = getpass.getpass("Pega aquí el token (no se mostrará): ").strip()
+    else:
+        sys.exit("Define TRADEBOT_TELEGRAM_TOKEN o ejecuta este comando en una terminal interactiva.")
+    probe = TelegramBot(token, "0", state_path=os.devnull)
     try:
-        chat = discover_chat_id(token)
+        me = probe.api("getMe")
+    except (TelegramError, ValueError) as ex:
+        sys.exit(f"Telegram rechazó el token ({ex}). Cópialo de nuevo desde @BotFather.")
+    print(f"Token correcto: tu bot es @{me.get('username')}.")
+    if not chat or args.nuevo_chat:
+        print(f"3) Abre https://t.me/{me.get('username')} en el móvil y pulsa INICIAR (o envía /start).")
+        try:
+            chat = discover_chat_id(token, wait_seconds=180)
+        except TelegramError as ex:
+            sys.exit(f"Error hablando con Telegram ({ex}).")
+        if not chat:
+            sys.exit("No llegó ningún mensaje en 3 minutos. Vuelve a ejecutar el asistente.")
+    save_credentials(token, chat, CRED_FILE)
+    gi = Path(".gitignore")
+    if not gi.exists() or CRED_FILE not in gi.read_text():
+        with gi.open("a", encoding="utf-8") as f:
+            f.write(f"\n{CRED_FILE}\n")
+    bot = TelegramBot(token, chat, state_path=os.devnull)
+    try:
+        bot.send("✅ ¡Conectado! Este chat recibirá los avisos del trade bot y podrás controlarlo desde aquí.",
+                 keyboard=True)
+        bot.send(EXAMPLES)
     except TelegramError as ex:
-        sys.exit(f"Telegram rechazó el token o no responde ({ex}).")
-    if not chat:
-        sys.exit("No llegó ningún mensaje. Envía /start a tu bot y vuelve a probar.")
-    print(f"Tu chat id es {chat}. Guárdalo:\n  export TRADEBOT_TELEGRAM_CHAT=\"{chat}\"\n"
-          "Después arranca el bot con --telegram, por ejemplo:\n"
-          "  python bot.py --config config.recommended.json paper --telegram")
+        sys.exit(f"No se pudo enviar el mensaje de prueba ({ex}).")
+    print(f"\nListo. Credenciales guardadas en {CRED_FILE} (solo legible por tu usuario; ya está en .gitignore).\n"
+          "Te he enviado un mensaje de prueba. Ahora arranca el bot con --telegram:\n"
+          "  python bot.py --config config.recommended.json paper --telegram\n"
+          "Y, opcionalmente, en otra terminal el vigilante (avisa si el bot se cae):\n"
+          "  python bot.py vigilante --state estado_bot.json")
+
+
+def cmd_vigilante(args, cfg):
+    from tradebot.telegram import TelegramBot, load_credentials, watch_state
+
+    token, chat = load_credentials()
+    if not token or not chat:
+        sys.exit("Telegram no está configurado. Ejecuta antes:  python bot.py telegram-setup")
+    watch_state(TelegramBot(token, chat, state_path=args.state), args.state, args.minutos)
 
 
 def cmd_live(args, cfg):
@@ -248,7 +295,7 @@ def cmd_live(args, cfg):
     print(f"Estrategia: {engines[symbols[0]].strategy!r}")
     meta = {"modo": mode, "estrategia": repr(engines[symbols[0]].strategy), "exchange": args.exchange,
             "capital_asignado": args.capital}
-    notifier = make_notifier(args, state)
+    notifier = make_notifier(args, state, cfg)
     run_portfolio(engines, args.interval, args.poll, state, meta=meta, resume=args.resume, notifier=notifier)
 
 
@@ -300,7 +347,12 @@ def main(argv=None):
     od.add_argument("simbolo", nargs="?", help="para 'cerrar': BTC, ETH…")
     od.add_argument("--state", default="estado_bot.json", help="archivo de estado del bot (p. ej. estado_live.json)")
 
-    sub.add_parser("telegram-setup", help="averigua tu chat id para el control por Telegram")
+    ts = sub.add_parser("telegram-setup", help="asistente para conectar Telegram (avisos y control)")
+    ts.add_argument("--nuevo-chat", action="store_true", help="vuelve a detectar el chat (otro móvil o grupo)")
+
+    vg = sub.add_parser("vigilante", help="avisa por Telegram si el bot deja de dar señales")
+    vg.add_argument("--state", default="estado_bot.json")
+    vg.add_argument("--minutos", type=int, default=15, help="minutos sin actualizar antes de avisar")
 
     lv = sub.add_parser("live", help="opera la cartera con órdenes reales vía ccxt")
     common(lv)
@@ -323,7 +375,8 @@ def main(argv=None):
     if hasattr(args, "interval"):
         args.interval = args.interval or cfg.get("interval", "1h")
     {"backtest": cmd_backtest, "paper": cmd_paper, "live": cmd_live, "status": cmd_status,
-     "dashboard": cmd_dashboard, "orden": cmd_orden, "telegram-setup": cmd_telegram_setup}[args.cmd](args, cfg)
+     "dashboard": cmd_dashboard, "orden": cmd_orden, "telegram-setup": cmd_telegram_setup,
+     "vigilante": cmd_vigilante}[args.cmd](args, cfg)
 
 
 if __name__ == "__main__":

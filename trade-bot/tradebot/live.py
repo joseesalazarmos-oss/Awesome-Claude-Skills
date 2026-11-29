@@ -13,6 +13,7 @@ from pathlib import Path
 from .control import Inbox, execute, inbox_path, set_paused
 from .data import fetch_binance, fetch_price
 from .engine import Engine
+from .notify import TelegramLogHandler, ensure_notifications
 
 log = logging.getLogger(__name__)
 
@@ -25,7 +26,7 @@ def run_live(engine: Engine, symbol: str, interval: str, poll_seconds: int = 30,
 def run_portfolio(engines: dict[str, Engine], interval: str, poll_seconds: int = 30,
                   state_file: str | None = "estado_bot.json", max_iterations: int | None = None,
                   meta: dict | None = None, resume: bool = False, notifier=None) -> None:
-    """Bucle principal. `notifier` (opcional) recibe avisos: .send(texto).
+    """Bucle principal. `notifier` (opcional): un Notifications o cualquier objeto con .send(texto).
 
     Las órdenes manuales se leen del buzón <state_file>.comandos cada segundo.
     """
@@ -53,13 +54,12 @@ def run_portfolio(engines: dict[str, Engine], interval: str, poll_seconds: int =
     inbox = Inbox(inbox_path(state_file)) if state_file else None
     seen_trades = {s: len(e.broker.trades) for s, e in engines.items()}
     halted_before = {s: e.risk.halted for s, e in engines.items()}
-
-    def notify(text: str) -> None:
-        if notifier is not None:
-            try:
-                notifier.send(text)
-            except Exception as ex:          # un fallo de Telegram nunca para el bot
-                log.warning("No se pudo enviar el aviso: %s", type(ex).__name__)
+    pending_before = {s: bool(e.pending_exit) for s, e in engines.items()}
+    notif = ensure_notifications(notifier)
+    log_handler = None
+    if notif is not None:
+        log_handler = TelegramLogHandler(notif)
+        logging.getLogger("tradebot").addHandler(log_handler)
 
     def process_inbox() -> bool:
         if inbox is None:
@@ -67,27 +67,37 @@ def run_portfolio(engines: dict[str, Engine], interval: str, poll_seconds: int =
         cmds = inbox.take()
         for cmd in cmds:
             res = execute(cmd, engines, prices, session, price_fn=fetch_price)
-            notify(("✅ " if res["ok"] else "⚠️ ") + res["resultado"])
+            if notif:
+                notif.on_command(res)
         if cmds:
             report_trades()
             if prices:
                 _save_state(state_file, engines, prices, session)
         return bool(cmds)
 
-    def report_trades() -> None:
+    def report_trades(kill_reason: str | None = None) -> None:
+        if notif is None:
+            return
+        total_now = (sum(e.broker.equity(prices[s]) for s, e in engines.items())
+                     if len(prices) == len(engines) else None)
         for s, e in engines.items():
             new = e.broker.trades[seen_trades[s]:]
             seen_trades[s] = len(e.broker.trades)
             for t in new:
-                verb = "🟢 COMPRA" if t.side == "buy" else "🔴 VENTA"
-                notify(f"{verb} {s[:-4]}: {t.qty:.6g} a {t.price:.6g} ({t.reason})")
+                notif.on_trade(s, t, e, total_now)
+            if e.pending_exit and not pending_before[s]:
+                notif.on_pending(s, e.pending_exit)
+            pending_before[s] = bool(e.pending_exit)
             if e.risk.halted and not halted_before[s]:
                 halted_before[s] = True
-                notify(f"🛑 {s[:-4]} detenido: {e.risk.halt_reason}")
+                if not kill_reason:              # el freno de cartera se avisa una sola vez
+                    notif.on_halt(s, e.risk.halt_reason)
+        if kill_reason:
+            notif.on_kill(kill_reason)
 
     log.info("Bot iniciado: %s %s (Ctrl+C para detener)", ", ".join(engines), interval)
-    notify(f"🤖 Bot iniciado ({session['meta'].get('modo', '')}): {len(engines)} monedas, velas {interval}"
-           + (" · EN PAUSA" if session["meta"].get("pausado") else ""))
+    if notif:
+        notif.on_start(session, engines)
     try:
         while max_iterations is None or it < max_iterations:
             it += 1
@@ -102,9 +112,11 @@ def run_portfolio(engines: dict[str, Engine], interval: str, poll_seconds: int =
                 if session["capital_inicial"] is None:
                     session["capital_inicial"] = total
                 _append_history(session["historial"], total)
+                if notif:
+                    notif.on_tick(session, engines, prices, total, peak)
                 if peak and 1 - total / peak >= kill:
                     reason = f"drawdown de cartera {1 - total / peak:.1%} ≥ {kill:.0%}"
-                    log.error("FRENO DE CARTERA: %s. Cerrando todo.", reason)
+                    log.error("FRENO DE CARTERA: %s. Cerrando todo.", reason, extra={"ya_notificado": True})
                     for s, e in engines.items():
                         if e.pos is not None or e.broker.position > 0:
                             try:
@@ -112,12 +124,14 @@ def run_portfolio(engines: dict[str, Engine], interval: str, poll_seconds: int =
                             except Exception as ex:
                                 log.critical("%s: NO SE PUDO CERRAR (%s). Revisa la cuenta.", s, ex)
                         e.risk.halted, e.risk.halt_reason = True, reason
+                    report_trades(kill_reason=reason)
             report_trades()
             if prices:
                 _save_state(state_file, engines, prices, session)
             if all(e.risk.halted for e in engines.values()):
-                log.error("Todos los activos detenidos por los frenos de riesgo")
-                notify("🛑 Bot detenido: todos los activos parados por los frenos de riesgo")
+                log.error("Todos los activos detenidos por los frenos de riesgo", extra={"ya_notificado": True})
+                if notif:
+                    notif.on_stop("todos los activos están parados por los frenos de riesgo")
                 break
             if max_iterations is None or it < max_iterations:
                 waited = 0.0                       # espera en tramos de 1 s para atender órdenes al momento
@@ -129,7 +143,16 @@ def run_portfolio(engines: dict[str, Engine], interval: str, poll_seconds: int =
                         break
     except KeyboardInterrupt:
         log.info("Detenido por el usuario")
-        notify("⏹️ Bot detenido manualmente desde el ordenador")
+        if notif:
+            notif.on_stop("manualmente desde el ordenador (Ctrl+C)")
+    except Exception as exc:
+        log.critical("El bot se ha caído: %s", exc, extra={"ya_notificado": True})
+        if notif:
+            notif.on_crash(exc)
+        raise
+    finally:
+        if log_handler is not None:
+            logging.getLogger("tradebot").removeHandler(log_handler)
 
 
 def step(symbol: str, engine: Engine, interval: str, last_seen: dict, prices: dict) -> None:
@@ -139,8 +162,13 @@ def step(symbol: str, engine: Engine, interval: str, last_seen: dict, prices: di
     try:
         df = fetch_binance(symbol, interval, limit=max(strategy.warmup * 3, strategy.warmup + 200))
     except Exception as e:  # red caída, límite de peticiones, etc.
+        engine.data_failures = getattr(engine, "data_failures", 0) + 1
         log.warning("%s: error al descargar datos (%s); reintento en la próxima vuelta", symbol, e)
+        if engine.data_failures == 5:
+            log.error("%s: 5 consultas seguidas sin datos de mercado (%s). Los stops no se vigilan "
+                      "mientras no haya precios.", symbol, type(e).__name__)
         return
+    engine.data_failures = 0
     closed = strategy.prepare(df.iloc[:-1])     # la última vela aún está abierta
     price = float(df["close"].iloc[-1])         # precio actual
     last = closed.iloc[-1]
