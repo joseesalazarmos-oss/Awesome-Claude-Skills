@@ -8,6 +8,7 @@ Ejemplos:
   python bot.py paper --symbol ETHUSDT --interval 15m
   python bot.py --config config.recommended.json paper --resume     # cartera recomendada
   python bot.py --config config.recommended.json live --simulate --capital 1000   # ensayo sin claves
+  python bot.py dashboard --state estado_bot.json                                 # panel web
   python bot.py --config config.recommended.json live --sandbox --capital 1000    # testnet
   python bot.py --config config.recommended.json live --capital 500 --i-understand-the-risk  # REAL
 """
@@ -87,7 +88,8 @@ def cmd_paper(args, cfg):
           f"estrategia {engines[symbols[0]].strategy!r}")
     if args.resume:
         restore_state(args.state, engines)
-    run_portfolio(engines, args.interval, args.poll, args.state)
+    meta = {"modo": "PAPER", "estrategia": repr(engines[symbols[0]].strategy), "exchange": None}
+    run_portfolio(engines, args.interval, args.poll, args.state, meta=meta, resume=args.resume)
 
 
 def cmd_status(args, cfg):
@@ -102,6 +104,19 @@ def cmd_status(args, cfg):
         pos = f"posición {a['posicion']:.6f} @ {a['precio']:.4f}{stop}" if a["posicion"] > 0 else "en efectivo"
         print(f"  {sym:<10} {a['capital']:>10,.2f}  {pos}{'  DETENIDO: ' + a['detenido'] if a['detenido'] else ''}")
     print(f"Operaciones cerradas: {n_ops}")
+
+
+def cmd_dashboard(args, cfg):
+    from tradebot.dashboard import demo_state, serve
+
+    state = args.state
+    if args.demo:
+        if not cfg:
+            cfg = load_config("config.recommended.json")
+        state = state if state != "estado_bot.json" else "estado_demo.json"
+        print(f"Generando datos de ejemplo desde {args.demo_desde}…")
+        demo_state(cfg, args.demo_desde, args.demo_hasta, state)
+    serve(state, args.host, args.port, open_browser=not args.no_browser)
 
 
 def cmd_live(args, cfg):
@@ -119,6 +134,11 @@ def cmd_live(args, cfg):
     if Path(state).exists() and not (args.resume or args.fresh):
         sys.exit(f"Ya existe {state} (puede haber posiciones abiertas). Usa --resume para continuar "
                  f"o --fresh para empezar de cero (las monedas compradas antes NO se venderán).")
+    if Path(state).exists() and args.fresh:
+        import time as _t
+        backup = f"{state}.{_t.strftime('%Y%m%d-%H%M%S')}.bak"
+        Path(state).rename(backup)
+        print(f"Estado anterior guardado como {backup}")
     symbols = [s.replace("/", "") for s in (args.symbols or cfg.get("symbols") or [args.symbol])]
     fee = cfg.get("broker", {}).get("fee_rate", 0.001)
 
@@ -161,7 +181,9 @@ def cmd_live(args, cfg):
     print(f"== {mode} == {args.exchange}  {len(symbols)} monedas  velas {args.interval}  "
           f"capital {args.capital:,.2f} {quote} ({each:,.2f} por moneda)  estado en {state}")
     print(f"Estrategia: {engines[symbols[0]].strategy!r}")
-    run_portfolio(engines, args.interval, args.poll, state)
+    meta = {"modo": mode, "estrategia": repr(engines[symbols[0]].strategy), "exchange": args.exchange,
+            "capital_asignado": args.capital}
+    run_portfolio(engines, args.interval, args.poll, state, meta=meta, resume=args.resume)
 
 
 def main(argv=None):
@@ -193,6 +215,17 @@ def main(argv=None):
     stt = sub.add_parser("status", help="resumen de la sesión de paper trading")
     stt.add_argument("--state", default="estado_bot.json")
 
+    db = sub.add_parser("dashboard", help="panel web con el estado del bot")
+    db.add_argument("--state", default="estado_bot.json",
+                    help="archivo de estado (paper: estado_bot.json, real: estado_live.json, "
+                         "testnet: estado_testnet.json, ensayo: estado_ensayo.json)")
+    db.add_argument("--port", type=int, default=8050)
+    db.add_argument("--host", default="127.0.0.1", help="0.0.0.0 para verlo desde otros equipos (sin contraseña)")
+    db.add_argument("--no-browser", action="store_true", help="no abrir el navegador")
+    db.add_argument("--demo", action="store_true", help="datos de ejemplo: repite la estrategia sobre el pasado")
+    db.add_argument("--demo-desde", default="2024-01-01")
+    db.add_argument("--demo-hasta", default="2024-12-31")
+
     lv = sub.add_parser("live", help="opera la cartera con órdenes reales vía ccxt")
     common(lv)
     lv.add_argument("--symbols", nargs="+", help="por defecto, los de la config")
@@ -212,7 +245,8 @@ def main(argv=None):
     cfg = load_config(args.config)
     if hasattr(args, "interval"):
         args.interval = args.interval or cfg.get("interval", "1h")
-    {"backtest": cmd_backtest, "paper": cmd_paper, "live": cmd_live, "status": cmd_status}[args.cmd](args, cfg)
+    {"backtest": cmd_backtest, "paper": cmd_paper, "live": cmd_live, "status": cmd_status,
+     "dashboard": cmd_dashboard}[args.cmd](args, cfg)
 
 
 if __name__ == "__main__":

@@ -139,3 +139,39 @@ def test_portfolio_live_matches_paper(monkeypatch):
     assert ex.balance["USDT"] == pytest.approx(total_books, rel=1e-9)
     for s, e in real.items():
         assert ex.balance.get(s[:-4], 0) == pytest.approx(e.broker.position, abs=1e-4)
+
+
+def test_dashboard_serves_state(tmp_path):
+    """El panel sirve la página y el estado que escribe el bot."""
+    import json
+    import threading
+    import urllib.error
+    import urllib.request
+    from http.server import ThreadingHTTPServer
+
+    from tradebot.dashboard import make_handler
+    from tradebot.live import _save_state
+
+    e = Engine(make_strategy("donchian_ens"), RiskManager(), PaperBroker(cash=1000, slippage=0))
+    e.open_long(100.0, 2.0, "2026-11-29 12:00:00+00:00")
+    e.last_info = {"vela": "2026-11-29 12:00:00+00:00", "puntuacion": 0.75}
+    state = tmp_path / "estado.json"
+    _save_state(str(state), {"BTCUSDT": e}, {"BTCUSDT": 101.0},
+                {"meta": {"modo": "PAPER"}, "historial": [["2026-11-29T12:00:00+00:00", 1000.0]],
+                 "pico_capital": 1000.0, "capital_inicial": 1000.0})
+    srv = ThreadingHTTPServer(("127.0.0.1", 0), make_handler(str(state)))
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    base = f"http://127.0.0.1:{srv.server_address[1]}"
+    try:
+        html = urllib.request.urlopen(base + "/").read().decode()
+        assert "Panel del trade bot" in html
+        data = json.loads(urllib.request.urlopen(base + "/api/state").read())
+        a = data["activos"]["BTCUSDT"]
+        assert a["puntuacion"] == 0.75 and a["votos_total"] == 4 and a["umbral"] == 0.5
+        assert a["entrada"] == pytest.approx(100.0) and data["meta"]["modo"] == "PAPER"
+        state.unlink()
+        with pytest.raises(urllib.error.HTTPError) as err:
+            urllib.request.urlopen(base + "/api/state")
+        assert err.value.code == 404
+    finally:
+        srv.shutdown()

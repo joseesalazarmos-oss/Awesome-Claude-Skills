@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel del trade bot</title>
+<style>
+  :root {
+    color-scheme: light;
+    --page: #f9f9f9;
+    --surface-1: #ffffff;
+    --text-primary: #191919;
+    --text-secondary: #666666;
+    --grid: #e7e7e7;
+    --axis: #c2c2c2;
+    --border: rgba(11,11,11,0.10);
+    --series-1: #257de0;
+    --series-1-track: #cce3fd;
+    --neutral-dot: #9c9c9c;
+    --good-text: #006c10;
+    --bad-text: #c8282a;
+    --status-good: #0aac23;
+    --status-warning: #fbb315;
+    --status-serious: #f18a59;
+    --status-critical: #dc3c3d;
+    --wash: rgba(37,125,224,0.10);
+    --hover: rgba(11,11,11,0.04);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --page: #0b0b0b;
+      --surface-1: #191919;
+      --text-primary: #efefef;
+      --text-secondary: #9c9c9c;
+      --grid: #303030;
+      --axis: #474747;
+      --border: rgba(255,255,255,0.10);
+      --series-1: #338ced;
+      --series-1-track: #0f4a96;
+      --neutral-dot: #666666;
+      --good-text: #53c556;
+      --bad-text: #eb6263;
+      --wash: rgba(51,140,237,0.14);
+      --hover: rgba(255,255,255,0.05);
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --page: #0b0b0b;
+    --surface-1: #191919;
+    --text-primary: #efefef;
+    --text-secondary: #9c9c9c;
+    --grid: #303030;
+    --axis: #474747;
+    --border: rgba(255,255,255,0.10);
+    --series-1: #338ced;
+    --series-1-track: #0f4a96;
+    --neutral-dot: #666666;
+    --good-text: #53c556;
+    --bad-text: #eb6263;
+    --wash: rgba(51,140,237,0.14);
+    --hover: rgba(255,255,255,0.05);
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--page); color: var(--text-primary);
+    font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 20px 16px 48px; }
+  header { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-bottom: 18px; }
+  h1 { font-size: 18px; font-weight: 600; margin: 0; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 6px; padding: 2px 10px; border-radius: 999px;
+    font-size: 12px; font-weight: 600; letter-spacing: .02em; border: 1px solid var(--border);
+    background: var(--surface-1);
+  }
+  .badge .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--neutral-dot); }
+  .badge.real { border-color: var(--status-critical); }
+  .badge.real .dot { background: var(--status-critical); }
+  .fresh { margin-left: auto; display: inline-flex; align-items: center; gap: 6px; color: var(--text-secondary); font-size: 13px; }
+  .fresh svg { flex: none; }
+
+  .banner {
+    display: none; gap: 10px; align-items: flex-start; padding: 10px 14px; margin-bottom: 16px;
+    border-radius: 10px; border: 1px solid var(--border); background: var(--surface-1);
+  }
+  .banner.show { display: flex; }
+  .banner b { font-weight: 600; }
+
+  .card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+  .hero { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 8px 28px; margin-bottom: 14px; }
+  .hero .label { color: var(--text-secondary); font-size: 13px; }
+  .hero .value { font-size: 48px; font-weight: 600; line-height: 1.05; letter-spacing: -.01em; }
+  .hero .delta { font-size: 16px; font-weight: 600; }
+  .hero .sub { color: var(--text-secondary); font-size: 13px; }
+  .up { color: var(--good-text); } .down { color: var(--bad-text); } .flat { color: var(--text-secondary); }
+
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-bottom: 14px; }
+  .tile .label { color: var(--text-secondary); font-size: 13px; }
+  .tile .value { font-size: 24px; font-weight: 600; margin: 2px 0 6px; }
+  .tile .note { color: var(--text-secondary); font-size: 12px; }
+  .meter { position: relative; height: 8px; border-radius: 999px; background: var(--series-1-track); margin: 8px 0 6px; }
+  .meter > i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 999px; background: var(--series-1); }
+  .meter > b { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--text-primary); border-radius: 1px; }
+
+  .chart-card { margin-bottom: 14px; }
+  .card h2 { font-size: 15px; font-weight: 600; margin: 0; }
+  .card .subtitle { color: var(--text-secondary); font-size: 13px; margin: 2px 0 10px; }
+  .chart { position: relative; height: 280px; }
+  .chart svg { display: block; width: 100%; height: 100%; overflow: visible; }
+  .chart text { fill: var(--text-secondary); font-size: 11px; font-variant-numeric: tabular-nums; }
+  .tooltip {
+    position: absolute; pointer-events: none; opacity: 0; transition: opacity .08s;
+    background: var(--surface-1); border: 1px solid var(--border); border-radius: 8px;
+    padding: 6px 10px; box-shadow: 0 4px 14px rgba(0,0,0,.12); white-space: nowrap; font-size: 12px;
+  }
+  .tooltip .v { font-weight: 600; font-size: 14px; color: var(--text-primary); }
+  .tooltip .k { color: var(--text-secondary); }
+  .tooltip .key { display: inline-block; width: 12px; height: 2px; background: var(--series-1); vertical-align: middle; margin-right: 6px; }
+  .empty { display: grid; place-items: center; height: 100%; color: var(--text-secondary); text-align: center; padding: 0 16px; }
+
+  .table-wrap { overflow-x: auto; margin: 0 -16px; padding: 0 16px; }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--grid); white-space: nowrap; }
+  th { color: var(--text-secondary); font-weight: 500; font-size: 12px; }
+  td.num, th.num { text-align: right; }
+  tbody tr:hover { background: var(--hover); }
+  tbody tr:last-child td { border-bottom: 0; }
+  .sym { font-weight: 600; }
+  .state { display: inline-flex; align-items: center; gap: 6px; }
+  .state .d { width: 8px; height: 8px; border-radius: 50%; flex: none; }
+  .vote { display: inline-flex; align-items: center; gap: 8px; min-width: 150px; }
+  .vote .meter { width: 72px; margin: 0; }
+  .muted { color: var(--text-secondary); }
+  .grid2 { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .grid2 > * { min-width: 0; }
+  .chart text.halo { paint-order: stroke; stroke: var(--surface-1); stroke-width: 4px; stroke-linejoin: round; }
+  footer { margin-top: 18px; color: var(--text-secondary); font-size: 12px; }
+  footer code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; overflow-wrap: anywhere; }
+  .stale { opacity: .55; transition: opacity .2s; }
+  @media (max-width: 560px) {
+    .hero .value { font-size: 40px; }
+    .chart { height: 220px; }
+    .hide-sm { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap" id="app">
+  <header>
+    <h1>Trade bot</h1>
+    <span class="badge" id="mode"><span class="dot"></span><span>—</span></span>
+    <span class="muted" id="strategy-short"></span>
+    <span class="fresh" id="fresh" aria-live="polite"></span>
+  </header>
+
+  <div class="banner" id="banner" role="status"></div>
+
+  <section class="card hero" aria-label="Capital">
+    <div>
+      <div class="label">Capital total</div>
+      <div class="value" id="total">—</div>
+    </div>
+    <div>
+      <div class="delta" id="delta"></div>
+      <div class="sub" id="since"></div>
+    </div>
+  </section>
+
+  <section class="tiles">
+    <div class="card tile">
+      <div class="label">Caída desde el máximo</div>
+      <div class="value" id="dd">—</div>
+      <div class="meter" id="dd-meter" role="meter" aria-label="Caída frente al freno de cartera"><i></i></div>
+      <div class="note" id="dd-note"></div>
+    </div>
+    <div class="card tile">
+      <div class="label">Invertido</div>
+      <div class="value" id="invested">—</div>
+      <div class="note" id="invested-note"></div>
+    </div>
+    <div class="card tile">
+      <div class="label">Resultado de las posiciones abiertas</div>
+      <div class="value" id="open-pnl">—</div>
+      <div class="note" id="open-pnl-note"></div>
+    </div>
+    <div class="card tile">
+      <div class="label">Operaciones cerradas</div>
+      <div class="value" id="closed">—</div>
+      <div class="note" id="closed-note"></div>
+    </div>
+  </section>
+
+  <section class="card chart-card">
+    <h2>Evolución del capital</h2>
+    <div class="subtitle" id="chart-sub">Capital total del bot (USDT)</div>
+    <div class="chart" id="chart"></div>
+  </section>
+
+  <div class="grid2">
+    <section class="card">
+      <h2>Monedas</h2>
+      <div class="subtitle" id="coins-sub"></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr>
+            <th>Moneda</th><th>Estado</th><th class="num">Capital</th><th class="num">Resultado</th>
+            <th class="num hide-sm">Precio</th><th class="num">Stop</th><th>Señal de compra</th>
+          </tr></thead>
+          <tbody id="coins"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Últimas operaciones</h2>
+      <div class="subtitle">Las 25 más recientes de todas las monedas</div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr>
+            <th>Fecha</th><th>Moneda</th><th>Tipo</th><th class="num hide-sm">Cantidad</th>
+            <th class="num">Precio</th><th class="num">Resultado</th><th class="hide-sm">Motivo</th>
+          </tr></thead>
+          <tbody id="trades"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <footer id="footer"></footer>
+</div>
+
+<script>
+"use strict";
+const REFRESH_MS = 10000;
+const $ = (id) => document.getElementById(id);
+const nf0 = new Intl.NumberFormat("es-ES", { maximumFractionDigits: 0 });
+const nf2 = new Intl.NumberFormat("es-ES", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const pct1 = new Intl.NumberFormat("es-ES", { style: "percent", minimumFractionDigits: 1, maximumFractionDigits: 1, signDisplay: "exceptZero" });
+const pct1u = new Intl.NumberFormat("es-ES", { style: "percent", minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const money = (v) => nf2.format(v);
+const signedMoney = (v) => (v > 0 ? "+" : v < 0 ? "−" : "") + nf2.format(Math.abs(v));
+const price = (v) => v == null ? "—" : new Intl.NumberFormat("es-ES", { maximumSignificantDigits: 6 }).format(v);
+const qty = (v) => new Intl.NumberFormat("es-ES", { maximumSignificantDigits: 6 }).format(v);
+const dirClass = (v) => v > 0.005 ? "up" : v < -0.005 ? "down" : "flat";
+const coin = (s) => s.replace(/USDT$|USDC$|BUSD$/, "");
+const fmtDate = (iso, withTime = true) => {
+  const d = new Date(iso.replace(" ", "T"));
+  if (isNaN(d)) return iso;
+  return d.toLocaleString("es-ES", withTime
+    ? { day: "2-digit", month: "short", year: "2-digit", hour: "2-digit", minute: "2-digit" }
+    : { day: "numeric", month: "short", year: "numeric" });
+};
+const ago = (iso) => {
+  const s = Math.max(0, (Date.now() - new Date(iso).getTime()) / 1000);
+  if (s < 60) return `hace ${Math.round(s)} s`;
+  if (s < 3600) return `hace ${Math.round(s / 60)} min`;
+  if (s < 86400) return `hace ${Math.round(s / 3600)} h`;
+  return `hace ${Math.round(s / 86400)} días`;
+};
+function el(tag, attrs = {}, ...children) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === "class") n.className = v; else if (k === "style") n.style.cssText = v; else n.setAttribute(k, v);
+  }
+  for (const c of children) n.append(c instanceof Node ? c : document.createTextNode(c ?? ""));
+  return n;
+}
+const ICONS = {
+  ok: '<circle cx="8" cy="8" r="7" fill="var(--status-good)"/><path d="M4.8 8.2l2.1 2.1 4.3-4.6" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
+  warn: '<path d="M8 1.5l7 12.5H1z" fill="var(--status-warning)"/><path d="M8 6v3.6" stroke="#0b0b0b" stroke-width="1.8" stroke-linecap="round"/><circle cx="8" cy="11.8" r="1" fill="#0b0b0b"/>',
+  crit: '<circle cx="8" cy="8" r="7" fill="var(--status-critical)"/><path d="M5.5 5.5l5 5M10.5 5.5l-5 5" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>',
+};
+function icon(kind) {
+  const s = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  s.setAttribute("width", "16"); s.setAttribute("height", "16"); s.setAttribute("viewBox", "0 0 16 16");
+  s.setAttribute("aria-hidden", "true"); s.innerHTML = ICONS[kind]; // markup constante, nunca datos
+  return s;
+}
+
+/* ---------- emparejar compras y ventas para el resultado de cada operación ---------- */
+function roundTrips(trades) {
+  const out = []; let buy = null;
+  for (const t of trades) {
+    if (t.side === "buy") buy = t;
+    else if (t.side === "sell" && buy) {
+      const pnl = t.qty * t.price - t.fee - (buy.qty * buy.price + buy.fee) * (t.qty / buy.qty || 1);
+      out.push({ ...t, pnl, ret: pnl / (buy.qty * buy.price + buy.fee) });
+      buy = null;
+    }
+  }
+  return out;
+}
+
+/* ---------- gráfico de capital (una serie, con cruz al pasar el ratón) ---------- */
+function niceTicks(min, max, n = 5) {
+  const span = max - min || Math.abs(max) || 1;
+  const raw = span / n, mag = Math.pow(10, Math.floor(Math.log10(raw)));
+  const step = [1, 2, 2.5, 5, 10].map((m) => m * mag).find((s) => s >= raw) || 10 * mag;
+  const lo = Math.floor(min / step) * step, hi = Math.ceil(max / step) * step;
+  const ticks = []; for (let v = lo; v <= hi + step / 2; v += step) ticks.push(+v.toFixed(10));
+  return ticks;
+}
+function drawChart(hist, killLevel) {
+  const box = $("chart");
+  box.replaceChildren();
+  if (!hist || hist.length < 2) {
+    box.append(el("div", { class: "empty" }, "Aún no hay historial. Aparecerá en cuanto el bot lleve un rato en marcha."));
+    return;
+  }
+  const pts = hist.map(([t, v]) => ({ t: new Date(t).getTime(), v }));
+  const W = box.clientWidth || 600, H = box.clientHeight || 280;
+  const m = { l: 56, r: 16, t: 10, b: 26 };
+  const vals = pts.map((p) => p.v);
+  let lo = Math.min(...vals), hi = Math.max(...vals);
+  const showKill = killLevel && killLevel > lo - (hi - lo) * 0.6;   // solo si está cerca del rango visible
+  if (showKill) lo = Math.min(lo, killLevel);
+  const ticks = niceTicks(lo, hi);
+  const y0 = ticks[0], y1 = ticks[ticks.length - 1];
+  const t0 = pts[0].t, t1 = pts[pts.length - 1].t;
+  const X = (t) => m.l + (t - t0) / (t1 - t0 || 1) * (W - m.l - m.r);
+  const Y = (v) => m.t + (1 - (v - y0) / (y1 - y0 || 1)) * (H - m.t - m.b);
+  const NS = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(NS, "svg");
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  svg.setAttribute("role", "img");
+  svg.setAttribute("aria-label", `Capital total: de ${money(pts[0].v)} a ${money(pts[pts.length - 1].v)}`);
+  const add = (tag, a) => { const n = document.createElementNS(NS, tag); for (const k in a) n.setAttribute(k, a[k]); svg.append(n); return n; };
+  const compact = y1 >= 10000;
+  for (const v of ticks) {
+    add("line", { x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v), stroke: v === y0 ? "var(--axis)" : "var(--grid)", "stroke-width": 1 });
+    const tx = add("text", { x: m.l - 8, y: Y(v) + 4, "text-anchor": "end" });
+    tx.textContent = compact ? new Intl.NumberFormat("es-ES", { notation: "compact", maximumFractionDigits: 1 }).format(v) : nf0.format(v);
+  }
+  const nx = Math.max(2, Math.min(6, Math.floor((W - m.l - m.r) / 110)));
+  const spanDays = (t1 - t0) / 864e5;
+  for (let i = 0; i <= nx; i++) {
+    const t = t0 + (t1 - t0) * i / nx;
+    const tx = add("text", { x: X(t), y: H - 6, "text-anchor": i === 0 ? "start" : i === nx ? "end" : "middle" });
+    tx.textContent = new Date(t).toLocaleString("es-ES", spanDays > 2
+      ? (spanDays > 300 ? { month: "short", year: "2-digit" } : { day: "numeric", month: "short" })
+      : { hour: "2-digit", minute: "2-digit" });
+  }
+  if (showKill) {
+    add("line", { x1: m.l, x2: W - m.r, y1: Y(killLevel), y2: Y(killLevel), stroke: "var(--status-critical)", "stroke-width": 1 });
+    const tx = add("text", { x: W - m.r, y: Y(killLevel) - 6, "text-anchor": "end", class: "halo" });
+    tx.textContent = W < 480 ? "Freno" : `Freno de cartera · ${money(killLevel)}`;
+  }
+  const d = pts.map((p, i) => `${i ? "L" : "M"}${X(p.t).toFixed(1)},${Y(p.v).toFixed(1)}`).join("");
+  add("path", { d: `${d}L${X(t1).toFixed(1)},${Y(y0)}L${X(t0).toFixed(1)},${Y(y0)}Z`, fill: "var(--wash)" });
+  add("path", { d, fill: "none", stroke: "var(--series-1)", "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" });
+  const last = pts[pts.length - 1];
+  add("circle", { cx: X(last.t), cy: Y(last.v), r: 4, fill: "var(--series-1)", stroke: "var(--surface-1)", "stroke-width": 2 });
+
+  const cross = add("line", { y1: m.t, y2: H - m.b, stroke: "var(--axis)", "stroke-width": 1, opacity: 0 });
+  const dot = add("circle", { r: 4, fill: "var(--series-1)", stroke: "var(--surface-1)", "stroke-width": 2, opacity: 0 });
+  const hit = add("rect", { x: m.l, y: m.t, width: W - m.l - m.r, height: H - m.t - m.b, fill: "transparent", tabindex: 0 });
+  box.append(svg);
+  const tip = el("div", { class: "tooltip", role: "tooltip" });
+  box.append(tip);
+  let idx = pts.length - 1;
+  function show(i) {
+    idx = Math.max(0, Math.min(pts.length - 1, i));
+    const p = pts[idx], x = X(p.t), y = Y(p.v);
+    cross.setAttribute("x1", x); cross.setAttribute("x2", x); cross.setAttribute("opacity", 1);
+    dot.setAttribute("cx", x); dot.setAttribute("cy", y); dot.setAttribute("opacity", 1);
+    const chg = p.v / pts[0].v - 1;
+    tip.replaceChildren(
+      el("div", {}, el("span", { class: "key" }), el("span", { class: "v" }, money(p.v)), " ",
+         el("span", { class: dirClass(chg * 100) }, pct1.format(chg))),
+      el("div", { class: "k" }, fmtDate(new Date(p.t).toISOString())));
+    tip.style.opacity = 1;
+    const tw = tip.offsetWidth;
+    tip.style.left = Math.min(W - tw, Math.max(0, x + 12 + tw > W ? x - tw - 12 : x + 12)) + "px";
+    tip.style.top = Math.max(0, y - 46) + "px";
+  }
+  function hide() { cross.setAttribute("opacity", 0); dot.setAttribute("opacity", 0); tip.style.opacity = 0; }
+  function nearest(evt) {
+    const r = svg.getBoundingClientRect();
+    const t = t0 + ((evt.clientX - r.left) * (W / r.width) - m.l) / (W - m.l - m.r) * (t1 - t0);
+    let lo2 = 0, hi2 = pts.length - 1;
+    while (hi2 - lo2 > 1) { const mid = (lo2 + hi2) >> 1; if (pts[mid].t < t) lo2 = mid; else hi2 = mid; }
+    return (t - pts[lo2].t < pts[hi2].t - t) ? lo2 : hi2;
+  }
+  hit.addEventListener("pointermove", (e) => show(nearest(e)));
+  hit.addEventListener("pointerleave", hide);
+  hit.addEventListener("focus", () => show(idx));
+  hit.addEventListener("blur", hide);
+  hit.addEventListener("keydown", (e) => {
+    const step = Math.max(1, Math.round(pts.length / 60));
+    if (e.key === "ArrowLeft") { show(idx - step); e.preventDefault(); }
+    if (e.key === "ArrowRight") { show(idx + step); e.preventDefault(); }
+  });
+}
+
+/* ---------- render ---------- */
+let lastState = null;
+function render(s) {
+  lastState = s;
+  const meta = s.meta || {};
+  const assets = Object.entries(s.activos || {});
+  const n = assets.length || 1;
+  const mode = (meta.modo || "PAPER").toUpperCase();
+  const modeLabel = { PAPER: "Paper (simulado)", DEMO: "Demo (repetición histórica)", "ENSAYO SIMULADO": "Ensayo simulado",
+                      TESTNET: "Testnet", "DINERO REAL": "Dinero real" }[mode] || mode;
+  $("mode").className = "badge" + (mode === "DINERO REAL" ? " real" : "");
+  $("mode").lastChild.textContent = modeLabel;
+  const strat = (meta.estrategia || "").split("(")[0];
+  $("strategy-short").textContent = [strat, meta.intervalo && `velas ${meta.intervalo}`, `${n} monedas`].filter(Boolean).join(" · ");
+  document.title = `${money(s.capital_total)} · Trade bot`;
+
+  // frescura
+  const age = (Date.now() - new Date(s.actualizado).getTime()) / 1000;
+  const poll = meta.consulta_segundos || 60;
+  const fresh = $("fresh"); fresh.replaceChildren();
+  const kind = !s.actualizado ? "warn" : age > Math.max(900, poll * 10) ? "crit" : age > poll * 3 + 60 ? "warn" : "ok";
+  fresh.append(icon(kind), `Actualizado ${s.actualizado ? ago(s.actualizado) : "—"}`);
+
+  // avisos
+  const banner = $("banner"); banner.replaceChildren(); banner.className = "banner";
+  const halted = assets.filter(([, a]) => a.detenido);
+  const pending = assets.filter(([, a]) => a.venta_pendiente);
+  const msgs = [];
+  if (kind === "crit") msgs.push(["crit", "El bot no actualiza el estado desde ", ago(s.actualizado) + ". ¿Está en marcha?"]);
+  if (halted.length) msgs.push(["crit", "Bot detenido: ", halted[0][1].detenido]);
+  if (pending.length) msgs.push(["warn", "Venta pendiente de reintento en ", pending.map(([k]) => coin(k)).join(", ")]);
+  if (mode === "DEMO") msgs.push(["warn", "Datos de ejemplo: ", `repetición de la estrategia sobre ${meta.demo_periodo || "datos históricos"}. No es tu bot.`]);
+  if (msgs.length) {
+    banner.className = "banner show";
+    const box = el("div");
+    msgs.forEach(([, b, t]) => box.append(el("div", {}, el("b", {}, b), t)));
+    banner.append(icon(msgs.some((x) => x[0] === "crit") ? "crit" : "warn"), box);
+  }
+
+  // héroe
+  const start = s.capital_inicial || s.capital_total;
+  const chg = s.capital_total - start, chgPct = start ? chg / start : 0;
+  $("total").textContent = money(s.capital_total);
+  $("delta").className = "delta " + dirClass(chgPct * 100);
+  $("delta").textContent = `${signedMoney(chg)} (${pct1.format(chgPct)})`;
+  $("since").textContent = `desde ${meta.inicio ? fmtDate(meta.inicio, false) : "el inicio"} · capital inicial ${money(start)} USDT`;
+
+  // caída frente al freno
+  const peak = Math.max(s.pico_capital || 0, s.capital_total);
+  const dd = peak ? 1 - s.capital_total / peak : 0;
+  const kill = meta.freno_cartera && meta.freno_cartera < 1 ? meta.freno_cartera : null;
+  $("dd").textContent = pct1u.format(dd);
+  const meterMax = kill || 0.3;
+  const mt = $("dd-meter");
+  const fill = Math.min(1, dd / meterMax);
+  mt.firstChild.style.width = (fill * 100) + "%";
+  mt.firstChild.style.background = dd >= meterMax * 0.66 ? "var(--status-critical)" : dd >= meterMax * 0.4 ? "var(--status-warning)" : "var(--series-1)";
+  mt.setAttribute("aria-valuenow", dd.toFixed(3)); mt.setAttribute("aria-valuemax", meterMax);
+  $("dd-note").textContent = kill
+    ? `El freno de cartera vende todo al ${pct1u.format(kill)} · máximo ${money(peak)}`
+    : `Máximo ${money(peak)} · sin freno de cartera`;
+
+  // invertido
+  const inPos = assets.filter(([, a]) => a.posicion > 0 && a.stop != null);
+  const investedValue = assets.reduce((acc, [, a]) => acc + a.posicion * a.precio, 0);
+  $("invested").textContent = `${inPos.length} de ${n}`;
+  $("invested-note").textContent = `${pct1u.format(s.capital_total ? investedValue / s.capital_total : 0)} del capital en monedas · ${money(assets.reduce((a, [, x]) => a + x.efectivo, 0))} en USDT`;
+
+  // resultado abierto
+  let openPnl = 0, openCost = 0;
+  for (const [, a] of inPos) {
+    if (a.entrada) { openPnl += a.posicion * (a.precio - a.entrada); openCost += a.posicion * a.entrada; }
+  }
+  $("open-pnl").className = "value " + (inPos.length ? dirClass(openPnl) : "");
+  $("open-pnl").textContent = inPos.length ? signedMoney(openPnl) : "—";
+  $("open-pnl-note").textContent = inPos.length ? `${pct1.format(openCost ? openPnl / openCost : 0)} sobre lo invertido` : "Sin posiciones abiertas";
+
+  // operaciones cerradas
+  const trips = assets.flatMap(([sym, a]) => roundTrips(a.operaciones || []).map((t) => ({ ...t, sym })));
+  const wins = trips.filter((t) => t.pnl > 0).length;
+  const realized = trips.reduce((acc, t) => acc + t.pnl, 0);
+  $("closed").textContent = nf0.format(trips.length);
+  $("closed-note").textContent = trips.length
+    ? `${pct1u.format(wins / trips.length)} ganadoras · ${signedMoney(realized)} realizado`
+    : "Ninguna todavía";
+
+  // gráfico
+  const hist = s.historial || [];
+  $("chart-sub").textContent = hist.length > 1
+    ? `Capital total del bot (USDT) · ${fmtDate(hist[0][0], false)} → ${fmtDate(hist[hist.length - 1][0], false)}`
+    : "Capital total del bot (USDT)";
+  drawChart(hist, kill ? peak * (1 - kill) : null);
+
+  // monedas
+  const perStart = start / n;
+  const rank = (a) => a.detenido ? 0 : a.venta_pendiente ? 1 : (a.posicion > 0 && a.stop != null) ? 2 : 3;
+  const rows = assets.slice().sort((x, y) => rank(x[1]) - rank(y[1]) || y[1].capital - x[1].capital);
+  const tb = $("coins"); tb.replaceChildren();
+  for (const [sym, a] of rows) {
+    let state;
+    if (a.detenido) state = el("span", { class: "state" }, icon("crit"), "Detenido");
+    else if (a.venta_pendiente) state = el("span", { class: "state" }, icon("warn"), "Venta pendiente");
+    else if (a.posicion > 0 && a.stop != null) state = el("span", { class: "state" }, el("span", { class: "d", style: "background:var(--series-1)" }), "En posición");
+    else state = el("span", { class: "state muted" }, el("span", { class: "d", style: "background:var(--neutral-dot)" }), "En efectivo");
+    const res = a.capital - perStart, resPct = perStart ? res / perStart : 0;
+    const stopCell = a.stop != null && a.posicion > 0
+      ? el("td", { class: "num" }, price(a.stop), el("div", { class: "muted", style: "font-size:12px" }, `${pct1u.format(1 - a.stop / a.precio)} por debajo`))
+      : el("td", { class: "num muted" }, "—");
+    let vote = el("span", { class: "muted" }, "—");
+    if (a.puntuacion != null && a.votos_total) {
+      const votes = Math.round(a.puntuacion * a.votos_total), need = Math.ceil((a.umbral ?? 0.5) * a.votos_total - 1e-9);
+      const mtr = el("span", { class: "meter", role: "meter", "aria-label": `${votes} de ${a.votos_total} votos` },
+        el("i", { style: `width:${a.puntuacion * 100}%` }), el("b", { style: `left:calc(${(need / a.votos_total) * 100}% - 1px)` }));
+      vote = el("span", { class: "vote" }, mtr,
+        el("span", {}, `${votes}/${a.votos_total}`, el("span", { class: "muted" }, a.posicion > 0 && a.stop != null ? ` · vende bajo ${need}` : ` · compra con ${need}`)));
+    } else if (a.puntuacion != null) {
+      vote = el("span", {}, nf2.format(a.puntuacion));
+    }
+    tb.append(el("tr", {},
+      el("td", { class: "sym" }, coin(sym)),
+      el("td", {}, state),
+      el("td", { class: "num" }, money(a.capital)),
+      el("td", { class: "num " + dirClass(res) }, signedMoney(res), el("div", { class: "muted", style: "font-size:12px" }, pct1.format(resPct))),
+      el("td", { class: "num hide-sm" }, price(a.precio)),
+      stopCell,
+      el("td", {}, vote)));
+  }
+  $("coins-sub").textContent = `Capital inicial por moneda ${money(perStart)} USDT · la marca vertical de cada barra indica los votos necesarios para comprar`;
+
+  // operaciones
+  const all = assets.flatMap(([sym, a]) => {
+    const trips2 = new Map(roundTrips(a.operaciones || []).map((t) => [t.time + t.side, t]));
+    return (a.operaciones || []).map((t) => ({ ...t, sym, pnl: trips2.get(t.time + t.side)?.pnl }));
+  }).sort((x, y) => new Date(y.time.replace(" ", "T")) - new Date(x.time.replace(" ", "T"))).slice(0, 25);
+  const tt = $("trades"); tt.replaceChildren();
+  if (!all.length) tt.append(el("tr", {}, el("td", { colspan: 7, class: "muted" }, "Todavía no hay operaciones. El bot compra cuando una moneda entra en tendencia alcista.")));
+  for (const t of all) {
+    tt.append(el("tr", {},
+      el("td", {}, fmtDate(t.time)),
+      el("td", { class: "sym" }, coin(t.sym)),
+      el("td", {}, t.side === "buy" ? "Compra" : "Venta"),
+      el("td", { class: "num hide-sm" }, qty(t.qty)),
+      el("td", { class: "num" }, price(t.price)),
+      el("td", { class: "num " + (t.pnl == null ? "muted" : dirClass(t.pnl)) }, t.pnl == null ? "—" : signedMoney(t.pnl)),
+      el("td", { class: "hide-sm muted" }, t.reason || "")));
+  }
+
+  $("footer").replaceChildren(
+    el("div", {}, "Archivo de estado: ", el("code", {}, s.archivo || "")),
+    el("div", {}, "Estrategia: ", el("code", {}, meta.estrategia || "—")),
+    el("div", {}, `Se actualiza cada ${REFRESH_MS / 1000} s. Este panel solo muestra datos: no envía órdenes.`));
+}
+
+function renderError(msg) {
+  const banner = $("banner");
+  banner.className = "banner show";
+  banner.replaceChildren(icon("crit"), el("div", {}, el("b", {}, "Sin datos: "), msg));
+}
+
+async function load() {
+  const app = $("app");
+  if (lastState) app.classList.add("stale");
+  try {
+    const r = await fetch("api/state", { cache: "no-store" });
+    const data = await r.json();
+    if (!r.ok) { renderError(data.error || `error ${r.status}`); return; }
+    render(data);
+  } catch (e) {
+    renderError("no se puede conectar con el panel. ¿Sigue en marcha `bot.py dashboard`?");
+  } finally {
+    app.classList.remove("stale");
+  }
+}
+load();
+setInterval(load, REFRESH_MS);
+let rz; window.addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => lastState && render(lastState), 120); });
+</script>
+</body>
+</html>

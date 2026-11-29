@@ -59,6 +59,27 @@ python bot.py status --state estado_live.json
 - **Seguridad:** usa claves **sin permiso de retiro** y limitadas a tu IP. Para dinero real hace falta `--i-understand-the-risk`.
 - **Capital mínimo razonable:** unos 500 USDT (50 por moneda). Con menos, muchas órdenes quedarían por debajo del mínimo del exchange.
 
+## Panel de control
+
+![Panel del bot](reports/panel.png)
+
+```bash
+python bot.py dashboard                              # paper (estado_bot.json) → http://127.0.0.1:8050
+python bot.py dashboard --state estado_live.json     # dinero real (testnet: estado_testnet.json, ensayo: estado_ensayo.json)
+python bot.py dashboard --demo                       # datos de ejemplo: la estrategia repetida sobre 2024
+```
+
+Ábrelo en otra terminal mientras el bot corre. Se actualiza cada 10 s y muestra:
+
+- capital total y variación desde el inicio
+- caída desde el máximo frente al freno de cartera
+- cuánto está invertido y el resultado de las posiciones abiertas
+- curva de capital
+- cada moneda con su estado, stop y lo cerca que está de la señal de compra (votos del ensamble)
+- últimas operaciones con su resultado
+
+Avisa si el bot deja de actualizar, si hay una venta pendiente o si se ha detenido. Solo muestra datos: no puede enviar órdenes. Por defecto solo es accesible desde tu equipo (`127.0.0.1`). Con `--host 0.0.0.0` se ve desde la red local, pero **no tiene contraseña**.
+
 ## Estrategias disponibles
 
 | `strategy.name` | Idea |
@@ -73,7 +94,7 @@ Todas admiten `stop_atr`, `take_profit_atr`, `trail_atr` y `trend_period`. El ri
 ## Estructura
 
 ```
-bot.py                  CLI: backtest / paper / status / live (cartera)
+bot.py                  CLI: backtest / paper / status / live (cartera) / dashboard
 research.py             búsqueda de parámetros + walk-forward + deflated Sharpe
 validate.py             pruebas de estrés de una configuración, como la ejecuta el bot
 config.recommended.json configuración elegida
@@ -86,7 +107,8 @@ tradebot/exchange.py    SleeveBroker: subcuentas en un exchange real vía ccxt
 tradebot/fake_exchange.py exchange simulado con reglas de Binance (ensayo y pruebas)
 tradebot/engine.py      motor común (backtest y vivo) + métricas
 tradebot/live.py        bucle en vivo para varios símbolos, con guardado y reanudación del estado
+tradebot/dashboard.py   panel web local (servidor + dashboard.html)
 tradebot/stats.py       deflated Sharpe, PSR, bootstrap
 tradebot/data.py        datos de Binance (con caché), CSV o sintéticos
-tests/                  25 pruebas (pytest): ausencia de sesgo de futuro, paridad vivo/backtest/paper y fallos de red
+tests/                  26 pruebas (pytest): ausencia de sesgo de futuro, paridad vivo/backtest/paper y fallos de red
 ```

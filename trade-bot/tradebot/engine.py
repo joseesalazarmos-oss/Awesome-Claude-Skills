@@ -37,6 +37,7 @@ class Engine:
         self.broker = broker
         self.pos: OpenPosition | None = None
         self.pending_exit: str | None = None   # venta que falló y hay que reintentar
+        self.last_info: dict = {}               # última vela vista (para el panel)
 
     # -- acciones --------------------------------------------------------
     def open_long(self, price: float, atr_value: float, time: str, vol: float | None = None) -> None:
