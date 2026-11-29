@@ -74,7 +74,7 @@ export function updateReel4(w, t) {
   // ---- el reflejo: en el día imita (oculto tras el vaho); al escribir, se adelanta ----
   Rf.position.copy(D.position); Rf.rotation.copy(D.rotation);
   if (t < TL4.write) { reach(Rf, rk, wipe, (t - TL4.wipe) * 9, 0); if (t > TL4.walk && t < TL4.mirror + 2.6) step(Rf, (t - TL4.walk) * .85); }
-  else { Rf.position.set(0, 0, .2); Rf.rotation.set(0, Math.PI, 0); reach(Rf, 1); }
+  else { Rf.position.set(0, 0, .32); Rf.rotation.set(0, Math.PI, 0); }
   faceD(Rf, { wide: t > TL4.write ? 1 : .2, blink: 0 });
   Rf.visible = t >= TL4.hookEnd;
 
