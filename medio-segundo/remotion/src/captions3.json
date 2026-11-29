@@ -1,0 +1,341 @@
+[
+{
+"line": 0,
+"start": 0.61,
+"end": 3.05,
+"words": [
+{
+"w": "Dio",
+"t": 0.61,
+"hl": false
+},
+{
+"w": "un",
+"t": 0.858,
+"hl": false
+},
+{
+"w": "paso",
+"t": 1.057,
+"hl": true
+},
+{
+"w": "hacia",
+"t": 1.354,
+"hl": false
+},
+{
+"w": "mí.",
+"t": 1.702,
+"hl": true
+}
+]
+},
+{
+"line": 1,
+"start": 3.4,
+"end": 5.59,
+"words": [
+{
+"w": "Sentí",
+"t": 3.4,
+"hl": false
+},
+{
+"w": "un",
+"t": 3.866,
+"hl": false
+},
+{
+"w": "frío",
+"t": 4.132,
+"hl": true
+},
+{
+"w": "helado…",
+"t": 4.531,
+"hl": true
+}
+]
+},
+{
+"line": 1,
+"start": 5.64,
+"end": 7.35,
+"words": [
+{
+"w": "en",
+"t": 5.64,
+"hl": false
+},
+{
+"w": "la",
+"t": 5.824,
+"hl": false
+},
+{
+"w": "nuca.",
+"t": 6.008,
+"hl": true
+}
+]
+},
+{
+"line": 2,
+"start": 7.4,
+"end": 10.58,
+"words": [
+{
+"w": "Retrocedí",
+"t": 7.4,
+"hl": false
+},
+{
+"w": "un",
+"t": 8.02,
+"hl": false
+},
+{
+"w": "paso",
+"t": 8.245,
+"hl": false
+},
+{
+"w": "hacia",
+"t": 8.583,
+"hl": false
+},
+{
+"w": "la",
+"t": 8.978,
+"hl": false
+},
+{
+"w": "puerta…",
+"t": 9.203,
+"hl": true
+}
+]
+},
+{
+"line": 2,
+"start": 10.63,
+"end": 13.3,
+"words": [
+{
+"w": "pero",
+"t": 10.63,
+"hl": false
+},
+{
+"w": "él",
+"t": 10.927,
+"hl": true
+},
+{
+"w": "dio",
+"t": 11.125,
+"hl": false
+},
+{
+"w": "un",
+"t": 11.373,
+"hl": false
+},
+{
+"w": "paso",
+"t": 11.571,
+"hl": false
+},
+{
+"w": "hacia",
+"t": 11.868,
+"hl": false
+},
+{
+"w": "adelante,",
+"t": 12.215,
+"hl": true
+}
+]
+},
+{
+"line": 2,
+"start": 13.35,
+"end": 15.32,
+"words": [
+{
+"w": "pegando",
+"t": 13.35,
+"hl": false
+},
+{
+"w": "su",
+"t": 13.789,
+"hl": false
+},
+{
+"w": "nariz",
+"t": 13.984,
+"hl": true
+},
+{
+"w": "al",
+"t": 14.326,
+"hl": false
+},
+{
+"w": "vidrio…",
+"t": 14.521,
+"hl": true
+}
+]
+},
+{
+"line": 2,
+"start": 15.37,
+"end": 17.49,
+"words": [
+{
+"w": "desde",
+"t": 15.37,
+"hl": false
+},
+{
+"w": "el",
+"t": 15.668,
+"hl": false
+},
+{
+"w": "otro",
+"t": 15.838,
+"hl": true
+},
+{
+"w": "lado.",
+"t": 16.093,
+"hl": true
+}
+]
+},
+{
+"line": 3,
+"start": 17.6,
+"end": 19.05,
+"words": [
+{
+"w": "Apagué",
+"t": 17.6,
+"hl": false
+},
+{
+"w": "la",
+"t": 17.926,
+"hl": false
+},
+{
+"w": "luz",
+"t": 18.088,
+"hl": false
+},
+{
+"w": "de",
+"t": 18.292,
+"hl": false
+},
+{
+"w": "golpe…",
+"t": 18.454,
+"hl": true
+}
+]
+},
+{
+"line": 3,
+"start": 19.1,
+"end": 20.85,
+"words": [
+{
+"w": "y",
+"t": 19.1,
+"hl": false
+},
+{
+"w": "cerré",
+"t": 19.225,
+"hl": false
+},
+{
+"w": "con",
+"t": 19.517,
+"hl": false
+},
+{
+"w": "llave.",
+"t": 19.726,
+"hl": true
+}
+]
+},
+{
+"line": 9,
+"start": 20.9,
+"end": 21.8,
+"words": [
+{
+"w": "toc…",
+"t": 20.9,
+"hl": false
+}
+]
+},
+{
+"line": 9,
+"start": 21.8,
+"end": 22.7,
+"words": [
+{
+"w": "toc…",
+"t": 21.8,
+"hl": false
+}
+]
+},
+{
+"line": 4,
+"start": 23.4,
+"end": 29.87,
+"words": [
+{
+"w": "¿Tu",
+"t": 23.4,
+"hl": false
+},
+{
+"w": "baño",
+"t": 23.725,
+"hl": false
+},
+{
+"w": "tiene",
+"t": 24.115,
+"hl": false
+},
+{
+"w": "llave",
+"t": 24.57,
+"hl": true
+},
+{
+"w": "por",
+"t": 25.025,
+"hl": true
+},
+{
+"w": "fuera?",
+"t": 25.35,
+"hl": true
+}
+]
+}
+]
