@@ -1,0 +1,247 @@
+[
+{
+"line": 0,
+"start": 0.45,
+"end": 2.36,
+"words": [
+{
+"w": "Esta",
+"t": 0.45,
+"hl": false
+},
+{
+"w": "es",
+"t": 0.804,
+"hl": false
+},
+{
+"w": "la",
+"t": 1.039,
+"hl": false
+},
+{
+"w": "última",
+"t": 1.275,
+"hl": true
+},
+{
+"w": "vez…",
+"t": 1.746,
+"hl": false
+}
+]
+},
+{
+"line": 0,
+"start": 2.41,
+"end": 4.2,
+"words": [
+{
+"w": "que",
+"t": 2.41,
+"hl": false
+},
+{
+"w": "te",
+"t": 2.599,
+"hl": false
+},
+{
+"w": "lo",
+"t": 2.75,
+"hl": false
+},
+{
+"w": "cuento.",
+"t": 2.9,
+"hl": false
+}
+]
+},
+{
+"line": 1,
+"start": 4.25,
+"end": 6.24,
+"words": [
+{
+"w": "Tapé",
+"t": 4.25,
+"hl": false
+},
+{
+"w": "todos",
+"t": 4.608,
+"hl": true
+},
+{
+"w": "los",
+"t": 5.025,
+"hl": false
+},
+{
+"w": "espejos…",
+"t": 5.324,
+"hl": true
+}
+]
+},
+{
+"line": 1,
+"start": 6.29,
+"end": 8.1,
+"words": [
+{
+"w": "de",
+"t": 6.29,
+"hl": false
+},
+{
+"w": "la",
+"t": 6.479,
+"hl": false
+},
+{
+"w": "casa.",
+"t": 6.669,
+"hl": false
+}
+]
+},
+{
+"line": 2,
+"start": 10.78,
+"end": 12.08,
+"words": [
+{
+"w": "Pero",
+"t": 10.78,
+"hl": false
+},
+{
+"w": "olvidé…",
+"t": 11.144,
+"hl": true
+}
+]
+},
+{
+"line": 2,
+"start": 12.13,
+"end": 13.7,
+"words": [
+{
+"w": "uno.",
+"t": 12.13,
+"hl": true
+}
+]
+},
+{
+"line": 3,
+"start": 17.73,
+"end": 18.96,
+"words": [
+{
+"w": "Ya",
+"t": 17.73,
+"hl": false
+},
+{
+"w": "no",
+"t": 17.966,
+"hl": false
+},
+{
+"w": "necesita…",
+"t": 18.202,
+"hl": false
+}
+]
+},
+{
+"line": 3,
+"start": 19.01,
+"end": 21.14,
+"words": [
+{
+"w": "un",
+"t": 19.01,
+"hl": false
+},
+{
+"w": "espejo.",
+"t": 19.327,
+"hl": true
+}
+]
+},
+{
+"line": 9,
+"start": 24.62,
+"end": 27.3,
+"words": [
+{
+"w": "(medio…",
+"t": 24.62,
+"hl": false
+},
+{
+"w": "segundo)",
+"t": 25.75,
+"hl": false
+}
+]
+},
+{
+"line": 4,
+"start": 28.05,
+"end": 34.5,
+"words": [
+{
+"w": "Bloquea",
+"t": 28.05,
+"hl": true
+},
+{
+"w": "tu",
+"t": 28.567,
+"hl": false
+},
+{
+"w": "pantalla",
+"t": 28.796,
+"hl": true
+},
+{
+"w": "ahora.",
+"t": 29.371,
+"hl": false
+},
+{
+"w": "¿Tu",
+"t": 30.75,
+"hl": false
+},
+{
+"w": "reflejo…",
+"t": 31.047,
+"hl": false
+},
+{
+"w": "tardó",
+"t": 31.642,
+"hl": false
+},
+{
+"w": "medio",
+"t": 32.059,
+"hl": true
+},
+{
+"w": "segundo?",
+"t": 32.475,
+"hl": true
+}
+]
+}
+]

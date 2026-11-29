@@ -33,6 +33,19 @@ SEGMENTOS = {
     (4, 25.52, 29.42, '¿Qué harías tú? ¿Dejarlo dentro… o escucharlo?', {'dentro…', 'escucharlo?'}),
     (9, 30.56, 32.60, '(déjame… salir)', set()),
   ],
+  5: [
+    (0, .45, 2.10, 'Esta es la última vez…', {'última'}),
+    (0, 2.41, 3.24, 'que te lo cuento.', set()),
+    (1, 4.25, 5.92, 'Tapé todos los espejos…', {'todos', 'espejos…'}),
+    (1, 6.29, 7.00, 'de la casa.', set()),
+    (2, 10.78, 11.69, 'Pero olvidé…', {'olvidé…'}),
+    (2, 12.13, 12.60, 'uno.', {'uno.'}),
+    (3, 17.73, 18.85, 'Ya no necesita…', set()),
+    (3, 19.01, 20.04, 'un espejo.', {'espejo.'}),
+    (9, 24.62, 26.80, '(medio… segundo)', set()),
+    (4, 28.05, 29.83, 'Bloquea tu pantalla ahora.', {'Bloquea', 'pantalla'}),
+    (4, 30.75, 33.07, '¿Tu reflejo… tardó medio segundo?', {'medio', 'segundo?'}),
+  ],
 }
 
 n = int(sys.argv[1]); segs = SEGMENTOS[n]; out = []

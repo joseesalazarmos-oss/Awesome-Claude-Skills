@@ -99,7 +99,7 @@ export function createWorld(W, H) {
   const glassOver = mesh(new THREE.PlaneGeometry(MW, MH), new THREE.MeshStandardMaterial({ map: glassT, transparent: true, roughness: .9, depthWrite: false }), [0, MY, .006], null, root, false);
   // sábana sobre el espejo (rep. 5)
   const sheetG = new THREE.PlaneGeometry(1.1, 1.0, 20, 20); { const pos = sheetG.attributes.position; for (let i = 0; i < pos.count; i++) pos.setZ(i, .02 * Math.sin(pos.getX(i) * 18) * (0.5 - pos.getY(i))); sheetG.computeVertexNormals(); }
-  const sheet = mesh(sheetG, M(0xe8e6e0, .95, 0, { side: THREE.DoubleSide }), [0, MY, .04], null, root); sheet.visible = false;
+  const sheet = mesh(sheetG, M(0xcdd6e4, .8, 0, { side: THREE.DoubleSide }), [0, MY, .04], null, root); sheet.visible = false;
   let glassKey = '';
   function setGlass(st) { const k = JSON.stringify(st); if (k !== glassKey) { paintGlass(st); glassKey = k; } }
   function lights({ on = 1, flick = 1, morning = 0 }) {
