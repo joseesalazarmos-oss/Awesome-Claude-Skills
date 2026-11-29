@@ -22,7 +22,7 @@ function setup(w) {
   const find = (g) => g.children.find((c) => c.isGroup && Math.abs(c.position.z - 2.78) < .02 && Math.abs(c.position.x - .5) < .02);
   const door = find(w.real), mdoor = find(w.mirror);
   // pasillo iluminado por el sol tras la puerta
-  const hall = new THREE.Mesh(new THREE.PlaneGeometry(.85, 2.05), new THREE.MeshBasicMaterial({ color: 0xe9c896 }));
+  const hall = new THREE.Mesh(new THREE.PlaneGeometry(.85, 2.05), new THREE.MeshBasicMaterial({ color: 0xffe6bf }));
   hall.position.set(.5, 1.025, 2.772); hall.rotation.y = Math.PI; w.real.add(hall);
   const hallL = new THREE.SpotLight(0xffeccc, 0, 6, .7, .9, 1.2); hallL.position.set(.5, 1.9, 2.7); hallL.target.position.set(.1, 1.0, 1.0); w.real.add(hallL, hallL.target);
   cache = { w, door, mdoor, hall, hallL };
@@ -60,10 +60,14 @@ export function updateReel4(w, t) {
   S.hall.visible = t >= TL4.door;
 
   // ---- Dani: entra despacio, se acerca, limpia el cristal ----
-  const wk = eio(p(t, TL4.walk, TL4.mirror + 2.6));
-  D.position.set(lerp(.5, 0, wk), 0, lerp(2.62, .78, wk) - .2 * eio(p(t, TL4.wipe - .6, TL4.wipe)) * (1 - eio(p(t, TL4.still + .2, TL4.still + 1))));
+  // cruza el umbral en un paso rápido (5.6–6.1) y luego avanza despacio hacia el espejo
+  const t0 = 5.6, t1 = 6.1;
+  const wk = eio(p(t, t1, TL4.mirror + 2.6));
+  const zIn = t < t1 ? lerp(3.05, 2.45, p(t, t0, t1)) : lerp(2.45, .78, wk);
+  D.position.set(lerp(.5, 0, wk), 0, zIn - .2 * eio(p(t, TL4.wipe - .6, TL4.wipe)) * (1 - eio(p(t, TL4.still + .2, TL4.still + 1))));
+  if (t < t0) D.visible = false;   // sigue en el pasillo hasta que la puerta está abierta
   D.rotation.y = Math.PI + lerp(.25, 0, wk);
-  if (t > TL4.walk && t < TL4.mirror + 2.6) step(D, (t - TL4.walk) * .85);
+  if (t > t0 && t < TL4.mirror + 2.6) step(D, (t - t0) * .85);
   const rk = eio(p(t, TL4.wipe - .4, TL4.wipe + .2)) * (1 - eio(p(t, TL4.still - .1, TL4.still + .6)));
   const wipe = t > TL4.wipe && t < TL4.still ? 1 : 0;
   reach(D, rk, wipe, (t - TL4.wipe) * 9, 0);
