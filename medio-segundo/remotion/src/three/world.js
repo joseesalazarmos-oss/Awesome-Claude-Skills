@@ -80,9 +80,16 @@ export function createWorld(W, H) {
     if (st.fog > 0) {
       x.fillStyle = `rgba(230,236,240,${.75 * st.fog})`; x.fillRect(0, 0, w, h);
       x.globalCompositeOperation = 'destination-out';
-      const hand = (cx, cy, s) => { x.fillStyle = 'rgba(0,0,0,.85)'; x.beginPath(); x.ellipse(cx, cy, 34 * s, 42 * s, 0, 0, 7); x.fill(); for (let f = 0; f < 4; f++) { x.beginPath(); x.ellipse(cx - 27 * s + f * 18 * s, cy - 62 * s - (f === 1 || f === 2 ? 10 * s : 0), 8 * s, 24 * s, (f - 1.5) * .12, 0, 7); x.fill(); } x.beginPath(); x.ellipse(cx + 42 * s, cy - 6 * s, 9 * s, 20 * s, -.7, 0, 7); x.fill(); };
+      const hand = (cx, cy, s) => {
+        x.fillStyle = 'rgba(0,0,0,.82)'; x.strokeStyle = 'rgba(0,0,0,.82)'; x.lineCap = 'round';
+        x.beginPath(); x.ellipse(cx, cy, 31 * s, 37 * s, 0, 0, 7); x.fill();
+        [[-22, -88, 11], [-7, -100, 11], [8, -96, 10.5], [22, -80, 9.5]].forEach(([dx, dy, lw]) => { x.lineWidth = lw * s * 1.25; x.beginPath(); x.moveTo(cx + dx * .8 * s, cy - 22 * s); x.lineTo(cx + dx * s, cy + dy * s); x.stroke(); });
+        x.lineWidth = 12 * s; x.beginPath(); x.moveTo(cx + 22 * s, cy + 6 * s); x.lineTo(cx + 50 * s, cy - 26 * s); x.stroke();
+        x.strokeStyle = 'rgba(0,0,0,.45)'; x.lineWidth = 3 * s;   // gotas que escurren
+        for (let k = 0; k < 5; k++) { const dx = (-22 + k * 11) * s, L = (30 + hash(k + cx) * 60) * s; x.beginPath(); x.moveTo(cx + dx, cy + 28 * s); x.lineTo(cx + dx + 2, cy + 28 * s + L); x.stroke(); }
+      };
       if (st.hands) { hand(150, 260, 1.1); x.save(); x.translate(362, 260); x.scale(-1, 1); x.translate(-362, -260); hand(362, 260, 1.1); x.restore(); }
-      if (st.writing > 0) { x.save(); x.beginPath(); x.rect(0, 0, w * st.writing, h); x.clip(); x.fillStyle = 'rgba(0,0,0,.9)'; x.font = `italic bold 44px ${SERIF}`; x.textAlign = 'center'; x.fillText('NO ME DEJES', w / 2, 110); x.fillText('AQUÍ', w / 2, 165); x.restore(); }
+      if (st.writing > 0) { x.save(); x.beginPath(); x.rect(0, 0, w * st.writing, h); x.clip(); x.fillStyle = 'rgba(0,0,0,.9)'; x.font = `italic bold 40px ${SERIF}`; x.textAlign = 'center'; x.fillText('NO ME DEJES', w / 2, 120); x.fillText('AQUÍ', w / 2, 168); x.restore(); }
       x.globalCompositeOperation = 'source-over';
     }
     if (st.breath > 0) { const g2 = x.createRadialGradient(w / 2, h * .48, 0, w / 2, h * .48, 70); g2.addColorStop(0, `rgba(235,240,245,${.7 * st.breath})`); g2.addColorStop(1, 'rgba(235,240,245,0)'); x.fillStyle = g2; x.fillRect(0, 0, w, h); }

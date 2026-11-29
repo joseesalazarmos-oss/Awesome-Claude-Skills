@@ -19,6 +19,20 @@ SEGMENTOS = {
     (9, 21.80, 22.40, 'toc…', set()),
     (4, 23.40, 25.87, '¿Tu baño tiene llave por fuera?', {'llave', 'por', 'fuera?'}),
   ],
+  4: [
+    (0, .52, 1.86, 'Estaba empañado…', {'empañado…'}),
+    (0, 2.54, 3.24, 'por dentro.', {'por', 'dentro.'}),
+    (1, 4.10, 5.36, 'Esta mañana entré…', set()),
+    (1, 5.69, 6.70, 'con el sol afuera.', {'sol'}),
+    (2, 7.70, 10.21, 'El espejo estaba empañado por dentro…', {'por', 'dentro…'}),
+    (2, 11.17, 14.00, 'con la marca de dos manos presionando el cristal.', {'dos', 'manos'}),
+    (2, 15.05, 16.00, 'Lo limpié por fuera.', {'fuera.'}),
+    (2, 16.64, 17.90, 'Las marcas seguían ahí.', {'seguían', 'ahí.'}),
+    (3, 19.31, 20.11, 'Y alguien…', {'alguien…'}),
+    (3, 20.53, 21.82, 'había escrito algo.', {'escrito'}),
+    (4, 25.52, 29.42, '¿Qué harías tú? ¿Dejarlo dentro… o escucharlo?', {'dentro…', 'escucharlo?'}),
+    (9, 30.56, 32.60, '(déjame… salir)', set()),
+  ],
 }
 
 n = int(sys.argv[1]); segs = SEGMENTOS[n]; out = []

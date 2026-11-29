@@ -32,7 +32,7 @@ export function makeDani() {
     mesh(new THREE.CylinderGeometry(.068, .062, .14, 20), tee, [0, -.08, 0], null, sh);
     mesh(new THREE.CapsuleGeometry(.05, .14, 8, 16), skin, [0, -.18, 0], null, sh);
     const el = new THREE.Group(); el.position.set(0, -.28, 0); sh.add(el);
-    mesh(new THREE.CapsuleGeometry(.043, .18, 8, 16), skin, [0, -.11, 0], null, el);
+    mesh(new THREE.CapsuleGeometry(.043, .215, 8, 16), skin, [0, -.128, 0], null, el);
     const wrist = new THREE.Group(); wrist.position.set(0, -.25, 0); el.add(wrist);
     const hand = makeHand(skin, s); hand.position.y = -.015; hand.rotation.y = s * PI / 2; wrist.add(hand);
     sh.rotation.z = s * .1; el.rotation.x = -.15;

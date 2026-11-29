@@ -1,0 +1,326 @@
+[
+{
+"line": 0,
+"start": 0.52,
+"end": 2.49,
+"words": [
+{
+"w": "Estaba",
+"t": 0.52,
+"hl": false
+},
+{
+"w": "empañado…",
+"t": 1.084,
+"hl": true
+}
+]
+},
+{
+"line": 0,
+"start": 2.54,
+"end": 4.05,
+"words": [
+{
+"w": "por",
+"t": 2.54,
+"hl": true
+},
+{
+"w": "dentro.",
+"t": 2.79,
+"hl": true
+}
+]
+},
+{
+"line": 1,
+"start": 4.1,
+"end": 5.64,
+"words": [
+{
+"w": "Esta",
+"t": 4.1,
+"hl": false
+},
+{
+"w": "mañana",
+"t": 4.444,
+"hl": false
+},
+{
+"w": "entré…",
+"t": 4.902,
+"hl": false
+}
+]
+},
+{
+"line": 1,
+"start": 5.69,
+"end": 7.65,
+"words": [
+{
+"w": "con",
+"t": 5.69,
+"hl": false
+},
+{
+"w": "el",
+"t": 5.91,
+"hl": false
+},
+{
+"w": "sol",
+"t": 6.085,
+"hl": true
+},
+{
+"w": "afuera.",
+"t": 6.305,
+"hl": false
+}
+]
+},
+{
+"line": 2,
+"start": 7.7,
+"end": 11.12,
+"words": [
+{
+"w": "El",
+"t": 7.7,
+"hl": false
+},
+{
+"w": "espejo",
+"t": 7.928,
+"hl": false
+},
+{
+"w": "estaba",
+"t": 8.385,
+"hl": false
+},
+{
+"w": "empañado",
+"t": 8.841,
+"hl": false
+},
+{
+"w": "por",
+"t": 9.411,
+"hl": true
+},
+{
+"w": "dentro…",
+"t": 9.697,
+"hl": true
+}
+]
+},
+{
+"line": 2,
+"start": 11.17,
+"end": 15.0,
+"words": [
+{
+"w": "con",
+"t": 11.17,
+"hl": false
+},
+{
+"w": "la",
+"t": 11.41,
+"hl": false
+},
+{
+"w": "marca",
+"t": 11.602,
+"hl": false
+},
+{
+"w": "de",
+"t": 11.937,
+"hl": false
+},
+{
+"w": "dos",
+"t": 12.129,
+"hl": true
+},
+{
+"w": "manos",
+"t": 12.369,
+"hl": true
+},
+{
+"w": "presionando",
+"t": 12.705,
+"hl": false
+},
+{
+"w": "el",
+"t": 13.328,
+"hl": false
+},
+{
+"w": "cristal.",
+"t": 13.52,
+"hl": false
+}
+]
+},
+{
+"line": 2,
+"start": 15.05,
+"end": 16.59,
+"words": [
+{
+"w": "Lo",
+"t": 15.05,
+"hl": false
+},
+{
+"w": "limpié",
+"t": 15.202,
+"hl": false
+},
+{
+"w": "por",
+"t": 15.506,
+"hl": false
+},
+{
+"w": "fuera.",
+"t": 15.696,
+"hl": true
+}
+]
+},
+{
+"line": 2,
+"start": 16.64,
+"end": 19.0,
+"words": [
+{
+"w": "Las",
+"t": 16.64,
+"hl": false
+},
+{
+"w": "marcas",
+"t": 16.865,
+"hl": false
+},
+{
+"w": "seguían",
+"t": 17.225,
+"hl": true
+},
+{
+"w": "ahí.",
+"t": 17.63,
+"hl": true
+}
+]
+},
+{
+"line": 3,
+"start": 19.31,
+"end": 20.48,
+"words": [
+{
+"w": "Y",
+"t": 19.31,
+"hl": false
+},
+{
+"w": "alguien…",
+"t": 19.495,
+"hl": true
+}
+]
+},
+{
+"line": 3,
+"start": 20.53,
+"end": 22.92,
+"words": [
+{
+"w": "había",
+"t": 20.53,
+"hl": false
+},
+{
+"w": "escrito",
+"t": 20.923,
+"hl": true
+},
+{
+"w": "algo.",
+"t": 21.427,
+"hl": false
+}
+]
+},
+{
+"line": 4,
+"start": 25.52,
+"end": 30.3,
+"words": [
+{
+"w": "¿Qué",
+"t": 25.52,
+"hl": false
+},
+{
+"w": "harías",
+"t": 25.8,
+"hl": false
+},
+{
+"w": "tú?",
+"t": 26.0,
+"hl": false
+},
+{
+"w": "¿Dejarlo",
+"t": 27.16,
+"hl": false
+},
+{
+"w": "dentro…",
+"t": 27.6,
+"hl": true
+},
+{
+"w": "o",
+"t": 28.75,
+"hl": false
+},
+{
+"w": "escucharlo?",
+"t": 28.95,
+"hl": true
+}
+]
+},
+{
+"line": 9,
+"start": 30.56,
+"end": 33.2,
+"words": [
+{
+"w": "(déjame…",
+"t": 30.56,
+"hl": false
+},
+{
+"w": "salir)",
+"t": 31.71,
+"hl": false
+}
+]
+}
+]
