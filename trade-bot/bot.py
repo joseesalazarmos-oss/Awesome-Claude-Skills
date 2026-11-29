@@ -6,6 +6,7 @@ Ejemplos:
   python bot.py backtest --csv datos.csv
   python bot.py backtest --synthetic
   python bot.py paper --symbol ETHUSDT --interval 15m
+  python bot.py --config config.recommended.json paper --resume     # cartera recomendada
   python bot.py live --exchange binance --symbol BTC/USDT --sandbox   # órdenes reales (testnet)
 """
 from __future__ import annotations
@@ -18,20 +19,24 @@ import sys
 from tradebot.broker import CcxtBroker, PaperBroker
 from tradebot.data import fetch_binance, load_csv, synthetic
 from tradebot.engine import Engine, backtest
-from tradebot.live import run_live
+from tradebot.live import restore_state, run_live, run_portfolio
 from tradebot.risk import RiskConfig, RiskManager
-from tradebot.strategy import EmaCrossStrategy, StrategyConfig
+from tradebot.strategy import STRATEGIES, make_strategy
 
 
 def load_config(path: str | None) -> dict:
     if not path:
         return {}
     with open(path, encoding="utf-8") as f:
-        return json.load(f)
+        cfg = json.load(f)
+    return {k: v for k, v in cfg.items() if not k.startswith("_")}
 
 
 def build(cfg: dict):
-    strategy = EmaCrossStrategy(StrategyConfig(**cfg.get("strategy", {})))
+    """Crea la estrategia y el gestor de riesgo. `strategy.name` elige la familia."""
+    params = dict(cfg.get("strategy", {}))
+    name = params.pop("name", "ema_cross")
+    strategy = make_strategy(name, **params)
     risk = RiskManager(RiskConfig(**cfg.get("risk", {})))
     return strategy, risk
 
@@ -67,9 +72,31 @@ def cmd_backtest(args, cfg):
 
 
 def cmd_paper(args, cfg):
-    strategy, risk = build(cfg)
-    broker = PaperBroker(cash=args.cash, **cfg.get("broker", {}))
-    run_live(Engine(strategy, risk, broker), args.symbol, args.interval, args.poll)
+    symbols = args.symbols or cfg.get("symbols") or [args.symbol]
+    engines = {}
+    for sym in symbols:
+        strategy, risk = build(cfg)           # frenos de riesgo independientes por activo
+        broker = PaperBroker(cash=args.cash / len(symbols), **cfg.get("broker", {}))
+        engines[sym] = Engine(strategy, risk, broker)
+    print(f"Paper trading: {', '.join(symbols)}  velas {args.interval}  "
+          f"capital {args.cash:,.0f} ({args.cash / len(symbols):,.0f} por activo)  "
+          f"estrategia {engines[symbols[0]].strategy!r}")
+    if args.resume:
+        restore_state(args.state, engines)
+    run_portfolio(engines, args.interval, args.poll, args.state)
+
+
+def cmd_status(args, cfg):
+    """Resumen de la sesión de paper trading guardada."""
+    st = json.load(open(args.state, encoding="utf-8"))
+    print(f"Capital total: {st['capital_total']:,.2f}")
+    n_ops = 0
+    for sym, a in st["activos"].items():
+        ops = a["operaciones"]
+        n_ops += sum(1 for t in ops if t["side"] == "sell")
+        pos = f"posición {a['posicion']:.6f} @ {a['precio']:.4f} (stop {a['stop']:.4f})" if a["posicion"] > 0 else "en efectivo"
+        print(f"  {sym:<10} {a['capital']:>10,.2f}  {pos}{'  DETENIDO: ' + a['detenido'] if a['detenido'] else ''}")
+    print(f"Operaciones cerradas: {n_ops}")
 
 
 def cmd_live(args, cfg):
@@ -88,7 +115,7 @@ def main(argv=None):
 
     def common(sp, symbol="BTCUSDT"):
         sp.add_argument("--symbol", default=symbol)
-        sp.add_argument("--interval", default="1h", help="1m, 5m, 15m, 1h, 4h, 1d…")
+        sp.add_argument("--interval", help="1m, 5m, 15m, 1h, 4h, 1d… (por defecto el de la config o 1h)")
         sp.add_argument("--cash", type=float, default=10_000.0)
 
     b = sub.add_parser("backtest", help="prueba la estrategia con datos históricos")
@@ -101,7 +128,13 @@ def main(argv=None):
 
     pp = sub.add_parser("paper", help="opera en vivo con dinero simulado")
     common(pp)
-    pp.add_argument("--poll", type=int, default=30, help="segundos entre consultas")
+    pp.add_argument("--symbols", nargs="+", help="varios símbolos: el capital se reparte a partes iguales")
+    pp.add_argument("--poll", type=int, default=60, help="segundos entre consultas")
+    pp.add_argument("--state", default="estado_bot.json", help="archivo donde se guarda el estado")
+    pp.add_argument("--resume", action="store_true", help="reanuda desde el archivo de estado")
+
+    stt = sub.add_parser("status", help="resumen de la sesión de paper trading")
+    stt.add_argument("--state", default="estado_bot.json")
 
     lv = sub.add_parser("live", help="opera con órdenes reales vía ccxt")
     common(lv, "BTC/USDT")
@@ -114,7 +147,9 @@ def main(argv=None):
     level = logging.INFO if (args.verbose or args.cmd != "backtest") else logging.WARNING
     logging.basicConfig(level=level, format="%(asctime)s %(levelname)s %(message)s", datefmt="%H:%M:%S")
     cfg = load_config(args.config)
-    {"backtest": cmd_backtest, "paper": cmd_paper, "live": cmd_live}[args.cmd](args, cfg)
+    if hasattr(args, "interval"):
+        args.interval = args.interval or cfg.get("interval", "1h")
+    {"backtest": cmd_backtest, "paper": cmd_paper, "live": cmd_live, "status": cmd_status}[args.cmd](args, cfg)
 
 
 if __name__ == "__main__":

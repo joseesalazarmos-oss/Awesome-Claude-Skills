@@ -60,3 +60,50 @@ def synthetic(n: int = 2000, seed: int = 42, start: float = 100.0) -> pd.DataFra
         {"open": open_, "high": high, "low": low, "close": close, "volume": rng.uniform(1, 10, n)},
         index=idx,
     )
+
+
+def fetch_history(symbol: str, interval: str = "1d", start: str = "2017-01-01",
+                  cache_dir: str | None = "data_cache") -> pd.DataFrame:
+    """Historial completo desde `start`, paginando hacia delante. Se guarda en caché (CSV).
+
+    Solo devuelve velas CERRADAS (descarta la vela en curso).
+    """
+    from pathlib import Path
+
+    sym = symbol.replace("/", "")
+    path = Path(cache_dir) / f"{sym}_{interval}.csv" if cache_dir else None
+    cached = None
+    if path and path.exists():
+        cached = pd.read_csv(path, index_col=0, parse_dates=True)
+        cached.index = pd.to_datetime(cached.index, utc=True)
+        start_ms = int(cached.index[-1].timestamp() * 1000) + 1
+    else:
+        start_ms = int(pd.Timestamp(start, tz="UTC").timestamp() * 1000)
+    rows: list[list] = []
+    while True:
+        r = requests.get(BINANCE_URL, params={"symbol": sym, "interval": interval,
+                                              "startTime": start_ms, "limit": 1000}, timeout=20)
+        r.raise_for_status()
+        batch = r.json()
+        if not batch:
+            break
+        rows += batch
+        start_ms = batch[-1][0] + 1
+        if len(batch) < 1000:
+            break
+    if rows:
+        new = pd.DataFrame(rows).iloc[:, [0, 1, 2, 3, 4, 5, 6]]
+        new.columns = ["time", *COLUMNS, "close_time"]
+        now_ms = pd.Timestamp.now(tz="UTC").timestamp() * 1000
+        new = new[new["close_time"].astype(float) < now_ms].drop(columns="close_time")
+        new["time"] = pd.to_datetime(new["time"], unit="ms", utc=True)
+        new[COLUMNS] = new[COLUMNS].astype(float)
+        new = new.set_index("time")
+        df = pd.concat([cached, new]) if cached is not None else new
+    else:
+        df = cached if cached is not None else pd.DataFrame(columns=COLUMNS)
+    df = df[~df.index.duplicated(keep="last")].sort_index()
+    if path is not None and len(df):
+        path.parent.mkdir(parents=True, exist_ok=True)
+        df.to_csv(path)
+    return df

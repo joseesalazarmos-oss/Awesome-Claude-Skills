@@ -3,3 +3,5 @@ __pycache__/
 estado_bot.json
 config.json
 *.png
+data_cache/
+reports/results.pkl

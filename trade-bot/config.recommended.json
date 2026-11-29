@@ -1,0 +1,24 @@
+{
+  "_nota": "Candidata elegida por research.py con datos < 2024 y validada en 2024-2026. Ver reports/INFORME.md. Solo para paper trading hasta cumplir la lista de control.",
+  "interval": "4h",
+  "symbols": ["BTCUSDT", "ETHUSDT", "BNBUSDT", "XRPUSDT", "ADAUSDT", "LINKUSDT", "LTCUSDT", "DOGEUSDT", "SOLUSDT", "AVAXUSDT"],
+  "strategy": {
+    "name": "donchian_ens",
+    "lookbacks": [60, 120, 240, 480],
+    "threshold": 0.75,
+    "stop_atr": 3.0,
+    "trail_atr": null
+  },
+  "risk": {
+    "sizing": "vol",
+    "target_vol": 0.3,
+    "max_position_pct": 0.95,
+    "max_drawdown": 1.0,
+    "portfolio_max_drawdown": 0.30,
+    "daily_loss_limit": 0.10
+  },
+  "broker": {
+    "fee_rate": 0.001,
+    "slippage": 0.0005
+  }
+}

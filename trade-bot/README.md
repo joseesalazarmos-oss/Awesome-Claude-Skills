@@ -1,75 +1,76 @@
-# Trade Bot (EMA + RSI + ATR)
+# Trade Bot
 
-Bot de trading en Python para cripto (spot, solo largos), con **backtest**, **paper trading** (dinero simulado) y **modo live** opcional mediante [ccxt](https://github.com/ccxt/ccxt).
+Bot de trading en Python para cripto (spot, solo compras), con **backtest**, **laboratorio de investigación**, **paper trading** de una cartera de varias monedas y **modo live** opcional mediante [ccxt](https://github.com/ccxt/ccxt).
 
-> ⚠️ **Aviso:** esto es software educativo. No es asesoría financiera. La estrategia incluida **perdió dinero** en los backtests recientes con BTC y ETH (ver abajo). Pruébala y ajústala en paper antes de arriesgar un solo euro o dólar real.
+> ⚠️ Software educativo, no asesoría financiera. Lee [`reports/INFORME.md`](reports/INFORME.md) y cumple su lista de control antes de arriesgar dinero real.
 
-## Estrategia
+## Estrategia recomendada (`config.recommended.json`)
 
-| Regla | Detalle |
-|---|---|
-| Entrada | La EMA 12 cruza por encima de la EMA 26 **y** el RSI(14) < 70 |
-| Salida | La EMA 12 cruza por debajo de la EMA 26 |
-| Stop-loss | Entrada − 2 × ATR(14) |
-| Take-profit | Entrada + 4 × ATR(14) |
+**Ensamble de canales Donchian en velas de 4 h** sobre 10 criptos (BTC, ETH, BNB, XRP, ADA, LINK, LTC, DOGE, SOL, AVAX), con el capital repartido a partes iguales.
 
-Sin mirar al futuro: la señal se calcula al cierre de la vela y se ejecuta en la apertura de la siguiente. Los stops se comprueban dentro de cada vela (primero el stop, por prudencia).
+- Cada longitud de canal (60, 120, 240 y 480 velas, es decir 10, 20, 40 y 80 días) "vota" comprar cuando el precio rompe su máximo, y deja de votar cuando pierde el mínimo de la mitad de velas.
+- Compra cuando al menos 3 de los 4 votos son de compra, y vende cuando baja de ahí.
+- El tamaño de cada posición se ajusta a la volatilidad (30 % anual objetivo), con stop a 3 ATR.
+- **Freno de cartera:** si el capital total cae un 30 % desde su máximo, cierra todo y se detiene.
 
-## Gestión de riesgo
+| Examen fuera de muestra (2024 → nov 2026) | Bot | Comprar y mantener las 10 | BTC |
+|---|---|---|---|
+| Retorno | **+35 %** | −18 % | +36 % |
+| Caída máxima | **12 %** | 68 % | 53 % |
 
-- **1 % del capital** arriesgado por operación (el tamaño de la posición se calcula según la distancia al stop).
-- Tope del **95 %** del capital en una sola posición.
-- **Freno de emergencia:** el bot cierra todo y se detiene si el capital cae un **20 %** desde su máximo.
-- **Límite diario:** no abre operaciones nuevas tras perder un **5 %** en el día.
-- El backtest incluye **0,1 % de comisión** por lado y **0,05 % de deslizamiento**.
-
-Todo se ajusta en `config.example.json` (cópialo como `config.json`).
+Se eligió entre 464 combinaciones usando solo datos anteriores a 2024. Después se sometió a pruebas de estrés: comisiones ×3, parámetros vecinos, bootstrap e incluir monedas que se hundieron (LUNA, FTT). Expectativa realista: un **8–11 % anual con caídas del 10–20 % y años planos** (2025: +4,8 %; 2026: −0,8 %). Todos los detalles están en el [informe](reports/INFORME.md).
 
 ## Uso
 
 ```bash
 pip install -r requirements.txt
 
-# Backtest con datos públicos de Binance (no necesita claves)
-python bot.py backtest --symbol BTCUSDT --interval 1h --bars 3000
-python bot.py --config config.json backtest --symbol ETHUSDT --interval 4h --trades
-python bot.py backtest --csv mis_datos.csv          # columnas: time,open,high,low,close,volume
-python bot.py backtest --synthetic                  # sin internet
+# 1) Practicar con dinero simulado (déjalo corriendo semanas; el estado se guarda en estado_bot.json)
+python bot.py --config config.recommended.json paper
+python bot.py --config config.recommended.json paper --resume   # reanudar tras reiniciar
+python bot.py status                                            # cómo va la sesión
 
-# Paper trading en vivo (dinero simulado; el estado se guarda en estado_bot.json)
-python bot.py paper --symbol BTCUSDT --interval 15m
+# 2) Investigar y validar
+python research.py                                   # compara 464 combinaciones de 4 familias
+python validate.py --config config.recommended.json  # pruebas de estrés de una configuración
 
-# Órdenes reales: primero en la testnet del exchange
+# 3) Backtest rápido de un símbolo
+python bot.py --config config.recommended.json backtest --symbol ETHUSDT --interval 4h --bars 5000 --trades
+
+# 4) Órdenes reales (UN símbolo): primero en la testnet
 pip install ccxt
 export TRADEBOT_API_KEY=...  TRADEBOT_API_SECRET=...
-python bot.py live --exchange binance --symbol BTC/USDT --interval 1h --sandbox
+python bot.py --config config.recommended.json live --exchange binance --symbol BTC/USDT --sandbox
 ```
 
-Para operar con dinero real hace falta quitar `--sandbox` **y** añadir `--i-understand-the-risk`. Las claves se leen solo de variables de entorno; nunca las guardes en archivos del repositorio. Crea claves **sin permiso de retiro**.
+Para operar con dinero real hay que quitar `--sandbox` **y** añadir `--i-understand-the-risk`. Las claves se leen solo de variables de entorno: crea claves **sin permiso de retiro**.
 
-Nota: los datos se descargan de `data-api.binance.vision` (endpoint público de datos de mercado). En el modo live, las órdenes van al exchange que elijas con ccxt.
+## Estrategias disponibles
 
-## Resultados de referencia (29-11-2026)
+| `strategy.name` | Idea |
+|---|---|
+| `donchian_ens` | Ensamble de canales Donchian (la recomendada) |
+| `donchian` | Ruptura del canal Donchian estilo "Turtle", con stop móvil opcional |
+| `tsmom` | Momentum de serie temporal |
+| `ema_cross` | Cruce de EMAs + RSI (la original; la que peor aguantó fuera de muestra) |
 
-| Mercado | Periodo | Bot | Comprar y mantener | Máx. drawdown | Operaciones |
-|---|---|---|---|---|---|
-| BTCUSDT 1h | jul–nov 2026 | **−13,5 %** | −6,7 % | 15,3 % | 55 |
-| ETHUSDT 4h | dic 2025–nov 2026 | **−6,3 %** | −44,0 % | 9,7 % | 33 |
-
-En ETH el bot perdió mucho menos que comprar y mantener durante una caída fuerte, pero en ninguno de los dos casos ganó dinero. Ideas para mejorar: filtro de tendencia en un marco temporal mayor (p. ej. EMA 200), menos operaciones en mercados laterales (ADX), y optimizar parámetros validándolos fuera de muestra para no sobreajustarlos.
+Todas admiten `stop_atr`, `take_profit_atr`, `trail_atr` y `trend_period`. El riesgo se configura con `sizing` (`risk` o `vol`), `target_vol`, `risk_per_trade`, `max_position_pct`, `max_drawdown` (por activo), `portfolio_max_drawdown` y `daily_loss_limit`.
 
 ## Estructura
 
 ```
-bot.py                 CLI (backtest / paper / live)
-tradebot/indicators.py EMA, RSI, ATR
-tradebot/strategy.py   señales y niveles de salida
-tradebot/risk.py       tamaño de posición y frenos
-tradebot/broker.py     PaperBroker y CcxtBroker
-tradebot/engine.py     motor común + backtest + métricas
-tradebot/live.py       bucle en vivo
-tradebot/data.py       datos de Binance, CSV o sintéticos
-tests/                 pruebas (pytest)
+bot.py                  CLI: backtest / paper / status / live
+research.py             búsqueda de parámetros + walk-forward + deflated Sharpe
+validate.py             pruebas de estrés de una configuración, como la ejecuta el bot
+config.recommended.json configuración elegida
+reports/                INFORME.md y resultados (CSV/JSON)
+tradebot/indicators.py  EMA, RSI, ATR, ADX, Donchian, volatilidad
+tradebot/strategy.py    estrategias
+tradebot/risk.py        tamaño de posición y frenos
+tradebot/broker.py      PaperBroker y CcxtBroker
+tradebot/engine.py      motor común (backtest y vivo) + métricas
+tradebot/live.py        bucle en vivo para varios símbolos, con guardado y reanudación del estado
+tradebot/stats.py       deflated Sharpe, PSR, bootstrap
+tradebot/data.py        datos de Binance (con caché), CSV o sintéticos
+tests/                  16 pruebas (pytest), incluidas la ausencia de sesgo de futuro y la paridad vivo/backtest
 ```
-
-Para cambiar de estrategia, crea una clase con `prepare(df)` (que añada las columnas `signal` y `atr`), `exits(precio, atr)` y `warmup`, y pásala al `Engine`.

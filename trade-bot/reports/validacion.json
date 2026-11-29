@@ -1,0 +1,278 @@
+{
+  "config": {
+    "interval": "4h",
+    "symbols": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "BNBUSDT",
+      "XRPUSDT",
+      "ADAUSDT",
+      "LINKUSDT",
+      "LTCUSDT",
+      "DOGEUSDT",
+      "SOLUSDT",
+      "AVAXUSDT"
+    ],
+    "strategy": {
+      "name": "donchian_ens",
+      "lookbacks": [
+        60,
+        120,
+        240,
+        480
+      ],
+      "threshold": 0.75,
+      "stop_atr": 3.0,
+      "trail_atr": null
+    },
+    "risk": {
+      "sizing": "vol",
+      "target_vol": 0.3,
+      "max_position_pct": 0.95,
+      "max_drawdown": 1.0,
+      "portfolio_max_drawdown": 0.3,
+      "daily_loss_limit": 0.1
+    },
+    "broker": {
+      "fee_rate": 0.001,
+      "slippage": 0.0005
+    }
+  },
+  "holdout": {
+    "sharpe": 0.8758057800056331,
+    "cagr": 0.10871842762895412,
+    "retorno": 0.35062337562816936,
+    "max_dd": 0.12070757185386682,
+    "calmar": 0.9006761213005989,
+    "dias": 1063,
+    "psr": 0.9352699889380834,
+    "por_activo": {
+      "BTCUSDT": {
+        "retorno": -0.05354456065612756,
+        "max_dd": 0.313884928055999,
+        "operaciones": 19,
+        "comprar_y_mantener": 0.4170471449775328
+      },
+      "ETHUSDT": {
+        "retorno": 0.6189126955581961,
+        "max_dd": 0.1879190205026734,
+        "operaciones": 16,
+        "comprar_y_mantener": -0.26995659267924754
+      },
+      "BNBUSDT": {
+        "retorno": 0.6583185992724387,
+        "max_dd": 0.29277085629698174,
+        "operaciones": 13,
+        "comprar_y_mantener": 0.7867076326002589
+      },
+      "XRPUSDT": {
+        "retorno": 1.1028662559757865,
+        "max_dd": 0.265808479324388,
+        "operaciones": 15,
+        "comprar_y_mantener": 0.5425774877650897
+      },
+      "ADAUSDT": {
+        "retorno": 0.12209726455651015,
+        "max_dd": 0.31555141480029913,
+        "operaciones": 14,
+        "comprar_y_mantener": -0.756380120886501
+      },
+      "LINKUSDT": {
+        "retorno": 0.15529344797404265,
+        "max_dd": 0.25119752651573957,
+        "operaciones": 15,
+        "comprar_y_mantener": -0.38048355769874753
+      },
+      "LTCUSDT": {
+        "retorno": -0.1299190592466467,
+        "max_dd": 0.2552265335041123,
+        "operaciones": 12,
+        "comprar_y_mantener": -0.39094536947846437
+      },
+      "DOGEUSDT": {
+        "retorno": 1.1789431861963822,
+        "max_dd": 0.24020140283877767,
+        "operaciones": 13,
+        "comprar_y_mantener": -0.35074543212644327
+      },
+      "SOLUSDT": {
+        "retorno": -0.21254821146168879,
+        "max_dd": 0.3190939641493359,
+        "operaciones": 17,
+        "comprar_y_mantener": -0.30066944794799644
+      },
+      "AVAXUSDT": {
+        "retorno": 0.06581413811282721,
+        "max_dd": 0.2001330101991109,
+        "operaciones": 12,
+        "comprar_y_mantener": -0.8314204102830434
+      }
+    },
+    "por_año": {
+      "2024": 0.299,
+      "2025": 0.0481,
+      "2026": -0.008
+    },
+    "freno_cartera": null
+  },
+  "historia_completa": {
+    "sharpe": 0.8966464215934778,
+    "cagr": 0.1947656830990081,
+    "retorno": 4.223822535809329,
+    "max_dd": 0.20074639722415766,
+    "calmar": 0.9702076141447691,
+    "dias": 3391,
+    "por_año": {
+      "2017": 0.0693,
+      "2018": -0.008,
+      "2019": 0.0866,
+      "2020": 0.2332,
+      "2021": 1.0205,
+      "2022": -0.0572,
+      "2023": 0.4756,
+      "2024": 0.3458,
+      "2025": -0.0242,
+      "2026": -0.0045
+    },
+    "freno_cartera": null
+  },
+  "operaciones": {
+    "n": 418,
+    "tasa_acierto": 0.3277511961722488,
+    "ganancia_media": 471.71892270199834,
+    "perdida_media": -79.66998950918219,
+    "profit_factor": 2.8867075315550346
+  },
+  "comprar_y_mantener_holdout": {
+    "sharpe": 0.19454918525833678,
+    "cagr": -0.0663247420879225,
+    "retorno": -0.18115723248356752,
+    "max_dd": 0.6765447572032275,
+    "calmar": -0.09803452230138143,
+    "dias": 1063
+  },
+  "btc_holdout": {
+    "sharpe": 0.45730670938608114,
+    "cagr": 0.11072065159838096,
+    "retorno": 0.3577390444221431,
+    "max_dd": 0.5297176591351057,
+    "calmar": 0.20901823771395434,
+    "dias": 1063
+  },
+  "estres": {
+    "comisiones_x2": {
+      "holdout_sharpe": 0.8101568328212069,
+      "holdout_retorno": 0.31907511418861856,
+      "holdout_max_dd": 0.12818104580784662,
+      "total_sharpe": 0.8683319527631878,
+      "total_max_dd": 0.20301581832502424
+    },
+    "comisiones_x3": {
+      "holdout_sharpe": 0.7448144150016526,
+      "holdout_retorno": 0.2882735353707089,
+      "holdout_max_dd": 0.13557110352542734,
+      "total_sharpe": 0.8404264851633968,
+      "total_max_dd": 0.20527171191061122
+    },
+    "target_vol_0.5": {
+      "holdout_sharpe": 0.802537898476318,
+      "holdout_retorno": 0.4572902292874981,
+      "holdout_max_dd": 0.17761327580662079,
+      "total_sharpe": 0.9332512899667965,
+      "total_max_dd": 0.24769348720268258
+    },
+    "target_vol_0.7": {
+      "holdout_sharpe": 0.7580875995437577,
+      "holdout_retorno": 0.4958843839323943,
+      "holdout_max_dd": 0.2083657673798356,
+      "total_sharpe": 0.9471581280040537,
+      "total_max_dd": 0.3016169360251266
+    },
+    "sin_frenos": {
+      "holdout_sharpe": 0.8758057800056331,
+      "holdout_retorno": 0.35062337562816936,
+      "holdout_max_dd": 0.12070757185386682,
+      "total_sharpe": 0.8966464215934778,
+      "total_max_dd": 0.20074639722415766
+    },
+    "freno_por_activo_35": {
+      "holdout_sharpe": 0.8758057800056331,
+      "holdout_retorno": 0.35062337562816936,
+      "holdout_max_dd": 0.12070757185386682,
+      "total_sharpe": 0.8720579681290906,
+      "total_max_dd": 0.14188952638269503
+    },
+    "con_LUNA_y_FTT": {
+      "holdout_sharpe": 0.8758057800056396,
+      "holdout_retorno": 0.35062337562817203,
+      "holdout_max_dd": 0.12070757185386705,
+      "total_sharpe": 0.9848272686374464,
+      "total_max_dd": 0.15003111162902094
+    },
+    "solo_BTC_ETH": {
+      "holdout_sharpe": 0.7141250981529776,
+      "holdout_retorno": 0.2826840674510305,
+      "holdout_max_dd": 0.1994761481497176,
+      "total_sharpe": 0.8457525343853861,
+      "total_max_dd": 0.27147280839552757
+    },
+    "threshold_0.5": {
+      "holdout_sharpe": 0.41695434603368176,
+      "holdout_retorno": 0.1866392427334873,
+      "holdout_max_dd": 0.18990194116422843,
+      "total_sharpe": 1.0854801076450282,
+      "total_max_dd": 0.23844612002333077
+    },
+    "lookbacks_x0.75": {
+      "holdout_sharpe": 0.3683096036286858,
+      "holdout_retorno": 0.11615958402583604,
+      "holdout_max_dd": 0.17811661394809364,
+      "total_sharpe": 1.1354100449038573,
+      "total_max_dd": 0.17631821883638854
+    },
+    "lookbacks_x1.5": {
+      "holdout_sharpe": 0.4243536122096796,
+      "holdout_retorno": 0.14105347936593327,
+      "holdout_max_dd": 0.20580158361303158,
+      "total_sharpe": 0.8583490108370726,
+      "total_max_dd": 0.2030226083772031
+    },
+    "stop_2ATR": {
+      "holdout_sharpe": 0.6979833415795278,
+      "holdout_retorno": 0.20333488916480102,
+      "holdout_max_dd": 0.10374943782589774,
+      "total_sharpe": 0.7506524297626009,
+      "total_max_dd": 0.21338325774934896
+    },
+    "stop_5ATR": {
+      "holdout_sharpe": 0.9079238742533129,
+      "holdout_retorno": 0.4669977352609034,
+      "holdout_max_dd": 0.1539453000089147,
+      "total_sharpe": 1.081919377568098,
+      "total_max_dd": 0.20735317407282206
+    },
+    "velas_1d": {
+      "holdout_sharpe": 0.6735166949438525,
+      "holdout_retorno": 0.32472152898913276,
+      "holdout_max_dd": 0.19865474977717568,
+      "total_sharpe": 1.0851708188448947,
+      "total_max_dd": 0.2627547112405806
+    }
+  },
+  "bootstrap_1_año_desde_holdout": {
+    "retorno_mediano": 0.08702851137904033,
+    "retorno_p5": -0.11516450031795251,
+    "retorno_p95": 0.48769457892155993,
+    "prob_perder": 0.2855,
+    "drawdown_mediano": 0.09184352755117287,
+    "drawdown_p95": 0.17186491867444723
+  },
+  "bootstrap_1_año_historia": {
+    "retorno_mediano": 0.13938996652956148,
+    "retorno_p5": -0.11857097724203602,
+    "retorno_p95": 0.9288350263662389,
+    "prob_perder": 0.2265,
+    "drawdown_mediano": 0.10927275163119138,
+    "drawdown_p95": 0.2144213039923231
+  }
+}
