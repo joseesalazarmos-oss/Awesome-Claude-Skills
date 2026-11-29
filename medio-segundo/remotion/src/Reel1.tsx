@@ -96,7 +96,7 @@ export const Reel1: React.FC = () => {
         MEDIO SEGUNDO · PARTE 1/5
       </div>
       {t > 33.7 && (
-        <div style={{ position: 'absolute', top: 1080, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}>
+        <div style={{ position: 'absolute', top: 1290, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}>
           <div style={{ transform: `scale(${part})`, opacity: Math.min(1, part * 1.4), fontFamily: SANS, fontWeight: 800, fontSize: 46, letterSpacing: 6, color: '#fff', background: RED, borderRadius: 60, padding: '18px 46px', boxShadow: '0 0 40px rgba(255,77,66,.45)' }}>
             PARTE 2 →
           </div>
