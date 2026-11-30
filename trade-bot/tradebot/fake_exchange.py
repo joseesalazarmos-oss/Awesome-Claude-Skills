@@ -57,6 +57,13 @@ class FakeExchange:
 
     def create_order(self, symbol, type_, side, amount, price=None, params=None):
         assert type_ == "market"
+        params = params or {}
+        if params.get("test"):                       # como POST /api/v3/order/test: valida y no ejecuta
+            m = self.markets[symbol]
+            px = self.price_fn(m["id"])
+            if float(amount) < m["limits"]["amount"]["min"] or float(amount) * px < m["limits"]["cost"]["min"]:
+                raise ValueError('binance {"code":-1013,"msg":"Filter failure: NOTIONAL"}')
+            return {}
         if self.fail_next == "before":
             self.fail_next = None
             raise ConnectionError("simulado: fallo de red antes de enviar")
@@ -83,7 +90,8 @@ class FakeExchange:
             self.balance[quote] = self.balance.get(quote, 0) + cost - fee
             fee_d = {"cost": fee, "currency": quote}
         oid = str(next(self._ids))
-        order = {"id": oid, "symbol": symbol, "side": side, "status": "closed", "amount": amount,
+        order = {"id": oid, "clientOrderId": params.get("newClientOrderId"),
+                 "symbol": symbol, "side": side, "status": "closed", "amount": amount,
                  "filled": amount, "average": px, "cost": cost, "fee": fee_d, "fees": [fee_d]}
         self.orders[oid] = order
         if self.fail_next == "after":
@@ -91,5 +99,22 @@ class FakeExchange:
             raise ConnectionError("simulado: la orden se ejecutó pero se perdió la respuesta")
         return order
 
-    def fetch_order(self, oid, symbol=None):
+    def fetch_order(self, oid, symbol=None, params=None):
+        cid = (params or {}).get("origClientOrderId")
+        if oid is None and cid:
+            for o in self.orders.values():
+                if o.get("clientOrderId") == cid:
+                    return o
+            raise OrderNotFound('binance {"code":-2013,"msg":"Order does not exist."}')
         return self.orders[oid]
+
+    def fetch_ticker(self, symbol):
+        return {"last": self.price_fn(self.markets[symbol]["id"])}
+
+    def fetch_time(self):
+        import time
+        return time.time() * 1000
+
+
+class OrderNotFound(Exception):
+    pass

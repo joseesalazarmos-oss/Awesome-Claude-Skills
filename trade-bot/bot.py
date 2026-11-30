@@ -231,10 +231,61 @@ def cmd_vigilante(args, cfg):
     watch_state(TelegramBot(token, chat, state_path=args.state), args.state, args.minutos)
 
 
+def load_api_keys() -> tuple[str, str]:
+    """Clave de API + secreto HMAC o clave privada Ed25519/RSA en formato PEM.
+
+    Binance recomienda Ed25519 (las HMAC están en desuso): guarda la clave privada en un archivo
+    y apunta a él con TRADEBOT_API_PRIVATE_KEY_FILE.
+    """
+    key = os.getenv("TRADEBOT_API_KEY")
+    secret = os.getenv("TRADEBOT_API_SECRET")
+    key_file = os.getenv("TRADEBOT_API_PRIVATE_KEY_FILE")
+    if key_file:
+        kp = Path(key_file).expanduser()
+        if not kp.exists():
+            sys.exit(f"No existe el archivo de clave privada {kp}")
+        if os.name == "posix" and kp.stat().st_mode & 0o077:
+            print(f"AVISO: {kp} lo pueden leer otros usuarios. Protégelo con: chmod 600 {kp}")
+        secret = kp.read_text(encoding="utf-8")
+        if "PRIVATE KEY" not in secret:
+            sys.exit(f"{kp} no parece una clave privada PEM (debe contener 'BEGIN PRIVATE KEY')")
+    if not key or not secret:
+        sys.exit("Faltan las credenciales de la API:\n"
+                 "  export TRADEBOT_API_KEY=...                          (la API Key que muestra Binance)\n"
+                 "  export TRADEBOT_API_PRIVATE_KEY_FILE=~/binance_ed25519.pem   (recomendado: clave Ed25519)\n"
+                 "  # o, con una clave HMAC antigua: export TRADEBOT_API_SECRET=...")
+    return key, secret
+
+
+def print_checks(results) -> bool:
+    icons = {"ok": "✅", "aviso": "⚠️ ", "error": "❌"}
+    for lvl, msg in results:
+        print(f"  {icons[lvl]} {msg}")
+    return not any(lvl == "error" for lvl, _ in results)
+
+
 def cmd_live(args, cfg):
     """Cartera real (o testnet, o ensayo simulado) con un saldo compartido repartido por moneda."""
-    from tradebot.exchange import ExchangeClient, SleeveBroker, reconcile
+    from tradebot.exchange import ExchangeClient, SleeveBroker, explain_error, preflight, reconcile
     from tradebot.fake_exchange import FakeExchange
+
+    if args.check:
+        symbols = [s.replace("/", "") for s in (args.symbols or cfg.get("symbols") or [args.symbol])]
+        if args.simulate:
+            client = ExchangeClient(FakeExchange(fetch_price, {"USDT": args.capital or 0},
+                                                 bases=[s[:-4] for s in symbols]))
+        else:
+            key, secret = load_api_keys()
+            try:
+                client = ExchangeClient.from_ccxt(args.exchange, key, secret, sandbox=args.sandbox)
+            except Exception as ex:
+                sys.exit(f"❌ No se pudo conectar con {args.exchange}: {explain_error(ex)}")
+        where = "simulado" if args.simulate else ("testnet" if args.sandbox else "cuenta REAL")
+        print(f"Comprobando la conexión con {args.exchange} ({where}). No se ejecuta ninguna orden:")
+        ok = print_checks(preflight(client, symbols, args.capital,
+                                    real_money=not (args.simulate or args.sandbox)))
+        print("\nTodo listo para operar." if ok else "\nHay problemas que corregir antes de operar.")
+        sys.exit(0 if ok else 1)
 
     if not (args.simulate or args.sandbox or args.i_understand_the_risk):
         sys.exit("Dinero real: añade --i-understand-the-risk. Para practicar usa --simulate o --sandbox.")
@@ -264,10 +315,15 @@ def cmd_live(args, cfg):
                           bases=[s[:-4] for s in symbols])
         client = ExchangeClient(ex)
     else:
-        key, secret = os.getenv("TRADEBOT_API_KEY"), os.getenv("TRADEBOT_API_SECRET")
-        if not key or not secret:
-            sys.exit("Faltan las variables de entorno TRADEBOT_API_KEY y TRADEBOT_API_SECRET")
-        client = ExchangeClient.from_ccxt(args.exchange, key, secret, sandbox=args.sandbox)
+        key, secret = load_api_keys()
+        try:
+            client = ExchangeClient.from_ccxt(args.exchange, key, secret, sandbox=args.sandbox)
+        except Exception as ex:
+            sys.exit(f"No se pudo conectar con {args.exchange}: {explain_error(ex)}")
+        print("Comprobaciones previas (no se ejecuta ninguna orden):")
+        if not print_checks(preflight(client, symbols, None if args.resume else args.capital,
+                                      real_money=not args.sandbox)):
+            sys.exit("Corrige los problemas marcados con ❌ antes de operar (más detalle: live --check).")
 
     quote = client.market(symbols[0])["quote"]
     free_quote = client.free().get(quote, 0.0)
@@ -365,6 +421,8 @@ def main(argv=None):
     lv.add_argument("--state", help="archivo de estado (por defecto según el modo)")
     lv.add_argument("--resume", action="store_true", help="continúa desde el archivo de estado")
     lv.add_argument("--fresh", action="store_true", help="empieza de cero aunque exista un estado")
+    lv.add_argument("--check", action="store_true",
+                    help="solo comprueba conexión, clave, permisos y órdenes de prueba; no opera")
     lv.add_argument("--poll", type=int, default=60)
     lv.add_argument("--telegram", action="store_true", help="avisos y control desde Telegram")
 

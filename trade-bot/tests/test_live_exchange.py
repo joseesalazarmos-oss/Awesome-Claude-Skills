@@ -72,9 +72,64 @@ def test_network_error_after_fill_is_reconciled(monkeypatch):
     b = SleeveBroker(c, "ETHUSDT", cash=1000)
     ex.fail_next = "after"
     t = b.buy(0.1, 2000, "t")
-    assert t is not None and "conciliada" in t.reason
+    assert t is not None and "confirmada tras error" in t.reason   # consultada por su clientOrderId
     assert b.position == pytest.approx(ex.balance["ETH"])
     assert b.cash == pytest.approx(ex.balance["USDT"])
+
+
+def test_lost_response_and_order_query_fails_falls_back_to_balance(monkeypatch):
+    monkeypatch.setattr("tradebot.exchange._time.sleep", lambda s: None)
+    c, ex = client({"USDT": 1000})
+    b = SleeveBroker(c, "ETHUSDT", cash=1000)
+
+    def broken_query(*a, **k):
+        raise ConnectionError("sin red")
+    monkeypatch.setattr(ex, "fetch_order", broken_query)
+    ex.fail_next = "after"
+    t = b.buy(0.1, 2000, "t")
+    assert t is not None and "conciliada por saldo" in t.reason
+    assert b.position == pytest.approx(ex.balance["ETH"])
+
+
+def test_every_order_carries_a_client_id_and_absent_order_is_confirmed(monkeypatch):
+    monkeypatch.setattr("tradebot.exchange._time.sleep", lambda s: None)
+    c, ex = client({"USDT": 1000})
+    b = SleeveBroker(c, "ETHUSDT", cash=1000)
+    b.buy(0.1, 2000, "t")
+    cid = next(iter(ex.orders.values()))["clientOrderId"]
+    assert cid.startswith("tb-ETHUSDT-") and len(cid) <= 36
+    ex.fail_next = "before"                               # no llegó a Binance
+    assert b.sell_all(2000, "t2") is None
+    assert b.position > 0 and len(ex.orders) == 1          # nada cambió
+
+
+def test_error_messages_are_explained():
+    from tradebot.exchange import explain_error
+    assert "permiso de trading Spot" in explain_error(Exception('binance {"code":-2015,"msg":"Invalid API-key"}'))
+    assert "reloj" in explain_error(Exception('binance {"code": -1021, "msg":"Timestamp"}'))
+    assert "binanceus" in explain_error(Exception("Service unavailable from a restricted location"))
+
+
+def test_preflight_with_simulated_exchange():
+    from tradebot.exchange import preflight
+    c, ex = client({"USDT": 500})
+    res = preflight(c, ["BTCUSDT", "ETHUSDT"], capital=1000, real_money=False)
+    levels = dict((m.split(":")[0], lvl) for lvl, m in res)
+    assert any(lvl == "error" and "Saldo libre" in m for lvl, m in res)       # pide 1000 y hay 500
+    assert levels["BTC/USDT"] == "ok" and levels["ETH/USDT"] == "ok"            # órdenes de prueba aceptadas
+    assert not ex.orders                                                         # no se ejecutó nada
+
+
+def test_preflight_rejects_keys_that_allow_withdrawals():
+    from tradebot.exchange import preflight
+    c, ex = client({"USDT": 2000})
+    ex.sapi_get_account_apirestrictions = lambda: {"enableWithdrawals": True, "enableSpotAndMarginTrading": True,
+                                                   "ipRestrict": False, "enableFutures": True}
+    res = preflight(c, ["BTCUSDT"], capital=1000, real_money=True)
+    errors = [m for lvl, m in res if lvl == "error"]
+    warns = [m for lvl, m in res if lvl == "aviso"]
+    assert any("PERMITE RETIROS" in m for m in errors)
+    assert any("IP" in m for m in warns) and any("enableFutures" in m for m in warns)
 
 
 def test_failed_exit_is_retried():
@@ -175,3 +230,22 @@ def test_dashboard_serves_state(tmp_path):
         assert err.value.code == 404
     finally:
         srv.shutdown()
+
+
+def test_market_data_respects_retry_after(monkeypatch):
+    import tradebot.data as data
+
+    calls = []
+
+    class Resp:
+        status_code = 429
+        headers = {"Retry-After": "120"}
+
+    monkeypatch.setattr(data.requests, "get", lambda *a, **k: calls.append(1) or Resp())
+    monkeypatch.setattr(data, "_BLOCKED_UNTIL", 0.0)
+    with pytest.raises(data.RateLimited):
+        data.fetch_price("BTCUSDT")
+    with pytest.raises(data.RateLimited):
+        data.fetch_price("ETHUSDT")          # durante la espera ni siquiera vuelve a llamar a Binance
+    assert len(calls) == 1
+    monkeypatch.setattr(data, "_BLOCKED_UNTIL", 0.0)

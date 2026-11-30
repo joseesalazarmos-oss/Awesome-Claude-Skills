@@ -5,7 +5,33 @@ import numpy as np
 import pandas as pd
 import requests
 
-BINANCE_URL = "https://data-api.binance.vision/api/v3/klines"
+BINANCE_URL = "https://data-api.binance.vision/api/v3/klines"   # solo datos públicos (doc. oficial)
+_BLOCKED_UNTIL = 0.0
+
+
+class RateLimited(Exception):
+    """Binance pidió esperar (429) o bloqueó la IP (418). Respetarlo evita bloqueos más largos."""
+
+
+def _get(url: str, params: dict, timeout: float = 15):
+    """GET con respeto a los límites de Binance: ante 429/418 espera lo que diga Retry-After."""
+    import time
+
+    global _BLOCKED_UNTIL
+    now = time.time()
+    if now < _BLOCKED_UNTIL:
+        raise RateLimited(f"esperando {int(_BLOCKED_UNTIL - now)} s por límite de peticiones de Binance")
+    r = requests.get(url, params=params, timeout=timeout)
+    if r.status_code in (418, 429):
+        try:
+            wait = float(r.headers.get("Retry-After", 60))
+        except ValueError:
+            wait = 60.0
+        _BLOCKED_UNTIL = time.time() + max(wait, 1.0)
+        kind = "IP bloqueada temporalmente (418)" if r.status_code == 418 else "demasiadas peticiones (429)"
+        raise RateLimited(f"Binance: {kind}; se reintentará en {int(wait)} s")
+    r.raise_for_status()
+    return r
 COLUMNS = ["open", "high", "low", "close", "volume"]
 
 
@@ -21,8 +47,7 @@ def fetch_binance(symbol: str = "BTCUSDT", interval: str = "1h", limit: int = 10
         params = {"symbol": symbol.replace("/", ""), "interval": interval, "limit": min(remaining, 1000)}
         if end_time is not None:
             params["endTime"] = end_time
-        r = requests.get(BINANCE_URL, params=params, timeout=15)
-        r.raise_for_status()
+        r = _get(BINANCE_URL, params)
         batch = r.json()
         if not batch:
             break
@@ -81,9 +106,8 @@ def fetch_history(symbol: str, interval: str = "1d", start: str = "2017-01-01",
         start_ms = int(pd.Timestamp(start, tz="UTC").timestamp() * 1000)
     rows: list[list] = []
     while True:
-        r = requests.get(BINANCE_URL, params={"symbol": sym, "interval": interval,
+        r = _get(BINANCE_URL, {"symbol": sym, "interval": interval,
                                               "startTime": start_ms, "limit": 1000}, timeout=20)
-        r.raise_for_status()
         batch = r.json()
         if not batch:
             break
@@ -111,7 +135,5 @@ def fetch_history(symbol: str, interval: str = "1d", start: str = "2017-01-01",
 
 def fetch_price(symbol: str) -> float:
     """Último precio público (sin claves)."""
-    r = requests.get(BINANCE_URL.replace("klines", "ticker/price"),
-                     params={"symbol": symbol.replace("/", "")}, timeout=10)
-    r.raise_for_status()
+    r = _get(BINANCE_URL.replace("klines", "ticker/price"), {"symbol": symbol.replace("/", "")}, timeout=10)
     return float(r.json()["price"])

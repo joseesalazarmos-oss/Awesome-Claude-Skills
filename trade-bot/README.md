@@ -80,6 +80,69 @@ python bot.py dashboard --demo                       # datos de ejemplo: la estr
 
 Avisa si el bot deja de actualizar, si está en pausa, si hay una venta pendiente o si se ha detenido. Por defecto solo muestra datos; con `--control` añade botones (ver abajo). Por defecto solo es accesible desde tu equipo (`127.0.0.1`). Con `--host 0.0.0.0` se ve desde la red local, pero **no tiene contraseña**.
 
+## Conectar con Binance
+
+Documentación oficial en la que se basa el bot:
+- [portal para desarrolladores](https://developers.binance.com/en/docs/introduction)
+- [catálogo de endpoints](https://developers.binance.com/en/docs/catalog)
+- [API Spot en GitHub](https://github.com/binance/binance-spot-api-docs)
+
+El bot usa [ccxt](https://github.com/ccxt/ccxt), que llama a esa misma API REST, y solo opera en **Spot** con órdenes a mercado.
+
+**1. Crea la clave de API.** Binance recomienda Ed25519; las claves HMAC están en desuso.
+
+```bash
+openssl genpkey -algorithm ed25519 -out ~/binance_ed25519.pem && chmod 600 ~/binance_ed25519.pem
+openssl pkey -in ~/binance_ed25519.pem -pubout          # copia esta clave PÚBLICA
+```
+
+En Binance → *API Management* → crear API, elige la opción de clave autogenerada (Ed25519) y pega la clave pública. La privada nunca sale de tu ordenador. Permisos:
+
+| Permiso | Valor |
+|---|---|
+| Enable Reading | ✅ |
+| Enable Spot & Margin Trading | ✅ |
+| Enable Withdrawals | ❌ **nunca**: el bot se niega a operar si está activado |
+| Restrict access to trusted IPs only | ✅ recomendado (la IP de tu ordenador o servidor) |
+| Futuros, margen, opciones, transferencias | ❌ (el bot avisa si están activados) |
+
+**2. Configura las credenciales** (solo variables de entorno; nunca en archivos del repositorio):
+
+```bash
+export TRADEBOT_API_KEY="la API Key que muestra Binance"
+export TRADEBOT_API_PRIVATE_KEY_FILE=~/binance_ed25519.pem
+# con una clave HMAC antigua, en su lugar: export TRADEBOT_API_SECRET=...
+```
+
+**3. Comprueba la conexión sin operar:**
+
+```bash
+python bot.py --config config.recommended.json live --check --capital 500            # cuenta real
+python bot.py --config config.recommended.json live --check --sandbox                 # testnet
+```
+
+La comprobación revisa:
+- la conexión y la diferencia de reloj;
+- el saldo disponible;
+- los permisos de la clave (`GET /sapi/v1/account/apiRestrictions`);
+- una **orden de prueba** por cada moneda con `POST /api/v3/order/test`: Binance la valida (firma, permisos y filtros) pero **no la ejecuta**.
+
+Estas mismas comprobaciones se repiten automáticamente cada vez que arranca el modo `live`.
+
+**Cómo se ajusta el bot a la documentación oficial:**
+
+- **Datos de mercado:** salen de `data-api.binance.vision`, el dominio público que no requiere clave.
+- **Órdenes con id propio:** cada orden lleva un `newClientOrderId` (`tb-…`). Si Binance no responde a tiempo (error `-1007`, "estado desconocido") o se corta la red, el bot **consulta la orden por ese id** antes de reintentar, como pide la documentación, y nunca la duplica.
+- **Límites de peticiones:** ante un `429` o `418` espera lo que indique `Retry-After`. Insistir puede acabar en un bloqueo de la IP de 2 minutos a 3 días. El bot usa muy poco peso: unas 40 de 6000 unidades por minuto.
+- **Reloj:** se compensa la diferencia horaria y se usa `recvWindow=5000`, así que no debería aparecer el error `-1021`.
+- **Reglas de cada mercado:** respeta el tamaño mínimo y el paso de cantidad (`LOT_SIZE`) y el importe mínimo (`NOTIONAL`).
+- **Errores en español:** los códigos de Binance (`-2015`, `-1022`, `-2010`, `-1013`…) se traducen a una explicación clara, que también llega por Telegram.
+- **Solo Spot:** no consulta margen ni futuros, así que la clave no necesita esos permisos.
+
+**Testnet:** se activa con `--sandbox` (`testnet.binance.vision`). Tiene sus propias claves, que se crean en la web de la testnet, y saldo ficticio. Sus velas no se parecen al mercado real, así que las señales se calculan con los datos públicos de Binance.
+
+**Binance.US:** es otra plataforma, con su propia cuenta, claves y [documentación](https://support.binance.us/en/articles/9843443-binance-us-launches-new-api-documentation-portal-for-traders-and-developers). Usa `--exchange binanceus`. Las señales se siguen calculando con los datos de Binance global, que pueden diferir algo de sus precios. Si Binance responde *"restricted location"*, es que no da servicio desde tu país.
+
 ## Control desde el móvil
 
 Hay tres vías, y todas usan el mismo buzón de órdenes del bot. **Solo existen cuatro órdenes, y ninguna puede comprar, retirar fondos ni cambiar la configuración:**
@@ -197,5 +260,5 @@ tradebot/telegram.py    control por Telegram, asistente de configuración y vigi
 tradebot/notify.py      notificaciones (operaciones, caídas, resumen diario, errores)
 tradebot/stats.py       deflated Sharpe, PSR, bootstrap
 tradebot/data.py        datos de Binance (con caché), CSV o sintéticos
-tests/                  53 pruebas (pytest): ausencia de sesgo de futuro, paridad vivo/backtest/paper y fallos de red
+tests/                  59 pruebas (pytest): ausencia de sesgo de futuro, paridad vivo/backtest/paper y fallos de red
 ```
