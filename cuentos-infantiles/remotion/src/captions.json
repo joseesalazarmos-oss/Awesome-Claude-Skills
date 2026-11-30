@@ -1,0 +1,691 @@
+[
+{
+"who": "pipo",
+"start": 0.3,
+"end": 1.53,
+"words": [
+{
+"w": "¡Wow!",
+"t": 0.3,
+"hl": true
+}
+]
+},
+{
+"who": "pipo",
+"start": 1.58,
+"end": 4.25,
+"words": [
+{
+"w": "¡Miren!",
+"t": 1.58,
+"hl": false
+},
+{
+"w": "¡La",
+"t": 1.989,
+"hl": false
+},
+{
+"w": "manzana",
+"t": 2.216,
+"hl": true
+},
+{
+"w": "más",
+"t": 2.624,
+"hl": false
+},
+{
+"w": "grande",
+"t": 2.851,
+"hl": true
+},
+{
+"w": "del",
+"t": 3.214,
+"hl": false
+},
+{
+"w": "bosque!",
+"t": 3.441,
+"hl": false
+}
+]
+},
+{
+"who": "narr",
+"start": 4.3,
+"end": 6.39,
+"words": [
+{
+"w": "Pipo,",
+"t": 4.3,
+"hl": true
+},
+{
+"w": "el",
+"t": 4.878,
+"hl": false
+},
+{
+"w": "osito,",
+"t": 5.209,
+"hl": false
+}
+]
+},
+{
+"who": "narr",
+"start": 6.44,
+"end": 9.01,
+"words": [
+{
+"w": "encontró",
+"t": 6.44,
+"hl": false
+},
+{
+"w": "una",
+"t": 7.034,
+"hl": false
+},
+{
+"w": "manzana",
+"t": 7.33,
+"hl": false
+},
+{
+"w": "roja…",
+"t": 7.865,
+"hl": true
+}
+]
+},
+{
+"who": "narr",
+"start": 9.06,
+"end": 11.35,
+"words": [
+{
+"w": "¡enorme",
+"t": 9.06,
+"hl": false
+},
+{
+"w": "y",
+"t": 9.787,
+"hl": false
+},
+{
+"w": "brillante!",
+"t": 10.03,
+"hl": true
+}
+]
+},
+{
+"who": "pipo",
+"start": 11.4,
+"end": 12.85,
+"words": [
+{
+"w": "¡Es",
+"t": 11.4,
+"hl": false
+},
+{
+"w": "toda",
+"t": 11.695,
+"hl": false
+},
+{
+"w": "para",
+"t": 12.05,
+"hl": false
+},
+{
+"w": "mí!",
+"t": 12.405,
+"hl": true
+}
+]
+},
+{
+"who": "pipo",
+"start": 12.9,
+"end": 14.75,
+"words": [
+{
+"w": "¡Toda,",
+"t": 12.9,
+"hl": false
+},
+{
+"w": "toda,",
+"t": 13.445,
+"hl": false
+},
+{
+"w": "toda!",
+"t": 13.923,
+"hl": false
+}
+]
+},
+{
+"who": "narr",
+"start": 14.8,
+"end": 16.28,
+"words": [
+{
+"w": "Pero",
+"t": 14.8,
+"hl": false
+},
+{
+"w": "entonces…",
+"t": 15.125,
+"hl": false
+}
+]
+},
+{
+"who": "narr",
+"start": 16.33,
+"end": 18.57,
+"words": [
+{
+"w": "se",
+"t": 16.33,
+"hl": false
+},
+{
+"w": "escuchó",
+"t": 16.571,
+"hl": false
+},
+{
+"w": "un",
+"t": 17.115,
+"hl": false
+},
+{
+"w": "ruidito.",
+"t": 17.356,
+"hl": true
+}
+]
+},
+{
+"who": "narr",
+"start": 18.62,
+"end": 19.85,
+"words": [
+{
+"w": "¡Grrrr!",
+"t": 18.62,
+"hl": true
+}
+]
+},
+{
+"who": "lila",
+"start": 19.9,
+"end": 21.97,
+"words": [
+{
+"w": "Ay…",
+"t": 19.9,
+"hl": false
+},
+{
+"w": "tengo",
+"t": 20.229,
+"hl": false
+},
+{
+"w": "mucha",
+"t": 20.689,
+"hl": false
+},
+{
+"w": "hambre.",
+"t": 21.149,
+"hl": true
+}
+]
+},
+{
+"who": "lila",
+"start": 22.02,
+"end": 24.65,
+"words": [
+{
+"w": "Hoy",
+"t": 22.02,
+"hl": false
+},
+{
+"w": "no",
+"t": 22.287,
+"hl": false
+},
+{
+"w": "encontré",
+"t": 22.5,
+"hl": false
+},
+{
+"w": "nada",
+"t": 23.033,
+"hl": true
+},
+{
+"w": "para",
+"t": 23.353,
+"hl": false
+},
+{
+"w": "comer.",
+"t": 23.673,
+"hl": false
+}
+]
+},
+{
+"who": "narr",
+"start": 24.7,
+"end": 27.15,
+"words": [
+{
+"w": "Pipo",
+"t": 24.7,
+"hl": false
+},
+{
+"w": "miró",
+"t": 25.078,
+"hl": false
+},
+{
+"w": "su",
+"t": 25.457,
+"hl": false
+},
+{
+"w": "manzana…",
+"t": 25.709,
+"hl": true
+}
+]
+},
+{
+"who": "narr",
+"start": 27.2,
+"end": 29.22,
+"words": [
+{
+"w": "y",
+"t": 27.2,
+"hl": false
+},
+{
+"w": "miró",
+"t": 27.361,
+"hl": false
+},
+{
+"w": "a",
+"t": 27.683,
+"hl": false
+},
+{
+"w": "Lila.",
+"t": 27.844,
+"hl": true
+}
+]
+},
+{
+"who": "narr",
+"start": 29.39,
+"end": 31.55,
+"words": [
+{
+"w": "¿Tú",
+"t": 29.39,
+"hl": true
+},
+{
+"w": "qué",
+"t": 29.893,
+"hl": false
+},
+{
+"w": "harías?",
+"t": 30.395,
+"hl": true
+}
+]
+},
+{
+"who": "pipo",
+"start": 31.6,
+"end": 32.6,
+"words": [
+{
+"w": "¡Lila!",
+"t": 31.6,
+"hl": false
+}
+]
+},
+{
+"who": "pipo",
+"start": 32.65,
+"end": 34.15,
+"words": [
+{
+"w": "¡Vamos",
+"t": 32.65,
+"hl": false
+},
+{
+"w": "a",
+"t": 33.018,
+"hl": false
+},
+{
+"w": "compartirla!",
+"t": 33.156,
+"hl": true
+}
+]
+},
+{
+"who": "narr",
+"start": 34.2,
+"end": 36.95,
+"words": [
+{
+"w": "Pipo",
+"t": 34.2,
+"hl": false
+},
+{
+"w": "partió",
+"t": 34.545,
+"hl": false
+},
+{
+"w": "la",
+"t": 35.006,
+"hl": false
+},
+{
+"w": "manzana",
+"t": 35.236,
+"hl": false
+},
+{
+"w": "en",
+"t": 35.754,
+"hl": false
+},
+{
+"w": "dos.",
+"t": 35.985,
+"hl": true
+}
+]
+},
+{
+"who": "narr",
+"start": 37.0,
+"end": 39.17,
+"words": [
+{
+"w": "¡Una",
+"t": 37.0,
+"hl": false
+},
+{
+"w": "mitad",
+"t": 37.314,
+"hl": false
+},
+{
+"w": "para",
+"t": 37.68,
+"hl": false
+},
+{
+"w": "Pipo…",
+"t": 37.994,
+"hl": true
+}
+]
+},
+{
+"who": "narr",
+"start": 39.22,
+"end": 41.35,
+"words": [
+{
+"w": "y",
+"t": 39.22,
+"hl": false
+},
+{
+"w": "una",
+"t": 39.411,
+"hl": false
+},
+{
+"w": "mitad",
+"t": 39.729,
+"hl": false
+},
+{
+"w": "para",
+"t": 40.174,
+"hl": false
+},
+{
+"w": "Lila!",
+"t": 40.555,
+"hl": true
+}
+]
+},
+{
+"who": "lila",
+"start": 41.4,
+"end": 44.95,
+"words": [
+{
+"w": "¡Gracias,",
+"t": 41.4,
+"hl": true
+},
+{
+"w": "Pipo!",
+"t": 42.19,
+"hl": false
+},
+{
+"w": "¡Eres",
+"t": 42.693,
+"hl": false
+},
+{
+"w": "mi",
+"t": 43.195,
+"hl": false
+},
+{
+"w": "mejor",
+"t": 43.483,
+"hl": false
+},
+{
+"w": "amigo!",
+"t": 43.985,
+"hl": true
+}
+]
+},
+{
+"who": "narr",
+"start": 45.0,
+"end": 46.81,
+"words": [
+{
+"w": "Y",
+"t": 45.0,
+"hl": false
+},
+{
+"w": "comer",
+"t": 45.194,
+"hl": false
+},
+{
+"w": "juntos…",
+"t": 45.647,
+"hl": true
+}
+]
+},
+{
+"who": "narr",
+"start": 46.86,
+"end": 49.25,
+"words": [
+{
+"w": "¡fue",
+"t": 46.86,
+"hl": false
+},
+{
+"w": "mucho",
+"t": 47.246,
+"hl": false
+},
+{
+"w": "más",
+"t": 47.696,
+"hl": false
+},
+{
+"w": "divertido!",
+"t": 48.018,
+"hl": true
+}
+]
+},
+{
+"who": "narr",
+"start": 49.3,
+"end": 51.19,
+"words": [
+{
+"w": "Recuerda,",
+"t": 49.3,
+"hl": false
+},
+{
+"w": "amiguito:",
+"t": 50.015,
+"hl": false
+}
+]
+},
+{
+"who": "narr",
+"start": 51.24,
+"end": 53.99,
+"words": [
+{
+"w": "¡compartir",
+"t": 51.24,
+"hl": false
+},
+{
+"w": "nos",
+"t": 51.96,
+"hl": false
+},
+{
+"w": "hace",
+"t": 52.26,
+"hl": false
+},
+{
+"w": "felices!",
+"t": 52.62,
+"hl": true
+}
+]
+},
+{
+"who": "narr",
+"start": 54.04,
+"end": 56.95,
+"words": [
+{
+"w": "¿Con",
+"t": 54.04,
+"hl": false
+},
+{
+"w": "quién",
+"t": 54.374,
+"hl": false
+},
+{
+"w": "vas",
+"t": 54.764,
+"hl": false
+},
+{
+"w": "a",
+"t": 55.043,
+"hl": false
+},
+{
+"w": "compartir",
+"t": 55.21,
+"hl": true
+},
+{
+"w": "tú",
+"t": 55.823,
+"hl": false
+},
+{
+"w": "hoy?",
+"t": 56.046,
+"hl": false
+}
+]
+},
+{
+"who": "pipo",
+"start": 57.0,
+"end": 59.4,
+"words": [
+{
+"w": "¡Adiós,",
+"t": 57.0,
+"hl": false
+},
+{
+"w": "amiguitos!",
+"t": 57.6,
+"hl": true
+}
+]
+}
+]

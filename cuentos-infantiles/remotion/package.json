@@ -1,0 +1,22 @@
+{
+  "name": "cuentos-infantiles",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "studio": "remotion studio"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.3.0",
+    "@remotion/cli": "4.0.547",
+    "@remotion/three": "4.0.547",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.547",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "@types/three": "0.170.0",
+    "typescript": "5.6.3"
+  }
+}
