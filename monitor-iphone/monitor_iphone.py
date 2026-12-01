@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Monitor de errores de precio de iPhone nuevos en Chile (fuente: API pública de SoloTodo, que compara
-las principales tiendas chilenas). Avisa cuando un iPhone 15, 16, 17 o 18 NUEVO aparece publicado bajo el umbral.
+las principales tiendas chilenas). Avisa cuando un iPhone 15, 16, 17 o 18 NUEVO (sin el 16e) aparece publicado bajo el umbral.
 
 Uso: python3 monitor_iphone.py [--umbral 600000] [--todos]
   --todos  muestra todos los hallazgos, no solo los nuevos desde la última revisión.
@@ -33,7 +33,7 @@ def productos():
             for b in d['results']:
                 for pe in b['product_entries']:
                     p = pe['product']; name = p['name']
-                    if re.match(rf'^Apple iPhone {n}(\b|e\b|\s)', name) and 'reacondicionado' not in name.lower():
+                    if re.match(rf'^Apple iPhone {n}\b', name) and not re.match(r'^Apple iPhone 16e\b', name) and 'reacondicionado' not in name.lower():   # el 16e queda excluido (pedido del usuario)
                         out[p['id']] = name
             if len(d['results']) < 100: break
             page += 1
