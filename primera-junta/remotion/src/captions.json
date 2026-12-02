@@ -1,0 +1,1131 @@
+[
+{
+"start": 0.102,
+"end": 1.925,
+"words": [
+{
+"w": "¿Sabías",
+"t": 0.102,
+"e": 0.558,
+"hl": false,
+"brk": false
+},
+{
+"w": "que",
+"t": 0.61,
+"e": 0.688,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 0.701,
+"e": 0.792,
+"hl": false,
+"brk": false
+},
+{
+"w": "18",
+"t": 0.831,
+"e": 1.3,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 1.326,
+"e": 1.391,
+"hl": false,
+"brk": false
+},
+{
+"w": "septiembre",
+"t": 1.404,
+"e": 1.899,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 1.925,
+"end": 2.628,
+"words": [
+{
+"w": "no",
+"t": 1.925,
+"e": 2.042,
+"hl": true,
+"brk": false
+},
+{
+"w": "celebramos",
+"t": 2.055,
+"e": 2.602,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 2.628,
+"end": 4.465,
+"words": [
+{
+"w": "la",
+"t": 2.628,
+"e": 2.706,
+"hl": false,
+"brk": false
+},
+{
+"w": "independencia",
+"t": 2.745,
+"e": 3.409,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 3.435,
+"e": 3.513,
+"hl": false,
+"brk": false
+},
+{
+"w": "Chile?",
+"t": 3.566,
+"e": 3.865,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 4.805,
+"end": 6.302,
+"words": [
+{
+"w": "En",
+"t": 4.805,
+"e": 4.961,
+"hl": false,
+"brk": false
+},
+{
+"w": "1808,",
+"t": 5.0,
+"e": 6.081,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 6.302,
+"end": 7.578,
+"words": [
+{
+"w": "Napoleón",
+"t": 6.302,
+"e": 6.758,
+"hl": true,
+"brk": false
+},
+{
+"w": "invadió",
+"t": 6.771,
+"e": 7.123,
+"hl": false,
+"brk": false
+},
+{
+"w": "España",
+"t": 7.135,
+"e": 7.552,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 7.578,
+"end": 9.897,
+"words": [
+{
+"w": "y",
+"t": 7.578,
+"e": 7.63,
+"hl": false,
+"brk": false
+},
+{
+"w": "apresó",
+"t": 7.643,
+"e": 8.021,
+"hl": false,
+"brk": false
+},
+{
+"w": "al",
+"t": 8.034,
+"e": 8.138,
+"hl": false,
+"brk": false
+},
+{
+"w": "rey",
+"t": 8.151,
+"e": 8.32,
+"hl": true,
+"brk": false
+},
+{
+"w": "Fernando",
+"t": 8.346,
+"e": 8.828,
+"hl": true,
+"brk": false
+},
+{
+"w": "Séptimo.",
+"t": 8.854,
+"e": 9.297,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 10.234,
+"end": 11.003,
+"words": [
+{
+"w": "Sin",
+"t": 10.234,
+"e": 10.533,
+"hl": false,
+"brk": false
+},
+{
+"w": "rey,",
+"t": 10.534,
+"e": 10.755,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 11.003,
+"end": 12.005,
+"words": [
+{
+"w": "en",
+"t": 11.003,
+"e": 11.133,
+"hl": false,
+"brk": false
+},
+{
+"w": "América",
+"t": 11.133,
+"e": 11.537,
+"hl": true,
+"brk": false
+},
+{
+"w": "empezaron",
+"t": 11.536,
+"e": 11.992,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 12.005,
+"end": 14.155,
+"words": [
+{
+"w": "a",
+"t": 12.005,
+"e": 12.057,
+"hl": false,
+"brk": false
+},
+{
+"w": "formarse",
+"t": 12.083,
+"e": 12.591,
+"hl": false,
+"brk": false
+},
+{
+"w": "juntas",
+"t": 12.617,
+"e": 12.956,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 12.995,
+"e": 13.047,
+"hl": false,
+"brk": false
+},
+{
+"w": "gobierno.",
+"t": 13.073,
+"e": 13.555,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 14.492,
+"end": 15.443,
+"words": [
+{
+"w": "En",
+"t": 14.492,
+"e": 14.635,
+"hl": false,
+"brk": false
+},
+{
+"w": "Santiago,",
+"t": 14.648,
+"e": 15.182,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 15.443,
+"end": 18.099,
+"words": [
+{
+"w": "el",
+"t": 15.443,
+"e": 15.56,
+"hl": false,
+"brk": false
+},
+{
+"w": "18",
+"t": 15.599,
+"e": 16.016,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 16.042,
+"e": 16.107,
+"hl": false,
+"brk": false
+},
+{
+"w": "septiembre",
+"t": 16.12,
+"e": 16.697,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 16.697,
+"e": 17.274,
+"hl": false,
+"brk": false
+},
+{
+"w": "1810,",
+"t": 17.274,
+"e": 17.851,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 18.099,
+"end": 19.661,
+"words": [
+{
+"w": "unos",
+"t": 18.099,
+"e": 18.62,
+"hl": false,
+"brk": false
+},
+{
+"w": "350",
+"t": 18.62,
+"e": 19.141,
+"hl": true,
+"brk": false
+},
+{
+"w": "vecinos",
+"t": 19.141,
+"e": 19.662,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 19.661,
+"end": 22.033,
+"words": [
+{
+"w": "se",
+"t": 19.661,
+"e": 19.791,
+"hl": false,
+"brk": false
+},
+{
+"w": "reunieron",
+"t": 19.831,
+"e": 20.3,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 20.312,
+"e": 20.429,
+"hl": false,
+"brk": false
+},
+{
+"w": "un",
+"t": 20.43,
+"e": 20.599,
+"hl": false,
+"brk": false
+},
+{
+"w": "cabildo",
+"t": 20.599,
+"e": 20.964,
+"hl": true,
+"brk": false
+},
+{
+"w": "abierto.",
+"t": 20.964,
+"e": 21.433,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 22.357,
+"end": 23.294,
+"words": [
+{
+"w": "El",
+"t": 22.357,
+"e": 22.487,
+"hl": false,
+"brk": false
+},
+{
+"w": "gobernador,",
+"t": 22.513,
+"e": 23.047,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 23.294,
+"end": 24.896,
+"words": [
+{
+"w": "Mateo",
+"t": 23.294,
+"e": 23.62,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 23.646,
+"e": 23.737,
+"hl": false,
+"brk": false
+},
+{
+"w": "Toro",
+"t": 23.828,
+"e": 23.997,
+"hl": true,
+"brk": false
+},
+{
+"w": "y",
+"t": 24.036,
+"e": 24.075,
+"hl": false,
+"brk": false
+},
+{
+"w": "Zambrano,",
+"t": 24.102,
+"e": 24.636,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 24.896,
+"end": 26.289,
+"words": [
+{
+"w": "de",
+"t": 24.896,
+"e": 24.961,
+"hl": false,
+"brk": false
+},
+{
+"w": "más",
+"t": 24.987,
+"e": 25.169,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 25.221,
+"e": 25.273,
+"hl": false,
+"brk": false
+},
+{
+"w": "80",
+"t": 25.286,
+"e": 25.67,
+"hl": true,
+"brk": false
+},
+{
+"w": "años,",
+"t": 25.671,
+"e": 26.055,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 26.289,
+"end": 27.852,
+"words": [
+{
+"w": "entregó",
+"t": 26.289,
+"e": 26.693,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 26.732,
+"e": 26.797,
+"hl": false,
+"brk": false
+},
+{
+"w": "mando",
+"t": 26.823,
+"e": 27.083,
+"hl": true,
+"brk": false
+},
+{
+"w": "diciendo:",
+"t": 27.122,
+"e": 27.617,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 27.852,
+"end": 29.115,
+"words": [
+{
+"w": "\"Aquí",
+"t": 27.852,
+"e": 28.099,
+"hl": false,
+"brk": false
+},
+{
+"w": "está",
+"t": 28.138,
+"e": 28.359,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 28.359,
+"e": 28.437,
+"hl": false,
+"brk": false
+},
+{
+"w": "bastón,",
+"t": 28.464,
+"e": 28.894,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 29.115,
+"end": 31.004,
+"words": [
+{
+"w": "disponed",
+"t": 29.115,
+"e": 29.571,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 29.609,
+"e": 29.687,
+"hl": false,
+"brk": false
+},
+{
+"w": "él",
+"t": 29.74,
+"e": 29.831,
+"hl": false,
+"brk": false
+},
+{
+"w": "y",
+"t": 29.831,
+"e": 29.87,
+"hl": false,
+"brk": false
+},
+{
+"w": "del",
+"t": 29.909,
+"e": 30.039,
+"hl": false,
+"brk": false
+},
+{
+"w": "mando\".",
+"t": 30.065,
+"e": 30.404,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 31.328,
+"end": 32.708,
+"words": [
+{
+"w": "Así",
+"t": 31.328,
+"e": 31.614,
+"hl": false,
+"brk": false
+},
+{
+"w": "nació",
+"t": 31.654,
+"e": 31.927,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 31.953,
+"e": 32.018,
+"hl": false,
+"brk": false
+},
+{
+"w": "Primera",
+"t": 32.083,
+"e": 32.356,
+"hl": true,
+"brk": false
+},
+{
+"w": "Junta",
+"t": 32.37,
+"e": 32.669,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 32.708,
+"end": 34.337,
+"words": [
+{
+"w": "Nacional",
+"t": 32.708,
+"e": 33.138,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 33.177,
+"e": 33.229,
+"hl": false,
+"brk": false
+},
+{
+"w": "Gobierno.",
+"t": 33.255,
+"e": 33.737,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 34.675,
+"end": 36.068,
+"words": [
+{
+"w": "Juró",
+"t": 34.675,
+"e": 34.987,
+"hl": false,
+"brk": false
+},
+{
+"w": "lealtad",
+"t": 35.0,
+"e": 35.391,
+"hl": true,
+"brk": false
+},
+{
+"w": "al",
+"t": 35.391,
+"e": 35.521,
+"hl": false,
+"brk": false
+},
+{
+"w": "rey…",
+"t": 35.534,
+"e": 35.794,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 36.068,
+"end": 37.24,
+"words": [
+{
+"w": "pero",
+"t": 36.068,
+"e": 36.198,
+"hl": false,
+"brk": false
+},
+{
+"w": "abrió",
+"t": 36.198,
+"e": 36.445,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 36.458,
+"e": 36.523,
+"hl": false,
+"brk": false
+},
+{
+"w": "camino:",
+"t": 36.562,
+"e": 36.992,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 37.24,
+"end": 38.984,
+"words": [
+{
+"w": "convocó",
+"t": 37.24,
+"e": 37.605,
+"hl": false,
+"brk": false
+},
+{
+"w": "al",
+"t": 37.604,
+"e": 37.682,
+"hl": false,
+"brk": false
+},
+{
+"w": "primer",
+"t": 37.76,
+"e": 37.994,
+"hl": false,
+"brk": false
+},
+{
+"w": "Congreso",
+"t": 38.06,
+"e": 38.477,
+"hl": true,
+"brk": false
+},
+{
+"w": "Nacional",
+"t": 38.503,
+"e": 38.972,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 38.984,
+"end": 40.639,
+"words": [
+{
+"w": "y",
+"t": 38.984,
+"e": 39.049,
+"hl": false,
+"brk": false
+},
+{
+"w": "liberó",
+"t": 39.076,
+"e": 39.415,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 39.427,
+"e": 39.492,
+"hl": false,
+"brk": false
+},
+{
+"w": "comercio.",
+"t": 39.544,
+"e": 40.039,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 40.977,
+"end": 41.81,
+"words": [
+{
+"w": "La",
+"t": 40.977,
+"e": 41.107,
+"hl": false,
+"brk": false
+},
+{
+"w": "independencia",
+"t": 41.133,
+"e": 41.771,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 41.81,
+"end": 44.285,
+"words": [
+{
+"w": "llegaría",
+"t": 41.81,
+"e": 42.24,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 42.24,
+"e": 42.318,
+"hl": false,
+"brk": false
+},
+{
+"w": "1818.",
+"t": 42.37,
+"e": 43.685,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 44.609,
+"end": 45.573,
+"words": [
+{
+"w": "Pero",
+"t": 44.609,
+"e": 44.778,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 44.779,
+"e": 44.857,
+"hl": false,
+"brk": false
+},
+{
+"w": "18",
+"t": 44.883,
+"e": 45.274,
+"hl": true,
+"brk": false
+},
+{
+"w": "quedó",
+"t": 45.339,
+"e": 45.521,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 45.573,
+"end": 46.94,
+"words": [
+{
+"w": "como",
+"t": 45.573,
+"e": 45.729,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 45.755,
+"e": 45.846,
+"hl": false,
+"brk": false
+},
+{
+"w": "inicio",
+"t": 45.846,
+"e": 46.198,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 46.224,
+"e": 46.302,
+"hl": false,
+"brk": false
+},
+{
+"w": "todo,",
+"t": 46.393,
+"e": 46.666,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 46.94,
+"end": 47.865,
+"words": [
+{
+"w": "y",
+"t": 46.94,
+"e": 47.031,
+"hl": false,
+"brk": false
+},
+{
+"w": "hoy",
+"t": 47.044,
+"e": 47.174,
+"hl": false,
+"brk": false
+},
+{
+"w": "lo",
+"t": 47.201,
+"e": 47.279,
+"hl": false,
+"brk": false
+},
+{
+"w": "celebramos",
+"t": 47.292,
+"e": 47.813,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 47.865,
+"end": 50.353,
+"words": [
+{
+"w": "con",
+"t": 47.865,
+"e": 48.034,
+"hl": false,
+"brk": false
+},
+{
+"w": "fondas,",
+"t": 48.034,
+"e": 48.438,
+"hl": true,
+"brk": true
+},
+{
+"w": "cueca",
+"t": 48.659,
+"e": 48.945,
+"hl": true,
+"brk": false
+},
+{
+"w": "y",
+"t": 48.971,
+"e": 49.036,
+"hl": false,
+"brk": false
+},
+{
+"w": "empanadas.",
+"t": 49.05,
+"e": 49.753,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 50.703,
+"end": 52.749,
+"words": [
+{
+"w": "¿Cómo",
+"t": 50.703,
+"e": 50.937,
+"hl": false,
+"brk": false
+},
+{
+"w": "celebras",
+"t": 50.951,
+"e": 51.381,
+"hl": true,
+"brk": false
+},
+{
+"w": "tú",
+"t": 51.432,
+"e": 51.497,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 51.51,
+"e": 51.588,
+"hl": false,
+"brk": false
+},
+{
+"w": "18?",
+"t": 51.628,
+"e": 52.149,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 53.086,
+"end": 54.845,
+"words": [
+{
+"w": "Te",
+"t": 53.086,
+"e": 53.19,
+"hl": false,
+"brk": false
+},
+{
+"w": "leo",
+"t": 53.216,
+"e": 53.398,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 53.411,
+"e": 53.541,
+"hl": false,
+"brk": false
+},
+{
+"w": "comentarios.",
+"t": 53.542,
+"e": 54.245,
+"hl": true,
+"brk": true
+}
+]
+}
+]
