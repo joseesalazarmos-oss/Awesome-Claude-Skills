@@ -1,0 +1,1183 @@
+[
+{
+"start": 0.097,
+"end": 1.499,
+"words": [
+{
+"w": "Durante",
+"t": 0.097,
+"e": 0.459,
+"hl": false,
+"brk": false
+},
+{
+"w": "dieciséis",
+"t": 0.494,
+"e": 0.938,
+"hl": true,
+"brk": false
+},
+{
+"w": "años,",
+"t": 0.938,
+"e": 1.253,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 1.499,
+"end": 3.146,
+"words": [
+{
+"w": "Chile",
+"t": 1.499,
+"e": 1.698,
+"hl": false,
+"brk": false
+},
+{
+"w": "tuvo",
+"t": 1.767,
+"e": 1.954,
+"hl": false,
+"brk": false
+},
+{
+"w": "solo",
+"t": 1.966,
+"e": 2.223,
+"hl": false,
+"brk": false
+},
+{
+"w": "dos",
+"t": 2.246,
+"e": 2.386,
+"hl": true,
+"brk": false
+},
+{
+"w": "presidentes…",
+"t": 2.445,
+"e": 2.982,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 3.146,
+"end": 4.879,
+"words": [
+{
+"w": "y",
+"t": 3.146,
+"e": 3.216,
+"hl": false,
+"brk": false
+},
+{
+"w": "se",
+"t": 3.239,
+"e": 3.332,
+"hl": false,
+"brk": false
+},
+{
+"w": "turnaron",
+"t": 3.403,
+"e": 3.789,
+"hl": true,
+"brk": false
+},
+{
+"w": "el",
+"t": 3.8,
+"e": 3.882,
+"hl": false,
+"brk": false
+},
+{
+"w": "poder.",
+"t": 3.952,
+"e": 4.279,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 5.128,
+"end": 5.935,
+"words": [
+{
+"w": "Michelle",
+"t": 5.128,
+"e": 5.525,
+"hl": true,
+"brk": false
+},
+{
+"w": "Bachelet",
+"t": 5.549,
+"e": 5.923,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 5.935,
+"end": 6.729,
+"words": [
+{
+"w": "y",
+"t": 5.935,
+"e": 5.958,
+"hl": false,
+"brk": false
+},
+{
+"w": "Sebastián",
+"t": 5.981,
+"e": 6.413,
+"hl": true,
+"brk": false
+},
+{
+"w": "Piñera",
+"t": 6.425,
+"e": 6.717,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 6.729,
+"end": 8.493,
+"words": [
+{
+"w": "se",
+"t": 6.729,
+"e": 6.811,
+"hl": false,
+"brk": false
+},
+{
+"w": "alternaron",
+"t": 6.811,
+"e": 7.36,
+"hl": false,
+"brk": false
+},
+{
+"w": "cuatro",
+"t": 7.372,
+"e": 7.606,
+"hl": true,
+"brk": false
+},
+{
+"w": "veces",
+"t": 7.64,
+"e": 7.874,
+"hl": false,
+"brk": false
+},
+{
+"w": "seguidas,",
+"t": 7.874,
+"e": 8.306,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 8.493,
+"end": 10.939,
+"words": [
+{
+"w": "entre",
+"t": 8.493,
+"e": 8.715,
+"hl": false,
+"brk": false
+},
+{
+"w": "2006",
+"t": 8.75,
+"e": 9.381,
+"hl": true,
+"brk": false
+},
+{
+"w": "y",
+"t": 9.393,
+"e": 9.405,
+"hl": false,
+"brk": false
+},
+{
+"w": "2022.",
+"t": 9.451,
+"e": 10.339,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 11.215,
+"end": 12.154,
+"words": [
+{
+"w": "¿Por",
+"t": 11.215,
+"e": 11.355,
+"hl": false,
+"brk": false
+},
+{
+"w": "qué?",
+"t": 11.414,
+"e": 11.554,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 12.43,
+"end": 13.072,
+"words": [
+{
+"w": "Porque",
+"t": 12.43,
+"e": 12.675,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 12.675,
+"e": 12.804,
+"hl": false,
+"brk": false
+},
+{
+"w": "Chile",
+"t": 12.804,
+"e": 13.038,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 13.072,
+"end": 14.451,
+"words": [
+{
+"w": "no",
+"t": 13.072,
+"e": 13.189,
+"hl": false,
+"brk": false
+},
+{
+"w": "hay",
+"t": 13.201,
+"e": 13.306,
+"hl": false,
+"brk": false
+},
+{
+"w": "reelección",
+"t": 13.318,
+"e": 13.739,
+"hl": true,
+"brk": false
+},
+{
+"w": "inmediata:",
+"t": 13.75,
+"e": 14.276,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 14.451,
+"end": 16.196,
+"words": [
+{
+"w": "hay",
+"t": 14.451,
+"e": 14.568,
+"hl": false,
+"brk": false
+},
+{
+"w": "que",
+"t": 14.638,
+"e": 14.685,
+"hl": false,
+"brk": false
+},
+{
+"w": "esperar",
+"t": 14.743,
+"e": 15.07,
+"hl": true,
+"brk": false
+},
+{
+"w": "un",
+"t": 15.082,
+"e": 15.211,
+"hl": false,
+"brk": false
+},
+{
+"w": "periodo.",
+"t": 15.21,
+"e": 15.596,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 16.449,
+"end": 18.264,
+"words": [
+{
+"w": "Pero",
+"t": 16.449,
+"e": 16.624,
+"hl": false,
+"brk": false
+},
+{
+"w": "no",
+"t": 16.647,
+"e": 16.752,
+"hl": false,
+"brk": false
+},
+{
+"w": "fueron",
+"t": 16.776,
+"e": 17.021,
+"hl": false,
+"brk": false
+},
+{
+"w": "los",
+"t": 17.044,
+"e": 17.137,
+"hl": false,
+"brk": false
+},
+{
+"w": "primeros.",
+"t": 17.208,
+"e": 17.664,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 18.54,
+"end": 19.661,
+"words": [
+{
+"w": "Arturo",
+"t": 18.54,
+"e": 18.879,
+"hl": true,
+"brk": false
+},
+{
+"w": "Alessandri,",
+"t": 18.878,
+"e": 19.415,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 19.661,
+"end": 20.794,
+"words": [
+{
+"w": "el",
+"t": 19.661,
+"e": 19.754,
+"hl": false,
+"brk": false
+},
+{
+"w": "León",
+"t": 19.755,
+"e": 19.942,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 19.988,
+"e": 20.035,
+"hl": false,
+"brk": false
+},
+{
+"w": "Tarapacá,",
+"t": 20.093,
+"e": 20.572,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 20.794,
+"end": 22.442,
+"words": [
+{
+"w": "asumió",
+"t": 20.794,
+"e": 21.156,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 21.168,
+"e": 21.226,
+"hl": false,
+"brk": false
+},
+{
+"w": "1920,",
+"t": 21.273,
+"e": 22.254,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 22.442,
+"end": 25.226,
+"words": [
+{
+"w": "salió",
+"t": 22.442,
+"e": 22.722,
+"hl": false,
+"brk": false
+},
+{
+"w": "del",
+"t": 22.745,
+"e": 22.862,
+"hl": false,
+"brk": false
+},
+{
+"w": "país",
+"t": 22.932,
+"e": 23.236,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 23.236,
+"e": 23.318,
+"hl": false,
+"brk": false
+},
+{
+"w": "1924…",
+"t": 23.376,
+"e": 24.626,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 25.467,
+"end": 26.612,
+"words": [
+{
+"w": "y",
+"t": 25.467,
+"e": 25.584,
+"hl": false,
+"brk": false
+},
+{
+"w": "regresó",
+"t": 25.596,
+"e": 25.946,
+"hl": false,
+"brk": false
+},
+{
+"w": "para",
+"t": 26.005,
+"e": 26.134,
+"hl": false,
+"brk": false
+},
+{
+"w": "promulgar",
+"t": 26.192,
+"e": 26.601,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 26.612,
+"end": 29.408,
+"words": [
+{
+"w": "la",
+"t": 26.612,
+"e": 26.682,
+"hl": false,
+"brk": false
+},
+{
+"w": "Constitución",
+"t": 26.741,
+"e": 27.313,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 27.36,
+"e": 27.418,
+"hl": false,
+"brk": false
+},
+{
+"w": "1925.",
+"t": 27.453,
+"e": 28.808,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 29.65,
+"end": 31.262,
+"words": [
+{
+"w": "En",
+"t": 29.65,
+"e": 29.79,
+"hl": false,
+"brk": false
+},
+{
+"w": "1932,",
+"t": 29.836,
+"e": 31.016,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 31.262,
+"end": 32.54,
+"words": [
+{
+"w": "volvió",
+"t": 31.262,
+"e": 31.542,
+"hl": false,
+"brk": false
+},
+{
+"w": "a",
+"t": 31.554,
+"e": 31.601,
+"hl": false,
+"brk": false
+},
+{
+"w": "ganar.",
+"t": 31.636,
+"e": 31.94,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 32.792,
+"end": 33.867,
+"words": [
+{
+"w": "Carlos",
+"t": 32.792,
+"e": 33.096,
+"hl": true,
+"brk": false
+},
+{
+"w": "Ibáñez",
+"t": 33.107,
+"e": 33.399,
+"hl": true,
+"brk": false
+},
+{
+"w": "del",
+"t": 33.435,
+"e": 33.54,
+"hl": false,
+"brk": false
+},
+{
+"w": "Campo",
+"t": 33.598,
+"e": 33.843,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 33.867,
+"end": 34.907,
+"words": [
+{
+"w": "gobernó",
+"t": 33.867,
+"e": 34.217,
+"hl": false,
+"brk": false
+},
+{
+"w": "con",
+"t": 34.276,
+"e": 34.381,
+"hl": false,
+"brk": false
+},
+{
+"w": "mano",
+"t": 34.428,
+"e": 34.638,
+"hl": false,
+"brk": false
+},
+{
+"w": "dura",
+"t": 34.661,
+"e": 34.895,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 34.907,
+"end": 36.542,
+"words": [
+{
+"w": "desde",
+"t": 34.907,
+"e": 35.106,
+"hl": false,
+"brk": false
+},
+{
+"w": "1927,",
+"t": 35.14,
+"e": 36.308,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 36.542,
+"end": 38.894,
+"words": [
+{
+"w": "y",
+"t": 36.542,
+"e": 36.589,
+"hl": false,
+"brk": false
+},
+{
+"w": "cayó",
+"t": 36.659,
+"e": 36.904,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 36.928,
+"e": 36.998,
+"hl": false,
+"brk": false
+},
+{
+"w": "1931.",
+"t": 37.044,
+"e": 38.294,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 39.124,
+"end": 41.086,
+"words": [
+{
+"w": "En",
+"t": 39.124,
+"e": 39.264,
+"hl": false,
+"brk": false
+},
+{
+"w": "1952",
+"t": 39.311,
+"e": 40.468,
+"hl": true,
+"brk": false
+},
+{
+"w": "volvió,",
+"t": 40.502,
+"e": 40.829,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 41.086,
+"end": 42.161,
+"words": [
+{
+"w": "esta",
+"t": 41.086,
+"e": 41.308,
+"hl": false,
+"brk": false
+},
+{
+"w": "vez",
+"t": 41.332,
+"e": 41.496,
+"hl": false,
+"brk": false
+},
+{
+"w": "elegido,",
+"t": 41.495,
+"e": 41.927,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 42.161,
+"end": 43.376,
+"words": [
+{
+"w": "con",
+"t": 42.161,
+"e": 42.278,
+"hl": false,
+"brk": false
+},
+{
+"w": "una",
+"t": 42.278,
+"e": 42.395,
+"hl": false,
+"brk": false
+},
+{
+"w": "escoba",
+"t": 42.395,
+"e": 42.71,
+"hl": true,
+"brk": false
+},
+{
+"w": "como",
+"t": 42.769,
+"e": 42.933,
+"hl": false,
+"brk": false
+},
+{
+"w": "símbolo",
+"t": 42.944,
+"e": 43.306,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 43.376,
+"end": 45.016,
+"words": [
+{
+"w": "para",
+"t": 43.376,
+"e": 43.505,
+"hl": false,
+"brk": false
+},
+{
+"w": "barrer",
+"t": 43.54,
+"e": 43.82,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 43.832,
+"e": 43.89,
+"hl": false,
+"brk": false
+},
+{
+"w": "corrupción.",
+"t": 43.949,
+"e": 44.416,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 45.234,
+"end": 46.577,
+"words": [
+{
+"w": "Y",
+"t": 45.234,
+"e": 45.351,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 45.35,
+"e": 45.432,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 45.432,
+"e": 45.549,
+"hl": false,
+"brk": false
+},
+{
+"w": "siglo",
+"t": 45.549,
+"e": 45.806,
+"hl": false,
+"brk": false
+},
+{
+"w": "diecinueve,",
+"t": 45.841,
+"e": 46.355,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 46.577,
+"end": 47.886,
+"words": [
+{
+"w": "los",
+"t": 46.577,
+"e": 46.694,
+"hl": false,
+"brk": false
+},
+{
+"w": "presidentes",
+"t": 46.752,
+"e": 47.208,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 47.243,
+"e": 47.301,
+"hl": false,
+"brk": false
+},
+{
+"w": "los",
+"t": 47.325,
+"e": 47.43,
+"hl": false,
+"brk": false
+},
+{
+"w": "decenios",
+"t": 47.465,
+"e": 47.886,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 47.886,
+"end": 48.925,
+"words": [
+{
+"w": "sí",
+"t": 47.886,
+"e": 47.991,
+"hl": false,
+"brk": false
+},
+{
+"w": "se",
+"t": 48.014,
+"e": 48.119,
+"hl": false,
+"brk": false
+},
+{
+"w": "reelegían:",
+"t": 48.143,
+"e": 48.727,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 48.925,
+"end": 49.883,
+"words": [
+{
+"w": "dos",
+"t": 48.925,
+"e": 49.042,
+"hl": true,
+"brk": false
+},
+{
+"w": "periodos",
+"t": 49.112,
+"e": 49.451,
+"hl": false,
+"brk": false
+},
+{
+"w": "seguidos",
+"t": 49.451,
+"e": 49.837,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 49.883,
+"end": 51.231,
+"words": [
+{
+"w": "de",
+"t": 49.883,
+"e": 49.953,
+"hl": false,
+"brk": false
+},
+{
+"w": "cinco",
+"t": 49.977,
+"e": 50.281,
+"hl": true,
+"brk": false
+},
+{
+"w": "años.",
+"t": 50.304,
+"e": 50.631,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 51.495,
+"end": 52.36,
+"words": [
+{
+"w": "¿Votarías",
+"t": 51.495,
+"e": 51.951,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 51.986,
+"e": 52.044,
+"hl": false,
+"brk": false
+},
+{
+"w": "nuevo",
+"t": 52.068,
+"e": 52.29,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 52.36,
+"end": 53.789,
+"words": [
+{
+"w": "por",
+"t": 52.36,
+"e": 52.453,
+"hl": false,
+"brk": false
+},
+{
+"w": "un",
+"t": 52.465,
+"e": 52.558,
+"hl": false,
+"brk": false
+},
+{
+"w": "expresidente?",
+"t": 52.558,
+"e": 53.189,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 54.019,
+"end": 55.659,
+"words": [
+{
+"w": "Te",
+"t": 54.019,
+"e": 54.112,
+"hl": false,
+"brk": false
+},
+{
+"w": "leo",
+"t": 54.136,
+"e": 54.3,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 54.311,
+"e": 54.428,
+"hl": false,
+"brk": false
+},
+{
+"w": "comentarios.",
+"t": 54.428,
+"e": 55.059,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 55.935,
+"end": 58.147,
+"words": [
+{
+"w": "Sígueme",
+"t": 55.935,
+"e": 56.332,
+"hl": true,
+"brk": false
+},
+{
+"w": "para",
+"t": 56.402,
+"e": 56.531,
+"hl": false,
+"brk": false
+},
+{
+"w": "más",
+"t": 56.554,
+"e": 56.741,
+"hl": false,
+"brk": false
+},
+{
+"w": "historia",
+"t": 56.764,
+"e": 57.126,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 57.15,
+"e": 57.232,
+"hl": false,
+"brk": false
+},
+{
+"w": "Chile.",
+"t": 57.29,
+"e": 57.547,
+"hl": false,
+"brk": true
+}
+]
+}
+]
