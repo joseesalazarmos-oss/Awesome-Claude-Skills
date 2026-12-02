@@ -666,7 +666,235 @@ const S15: React.FC<SP & { end: number }> = (p) => {
   );
 };
 
-const SCENES: React.FC<any>[] = [S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12, S13, S14, S15];
+
+/* ---------- escenas añadidas para la versión de ~1:30 ---------- */
+const N1: React.FC<SP> = (p) => {
+  const { t } = useT();
+  const tProm = wt(p, 7), tSient = wt(p, 12), tPeor = wt(p, 15);
+  const bub = usePop(tProm - 0.05);
+  const bubFade = tw(t, tSient - 0.1, tSient + 0.6, 1, 0);
+  const cloud = tw(t, tSient, tSient + 0.7, 0, 1);
+  const sad = t > tSient - 0.1;
+  const blink = (t > 1.0 && t < 1.12) || (t > 3.6 && t < 3.72) ? 1 : 0;
+  const colon = Math.floor(t * 2) % 2 === 0;
+  return (
+    <Stage bg="#0d1120" push={0.06} origin={[540, 900]} vignette={0.75}>
+      <Bedroom />
+      <rect width={1080} height={1920} fill="#050814" opacity={0.35} />
+      {/* mesita con reloj digital */}
+      <g transform="translate(905 1040)">
+        <rect x={-110} y={0} width={220} height={260} rx={14} fill="#2a2036" stroke={C.ink} strokeWidth={9} />
+        <rect x={-95} y={-90} width={190} height={92} rx={14} fill="#111" stroke={C.ink} strokeWidth={8} />
+        <text x={0} y={-42} textAnchor="middle" fontFamily="DejaVu Sans Mono, monospace" fontWeight={700} fontSize={62} fill={C.red} style={{ dominantBaseline: 'middle' }}>{colon ? '2:47' : '2 47'}</text>
+      </g>
+      <Nico uid="n1" x={540} y={1240} s={1.1} pose={{ la: [-8, -2], ra: [8, 2], legs: false }}
+        e={sad ? { eyes: 'sad', mouth: 'wobble', brows: 'sad', look: [0, -0.4], tear: tw(t, tSient + 0.3, tPeor + 0.6, 0, 0.7), blink }
+          : { eyes: 'open', mouth: 'flat', brows: 'neutral', look: [0, -1], blink }} />
+      <Blanket />
+      {/* burbuja de promesa */}
+      <g opacity={t > tProm - 0.05 ? bubFade : 0} transform={`translate(330 470) scale(${bub})`}>
+        <circle cx={170} cy={250} r={16} fill="#fff" stroke={C.ink} strokeWidth={6} />
+        <circle cx={200} cy={200} r={24} fill="#fff" stroke={C.ink} strokeWidth={6} />
+        <ellipse cx={120} cy={60} rx={250} ry={110} fill="#fff" stroke={C.ink} strokeWidth={8} />
+        <text x={120} y={66} textAnchor="middle" fontFamily={FONT} fontSize={74} fill={C.ink} style={{ dominantBaseline: 'middle' }}>MAÑANA SÍ…</text>
+      </g>
+      {/* nubecita gris de culpa */}
+      <g opacity={cloud} transform={`translate(540 ${560 + (1 - cloud) * 40})`}>
+        <path d="M -150 40 Q -170 -40 -90 -50 Q -60 -120 20 -90 Q 90 -130 130 -60 Q 200 -50 170 30 Q 160 70 100 60 L -110 60 Q -150 60 -150 40 Z" fill="#5a6278" stroke={C.ink} strokeWidth={8} />
+        {[-80, -10, 60, 120].map((x, i) => {
+          const y = 80 + ((t * 420 + i * 70) % 200);
+          return <line key={i} x1={x} y1={y} x2={x - 8} y2={y + 30} stroke="#8fb6ff" strokeWidth={8} strokeLinecap="round" opacity={0.8} />;
+        })}
+      </g>
+    </Stage>
+  );
+};
+
+const N2: React.FC<SP> = (p) => {
+  const { t } = useT();
+  const tFlojo = wt(p, 4), tTu = wt(p, 5), tPlacer = wt(p, 12), tCobre = wt(p, 16);
+  const phaseB = t >= tTu - 0.1;
+  const strike = tw(t, tFlojo + 0.1, tFlojo + 0.5, 0, 1);
+  const tag = usePop(tFlojo - 0.3, 10);
+  const inB = usePop(tTu - 0.1);
+  const tilt = tw(t, tPlacer - 0.2, tPlacer + 0.6, 0, -16, (x) => 1 - Math.pow(1 - x, 3) * Math.cos(x * 9));
+  const bill = usePop(tCobre - 0.05, 9);
+  if (!phaseB) {
+    return (
+      <Stage bg="#2a2440" push={0.04} origin={[540, 900]} text={
+        <g>
+          <OText x={540} y={300} size={110} fill="#fff">NO ERES</OText>
+          <g transform={`translate(540 450) scale(${tag}) rotate(-6)`}>
+            <OText x={0} y={0} size={150} fill={C.red}>FLOJO</OText>
+            {strike > 0 && <line x1={-230} y1={0} x2={-230 + 460 * strike} y2={0} stroke="#fff" strokeWidth={26} strokeLinecap="round" />}
+          </g>
+        </g>
+      }>
+        <rect width={1080} height={1920} fill="#2a2440" />
+        <rect y={1440} width={1080} height={480} fill="#211c34" />
+        <Nico uid="n2a" x={540} y={1220} s={1.0} pose={{ la: [-14, -6], ra: [14, 6] }}
+          e={t > tFlojo + 0.3 ? { eyes: 'open', mouth: 'o', brows: 'up', look: [0, -0.6] } : { eyes: 'sad', mouth: 'frown', brows: 'sad', look: [0, 0.5] }} />
+      </Stage>
+    );
+  }
+  const L: [number, number] = [540 - 300 * Math.cos((tilt * Math.PI) / 180), 760 - 300 * Math.sin((tilt * Math.PI) / 180)];
+  const R: [number, number] = [540 + 300 * Math.cos((tilt * Math.PI) / 180), 760 + 300 * Math.sin((tilt * Math.PI) / 180)];
+  const Pan: React.FC<{ at: [number, number]; children: React.ReactNode; label: string; col: string }> = ({ at, children, label, col }) => (
+    <g transform={`translate(${at[0]} ${at[1]})`}>
+      <path d="M 0 0 L -130 230 M 0 0 L 130 230" stroke={C.ink} strokeWidth={6} />
+      <path d="M -160 230 Q 0 300 160 230 Z" fill="#c9ccd6" stroke={C.ink} strokeWidth={9} strokeLinejoin="round" />
+      <g transform="translate(0 170)">{children}</g>
+      <OText x={0} y={350} size={70} fill={col}>{label}</OText>
+    </g>
+  );
+  return (
+    <Stage bg="#2a2440" push={0.03} origin={[540, 900]} text={
+      <g>
+        <OText x={540} y={290} size={96} scale={inB} fill="#fff">TU CEREBRO</OText>
+        <OText x={540} y={400} size={96} scale={inB} fill={C.yellow}>ELIGE LO FÁCIL</OText>
+        {t > tCobre - 0.05 && (
+          <g transform={`translate(290 590) rotate(-8) scale(${bill})`}>
+            <rect x={-200} y={-80} width={400} height={170} rx={12} fill={C.paper} stroke={C.ink} strokeWidth={9} />
+            <text x={0} y={-32} textAnchor="middle" fontFamily={FONT} fontSize={44} fill={C.ink} style={{ dominantBaseline: 'middle' }}>PRECIO:</text>
+            <text x={0} y={34} textAnchor="middle" fontFamily={FONT} fontSize={62} fill={C.red} style={{ dominantBaseline: 'middle' }}>TU FUTURO</text>
+          </g>
+        )}
+      </g>
+    }>
+      <rect width={1080} height={1920} fill="#2a2440" />
+      <rect y={1440} width={1080} height={480} fill="#211c34" />
+      <path d="M 540 760 L 540 1400 M 400 1420 H 680" stroke={C.ink} strokeWidth={34} strokeLinecap="round" />
+      <path d="M 540 760 L 540 1400 M 400 1420 H 680" stroke="#9aa0ad" strokeWidth={18} strokeLinecap="round" />
+      <path d={`M ${L[0]} ${L[1]} L ${R[0]} ${R[1]}`} stroke={C.ink} strokeWidth={30} strokeLinecap="round" />
+      <path d={`M ${L[0]} ${L[1]} L ${R[0]} ${R[1]}`} stroke="#c9ccd6" strokeWidth={16} strokeLinecap="round" />
+      <circle cx={540} cy={760} r={26} fill={C.yellow} stroke={C.ink} strokeWidth={8} />
+      <Pan at={L} label="AHORA" col={C.turq}>
+        <g transform="translate(0 -20)">
+          <circle r={90} fill="#8ec5ff" opacity={0.25 + 0.15 * Math.sin(t * 8)} />
+          <Phone x={0} y={0} s={1.1} screen />
+          <path d="M -14 -24 L 22 0 L -14 24 Z" fill="#fff" stroke={C.ink} strokeWidth={5} strokeLinejoin="round" />
+        </g>
+      </Pan>
+      <Pan at={R} label="DESPUÉS" col={C.yellow}>
+        <g transform="translate(-50 -10) scale(0.8)"><Book /></g>
+        <g transform="translate(60 10) scale(0.75)"><Dumbbell /></g>
+      </Pan>
+    </Stage>
+  );
+};
+
+const N3: React.FC<SP> = (p) => {
+  const { t } = useT();
+  const hops = [-0.3, wt(p, 7) - 0.15, wt(p, 10) - 0.15];
+  let k = 0; hops.forEach((h, i) => { if (t >= h) k = i; });
+  const q = tw(t, hops[k], hops[k] + 0.4, 0, 1);
+  const STEP_W = 200, STEP_H = 150, X0 = 140, Y0 = 1420;
+  const top = (i: number): [number, number] => [X0 + i * STEP_W + STEP_W / 2, Y0 - i * STEP_H];
+  const a = top(Math.max(0, k)), b = top(k + 1);
+  const from = k === 0 ? top(0) : top(k);
+  const to = b;
+  const fx = lerp(from[0], to[0], q), fy = lerp(from[1], to[1], q) - Math.sin(q * Math.PI) * 120;
+  const rock = tw(t, hops[k], hops[k] + 0.6, [1, 0.72, 0.46][Math.max(0, k - 1)] + (k === 0 ? 0 : 0), [1.0, 0.72, 0.46][k]);
+  const s = 0.72;
+  const cam = -(fy - 1250) * 0.8;
+  const strain = rock > 0.9;
+  void a;
+  return (
+    <Stage bg="#1d2a3d" push={0.02} origin={[540, 1000]} text={
+      <g>
+        <OText x={540} y={250} size={80} fill="#fff">CUÁNTO CUESTA</OText>
+        <rect x={190} y={330} width={700} height={70} rx={35} fill="#0b1220" stroke={C.ink} strokeWidth={9} />
+        <rect x={198} y={338} width={684 * rock} height={54} rx={27} fill={rock > 0.9 ? C.red : rock > 0.6 ? '#ff9a3c' : C.turq} />
+      </g>
+    }>
+      <rect width={1080} height={1920} fill="#1d2a3d" />
+      <g transform={`translate(${-(fx - 520) * 0.75} ${cam})`}>
+        {[0, 1, 2, 3].map((i) => {
+          const [cx, cy] = top(i);
+          return (
+            <g key={i}>
+              <rect x={cx - STEP_W / 2} y={cy} width={STEP_W + 2} height={1920} fill={['#2b3b55', '#30456a', '#355080', '#3b5c96'][i]} stroke={C.ink} strokeWidth={8} />
+              <text x={cx} y={cy + 60} textAnchor="middle" fontFamily={FONT} fontSize={46} fill="#cfe0ff" style={{ dominantBaseline: 'middle' }}>{`DÍA ${i + 2}`}</text>
+            </g>
+          );
+        })}
+        <g>
+          <Nico uid="n3" x={fx} y={fy - 216 * s} s={s} pose={{ la: [-30, -60], ra: [30, 60], ll: q < 1 && t > hops[k] ? [-30, 10] : [-4, 0], rl: q < 1 && t > hops[k] ? [20, -10] : [4, 0] }}
+            e={strain ? { eyes: 'determined', mouth: 'grit', brows: 'angry', sweat: true } : rock > 0.6 ? { eyes: 'determined', mouth: 'flat', brows: 'angry' } : { eyes: 'open', mouth: 'smile', brows: 'neutral' }} />
+        </g>
+      </g>
+    </Stage>
+  );
+};
+
+const N4: React.FC<SP> = (p) => {
+  const { t } = useT();
+  const tEnd = wt(p, 12);
+  const filled = Math.round(tw(t, 0.1, tEnd, 0, 30, (x) => x * x));
+  const head = usePop(tEnd - 0.05, 9);
+  return (
+    <Stage bg="#1d3a4c" push={0.03} origin={[540, 900]} text={
+      <OText x={540} y={280} size={140} fill={filled >= 30 ? C.turq : '#fff'} scale={filled >= 30 ? 0.8 + head * 0.2 : 1}>{`${filled}/30`}</OText>
+    }>
+      <rect width={1080} height={1920} fill="#1d3a4c" />
+      <g transform="translate(540 820)">
+        <rect x={-430} y={-410} width={860} height={860} rx={30} fill={C.paper} stroke={C.ink} strokeWidth={10} />
+        <path d="M -404 -410 Q -430 -410 -430 -384 V -300 H 430 V -384 Q 430 -410 404 -410 Z" fill={C.turq} stroke={C.ink} strokeWidth={10} strokeLinejoin="round" />
+        <text x={0} y={-352} textAnchor="middle" fontFamily={FONT} fontSize={66} fill={C.ink} style={{ dominantBaseline: 'middle' }}>ESTE MES</text>
+        {Array.from({ length: 30 }).map((_, i) => {
+          const c = i % 6, r = Math.floor(i / 6);
+          const x = -360 + c * 144, y = -230 + r * 132;
+          const on = i < filled;
+          return (
+            <g key={i} transform={`translate(${x} ${y})`}>
+              <rect x={-58} y={-52} width={116} height={104} rx={14} fill={on ? '#d9fff7' : '#fff'} stroke={C.ink} strokeWidth={6} />
+              <text x={-40} y={-30} fontFamily={FONT} fontSize={28} fill="#7a8090" style={{ dominantBaseline: 'middle' }}>{i + 1}</text>
+              {on && <path d="M -30 4 L -6 28 L 36 -26" stroke="#119c86" strokeWidth={14} fill="none" strokeLinecap="round" strokeLinejoin="round" />}
+            </g>
+          );
+        })}
+      </g>
+      <g transform={`translate(950 1290) scale(0.55)`}>
+        <Head uid="n4" e={filled >= 30 ? { eyes: 'happy', mouth: 'bigsmile', blush: true } : { eyes: 'open', mouth: 'smile', look: [-0.7, -0.6] }} />
+      </g>
+    </Stage>
+  );
+};
+
+const N5: React.FC<SP> = (p) => {
+  const { t } = useT();
+  const tRip = wt(p, 6);
+  const fly = tw(t, tRip, tRip + 0.55, 0, 1, easeIn);
+  const hoy = usePop(tRip + 0.15, 10);
+  const reach = tw(t, tRip - 0.5, tRip - 0.05, 0, 1);
+  const pull = tw(t, tRip - 0.05, tRip + 0.25, 0, 1);
+  const pose: Pose = lerpPose({ la: [-14, -4], ra: [14, 4] }, { la: [-14, -4], ra: [lerp(140, 110, pull), lerp(150, 120, pull)] }, reach);
+  const after = t > tRip + 0.3;
+  return (
+    <Stage bg="#232a40" push={0.04} origin={[540, 900]}>
+      <rect width={1080} height={1920} fill="#232a40" />
+      <rect y={1440} width={1080} height={480} fill="#1b2034" />
+      <g transform="translate(600 760) scale(0.92)">
+        {/* página de HOY debajo */}
+        <g>
+          <rect x={-300} y={-330} width={600} height={700} rx={26} fill={C.paper} stroke={C.ink} strokeWidth={10} />
+          <path d="M -300 -304 Q -300 -330 -274 -330 H 274 Q 300 -330 300 -304 V -170 H -300 Z" fill={C.turq} stroke={C.ink} strokeWidth={10} strokeLinejoin="round" />
+          <g transform={`translate(0 40) scale(${after ? 0.7 + hoy * 0.3 : 0.7})`}>
+            <text x={0} y={0} textAnchor="middle" fontFamily={FONT} fontSize={230} fill={C.ink} style={{ dominantBaseline: 'middle' }}>HOY</text>
+          </g>
+          {[-180, -60, 60, 180].map((x) => <rect key={x} x={x - 12} y={-360} width={24} height={60} rx={12} fill="#9aa0ad" stroke={C.ink} strokeWidth={6} />)}
+        </g>
+        <g transform={`translate(${-fly * 700} ${-fly * 500 + Math.sin(fly * Math.PI) * -100}) rotate(${-fly * 120}) scale(${1 - fly * 0.6})`} opacity={1 - fly * 0.2}>
+          <CalPage day="LUNES" num="?" note="Empezar" />
+        </g>
+      </g>
+      <Nico uid="n5" x={220} y={1240} s={0.85} pose={pose}
+        e={after ? { eyes: 'determined', mouth: 'smirk', brows: 'angry', look: [0.8, -0.3] } : { eyes: 'determined', mouth: 'flat', brows: 'angry', look: [0.8, -0.6] }} />
+    </Stage>
+  );
+};
+
+const SCENES: React.FC<any>[] = [S1, S2, S3, S4, S5, S6, N1, N2, S7, S8, S9, S10, S11, S12, N3, S13, N4, N5, S14, S15];
 
 export const Ep1: React.FC = () => {
   const starts = LINES.map((l, i) => (i === 0 ? 0 : Math.round((l.start - 0.12) * 30)));

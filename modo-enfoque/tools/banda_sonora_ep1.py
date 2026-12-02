@@ -141,9 +141,9 @@ g[a:b] = 0.0
 mus *= g[:, None]
 
 # ---------- efectos ----------
-fx = {k: load(os.path.join(B, 'sfx', f'{k}.mp3')) for k in ('whoosh', 'tear', 'alarm', 'gameover', 'boom', 'shimmer', 'stamp')}
+fx = {k: load(os.path.join(B, 'sfx', f'{k}.mp3')) for k in ('whoosh', 'tear', 'alarm', 'gameover', 'boom', 'shimmer', 'stamp', 'cash')}
 woosh = fx['whoosh']
-for lid in ['l02', 'l05', 'l06', 'l07', 'l10', 'l11', 'l12', 'l13', 'l14', 'l15']:
+for lid in ['l02', 'l05', 'l06', 'l06b', 'l06c', 'l07', 'l10', 'l11', 'l12', 'l12b', 'l13', 'l13b', 'l13c', 'l14', 'l15']:
     add(sfx, cut(lid) - 0.12, woosh, 0.35)
 
 
@@ -189,6 +189,37 @@ for k, i in enumerate((0, 2, 4)):
     add(sfx, W('l13', i) - 0.05, piano(NOTE(72 + [0, 4, 7][k]), 1.5), 0.35)
 add(sfx, W('l14', 5) - 0.6, fx['shimmer'], 0.6)
 add(sfx, LN['l15']['end'] + 0.62, pop(600), 0.35)
+
+# --- escenas añadidas (versión ~1:30) ---
+# 2:47 AM: tic-tac y lluvia de la nube de culpa
+a, b = cut('l06b'), cut('l06c')
+x = a + 0.2
+while x < b - 0.2:
+    t_ = np.arange(int(.03 * SR)) / SR
+    add(sfx, x, noise(.03, 2500, 7000) * np.exp(-t_ * 120), 0.10 if int((x - a) * 2) % 2 else 0.07)
+    x += 0.5
+rs = W('l06b', 12)
+add(sfx, rs, noise(b - rs, 800, 9000) * np.minimum(1, np.arange(int((b - rs) * SR)) / SR / 0.6) * np.minimum(1, (b - rs - np.arange(int((b - rs) * SR)) / SR) / 0.3), 0.05)
+add(sfx, W('l06b', 7) - 0.05, pop(380), 0.25)
+# no eres flojo / balanza / te cobra después
+add(sfx, W('l06c', 4) + 0.1, scribble(), 0.25)
+t_ = np.arange(int(.5 * SR)) / SR
+add(sfx, W('l06c', 12) - 0.15, np.sin(2 * np.pi * np.cumsum(120 + 60 * t_) / SR) * np.exp(-t_ * 5), 0.25)   # clonc de la balanza
+add(sfx, W('l06c', 16) - 0.08, fx['cash'], 0.7)
+# escalera: un salto por escalón
+for i in (0, 7, 10):
+    at = W('l12b', i) - 0.15 if i else cut('l12b') - 0.1
+    add(sfx, max(at, cut('l12b')), pop(300), 0.3)
+    add(sfx, max(at, cut('l12b')) + 0.38, kick(), 0.35)
+# calendario de 30 ✓
+tEnd = W('l13b', 12); a = cut('l13b')
+for k in range(1, 31):
+    at = a + 0.1 + (tEnd - a - 0.1) * np.sqrt(k / 30)
+    add(sfx, at, pop(700 + k * 15), 0.12)
+add(sfx, tEnd, fx['shimmer'][: int(2 * SR)] * np.linspace(1, 0, int(2 * SR))[:, None], 0.5)
+# arranca el LUNES, aparece HOY
+add(sfx, W('l13c', 6) - 0.05, fx['tear'], 1.0)
+add(sfx, W('l13c', 6) + 0.15, pop(520), 0.35)
 
 # ---------- voz + mezcla ----------
 voz = load(os.path.join(B, 'ep1_voz.wav'))
