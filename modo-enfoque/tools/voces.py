@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+"""Voces del narrador (acento mexicano, Microsoft neural vía edge-tts) con tiempos palabra a palabra.
+
+Uso (desde modo-enfoque/):  python3 tools/voces.py ep1
+Salida:
+  voces/<ep>_lNN.mp3                 cada frase
+  build/<ep>_voz.wav                 narración completa colocada en su tiempo
+  remotion/src/<ep>_timeline.json    frases y palabras con tiempos (para escenas y subtítulos)
+"""
+import asyncio, json, os, subprocess, sys
+import certifi
+# En la nube el tráfico pasa por un proxy con su propia CA
+if os.path.exists('/root/.ccr/ca-bundle.crt'):
+    certifi.where = lambda: '/root/.ccr/ca-bundle.crt'
+import edge_tts
+import numpy as np
+
+BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
+SR = 44100
+VOZ = 'es-MX-JorgeNeural'
+
+EPISODIOS = {
+    # (id, texto, pausa_despues_s, rate, pitch)
+    'ep1': [
+        ('l01', 'Mañana empiezo.', 0.9, '-12%', '-6Hz'),
+        ('l02', 'Lo dijiste el lunes.', 0.35, '-6%', '-5Hz'),
+        ('l03', 'Lo dijiste el martes.', 0.35, '-6%', '-5Hz'),
+        ('l04', 'Y lo dijiste... hace un año.', 0.9, '-10%', '-6Hz'),
+        ('l05', 'Porque hoy siempre hay algo más fácil.', 0.45, '-6%', '-5Hz'),
+        ('l06', 'Un video más. Una partida más. Cinco minutitos más.', 0.9, '-4%', '-5Hz'),
+        ('l07', 'Y mientras tanto, la persona que querías ser... te espera.', 0.6, '-10%', '-6Hz'),
+        ('l08', 'Cada vez que dices mañana, se aleja un poquito.', 1.3, '-10%', '-7Hz'),
+        ('l09', 'Pero escucha esto.', 0.8, '-8%', '-6Hz'),
+        ('l10', 'No necesitas motivación. Necesitas empezar ridículamente pequeño.', 0.6, '-6%', '-5Hz'),
+        ('l11', 'Una página. Una flexión. Un minuto.', 0.6, '-8%', '-5Hz'),
+        ('l12', 'Porque el que empieza pequeño... ya no está en cero.', 0.8, '-8%', '-5Hz'),
+        ('l13', 'Día uno. Día siete. Día treinta.', 0.8, '-8%', '-5Hz'),
+        ('l14', 'El mañana perfecto no existe. Solo existe hoy.', 0.9, '-10%', '-6Hz'),
+        ('l15', '¿Qué vas a empezar hoy? Escríbelo en los comentarios.', 1.6, '-4%', '-4Hz'),
+    ],
+}
+INICIO = 0.5  # segundos de aire antes de la primera frase
+
+
+async def tts(texto, rate, pitch, dst):
+    c = edge_tts.Communicate(texto, VOZ, rate=rate, pitch=pitch, boundary='WordBoundary')
+    audio, palabras = bytearray(), []
+    async for ch in c.stream():
+        if ch['type'] == 'audio':
+            audio += ch['data']
+        elif ch['type'] == 'WordBoundary':
+            palabras.append({'w': ch['text'], 't': ch['offset'] / 1e7, 'e': (ch['offset'] + ch['duration']) / 1e7})
+    open(dst, 'wb').write(audio)
+    return palabras
+
+
+def decode(path):
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-f', 's16le', '-ac', '1', '-ar', str(SR), '-'],
+                         capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.int16).astype(np.float32) / 32768
+
+
+def main(ep):
+    lineas = EPISODIOS[ep]
+    os.makedirs(os.path.join(BASE, 'voces'), exist_ok=True)
+    os.makedirs(os.path.join(BASE, 'build'), exist_ok=True)
+    t, pistas, timeline = INICIO, [], []
+    for lid, texto, pausa, rate, pitch in lineas:
+        mp3 = os.path.join(BASE, 'voces', f'{ep}_{lid}.mp3')
+        palabras = asyncio.run(tts(texto, rate, pitch, mp3))
+        a = decode(mp3)
+        # recorta silencio inicial/final del TTS para que las pausas sean las del guion
+        nz = np.where(np.abs(a) > 0.01)[0]
+        s0, s1 = max(0, nz[0] - int(.03 * SR)), min(len(a), nz[-1] + int(.12 * SR))
+        a = a[s0:s1]
+        off = s0 / SR
+        dur = len(a) / SR
+        # la puntuación pegada a la palabra para el subtítulo
+        toks = texto.replace('...', '…').split()
+        ws = []
+        for i, p in enumerate(palabras):
+            w = toks[i] if i < len(toks) else p['w']
+            ws.append({'w': w, 't': round(t + p['t'] - off, 3), 'e': round(t + p['e'] - off, 3)})
+        if len(palabras) != len(toks):
+            print(f'  aviso {lid}: {len(palabras)} límites vs {len(toks)} palabras', file=sys.stderr)
+        timeline.append({'id': lid, 'text': texto, 'start': round(t, 3), 'end': round(t + dur, 3), 'words': ws})
+        pistas.append((t, a))
+        print(f'{lid} {t:6.2f}-{t + dur:6.2f}  {texto}')
+        t += dur + pausa
+    total = t
+    mix = np.zeros(int((total + 0.5) * SR), np.float32)
+    for st, a in pistas:
+        i = int(st * SR); mix[i:i + len(a)] += a
+    mix = mix / max(1e-6, np.abs(mix).max()) * 0.89
+    wav = os.path.join(BASE, 'build', f'{ep}_voz.wav')
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', wav],
+                   input=mix.tobytes(), check=True)
+    json.dump({'duration': round(total, 3), 'lines': timeline},
+              open(os.path.join(BASE, 'remotion', 'src', f'{ep}_timeline.json'), 'w'), ensure_ascii=False, indent=1)
+    print(f'total {total:.2f}s')
+
+
+if __name__ == '__main__':
+    main(sys.argv[1] if len(sys.argv) > 1 else 'ep1')
