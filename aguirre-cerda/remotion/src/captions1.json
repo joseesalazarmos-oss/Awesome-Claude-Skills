@@ -1,0 +1,1163 @@
+[
+{
+"start": 0.102,
+"end": 1.48,
+"words": [
+{
+"w": "Le",
+"t": 0.102,
+"e": 0.231,
+"hl": false,
+"brk": false
+},
+{
+"w": "decían",
+"t": 0.256,
+"e": 0.604,
+"hl": false,
+"brk": false
+},
+{
+"w": "Don",
+"t": 0.656,
+"e": 0.849,
+"hl": true,
+"brk": false
+},
+{
+"w": "Tinto…",
+"t": 0.862,
+"e": 1.223,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 1.48,
+"end": 3.169,
+"words": [
+{
+"w": "y",
+"t": 1.48,
+"e": 1.544,
+"hl": false,
+"brk": false
+},
+{
+"w": "llegó",
+"t": 1.583,
+"e": 1.854,
+"hl": false,
+"brk": false
+},
+{
+"w": "a",
+"t": 1.854,
+"e": 1.918,
+"hl": false,
+"brk": false
+},
+{
+"w": "ser",
+"t": 1.931,
+"e": 2.111,
+"hl": false,
+"brk": false
+},
+{
+"w": "uno",
+"t": 2.138,
+"e": 2.318,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 2.344,
+"e": 2.421,
+"hl": false,
+"brk": false
+},
+{
+"w": "los",
+"t": 2.447,
+"e": 2.563,
+"hl": false,
+"brk": false
+},
+{
+"w": "presidentes",
+"t": 2.627,
+"e": 3.142,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 3.169,
+"end": 4.954,
+"words": [
+{
+"w": "más",
+"t": 3.169,
+"e": 3.324,
+"hl": false,
+"brk": false
+},
+{
+"w": "recordados",
+"t": 3.323,
+"e": 3.877,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 3.916,
+"e": 3.993,
+"hl": false,
+"brk": false
+},
+{
+"w": "Chile.",
+"t": 4.058,
+"e": 4.354,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 5.284,
+"end": 6.224,
+"words": [
+{
+"w": "Pedro",
+"t": 5.284,
+"e": 5.555,
+"hl": true,
+"brk": false
+},
+{
+"w": "Aguirre",
+"t": 5.554,
+"e": 5.876,
+"hl": true,
+"brk": false
+},
+{
+"w": "Cerda",
+"t": 5.902,
+"e": 6.198,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 6.224,
+"end": 8.286,
+"words": [
+{
+"w": "nació",
+"t": 6.224,
+"e": 6.507,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 6.508,
+"e": 6.572,
+"hl": false,
+"brk": false
+},
+{
+"w": "1879,",
+"t": 6.624,
+"e": 8.054,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 8.286,
+"end": 9.046,
+"words": [
+{
+"w": "en",
+"t": 8.286,
+"e": 8.441,
+"hl": false,
+"brk": false
+},
+{
+"w": "Pocuro,",
+"t": 8.454,
+"e": 8.866,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 9.046,
+"end": 10.232,
+"words": [
+{
+"w": "cerca",
+"t": 9.046,
+"e": 9.394,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 9.42,
+"e": 9.484,
+"hl": false,
+"brk": false
+},
+{
+"w": "Los",
+"t": 9.51,
+"e": 9.69,
+"hl": false,
+"brk": false
+},
+{
+"w": "Andes,",
+"t": 9.691,
+"e": 10.039,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 10.232,
+"end": 12.185,
+"words": [
+{
+"w": "en",
+"t": 10.232,
+"e": 10.348,
+"hl": false,
+"brk": false
+},
+{
+"w": "una",
+"t": 10.361,
+"e": 10.529,
+"hl": false,
+"brk": false
+},
+{
+"w": "familia",
+"t": 10.541,
+"e": 10.941,
+"hl": false,
+"brk": false
+},
+{
+"w": "campesina.",
+"t": 10.992,
+"e": 11.585,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 12.5,
+"end": 13.647,
+"words": [
+{
+"w": "Quedó",
+"t": 12.5,
+"e": 12.745,
+"hl": false,
+"brk": false
+},
+{
+"w": "huérfano",
+"t": 12.784,
+"e": 13.171,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 13.196,
+"e": 13.273,
+"hl": false,
+"brk": false
+},
+{
+"w": "padre",
+"t": 13.363,
+"e": 13.621,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 13.647,
+"end": 14.904,
+"words": [
+{
+"w": "siendo",
+"t": 13.647,
+"e": 13.956,
+"hl": false,
+"brk": false
+},
+{
+"w": "niño.",
+"t": 13.995,
+"e": 14.304,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 15.219,
+"end": 16.869,
+"words": [
+{
+"w": "Estudió",
+"t": 15.219,
+"e": 15.644,
+"hl": false,
+"brk": false
+},
+{
+"w": "para",
+"t": 15.722,
+"e": 15.877,
+"hl": false,
+"brk": false
+},
+{
+"w": "ser",
+"t": 15.889,
+"e": 16.069,
+"hl": false,
+"brk": false
+},
+{
+"w": "profesor,",
+"t": 16.134,
+"e": 16.611,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 16.869,
+"end": 19.002,
+"words": [
+{
+"w": "y",
+"t": 16.869,
+"e": 16.933,
+"hl": false,
+"brk": false
+},
+{
+"w": "también",
+"t": 16.997,
+"e": 17.306,
+"hl": false,
+"brk": false
+},
+{
+"w": "se",
+"t": 17.32,
+"e": 17.436,
+"hl": false,
+"brk": false
+},
+{
+"w": "tituló",
+"t": 17.5,
+"e": 17.848,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 17.874,
+"e": 17.938,
+"hl": false,
+"brk": false
+},
+{
+"w": "abogado.",
+"t": 17.951,
+"e": 18.402,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 19.356,
+"end": 20.825,
+"words": [
+{
+"w": "Hizo",
+"t": 19.356,
+"e": 19.588,
+"hl": false,
+"brk": false
+},
+{
+"w": "clases",
+"t": 19.652,
+"e": 20.0,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 20.0,
+"e": 20.064,
+"hl": false,
+"brk": false
+},
+{
+"w": "liceos,",
+"t": 20.09,
+"e": 20.541,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 20.825,
+"end": 22.023,
+"words": [
+{
+"w": "y",
+"t": 20.825,
+"e": 20.889,
+"hl": false,
+"brk": false
+},
+{
+"w": "nunca",
+"t": 20.915,
+"e": 21.198,
+"hl": false,
+"brk": false
+},
+{
+"w": "dejó",
+"t": 21.224,
+"e": 21.469,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 21.495,
+"e": 21.559,
+"hl": false,
+"brk": false
+},
+{
+"w": "pensar",
+"t": 21.624,
+"e": 21.959,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 22.023,
+"end": 23.28,
+"words": [
+{
+"w": "como",
+"t": 22.023,
+"e": 22.191,
+"hl": false,
+"brk": false
+},
+{
+"w": "maestro.",
+"t": 22.216,
+"e": 22.68,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 23.608,
+"end": 25.296,
+"words": [
+{
+"w": "En",
+"t": 23.608,
+"e": 23.763,
+"hl": false,
+"brk": false
+},
+{
+"w": "1918,",
+"t": 23.814,
+"e": 25.038,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 25.296,
+"end": 27.268,
+"words": [
+{
+"w": "como",
+"t": 25.296,
+"e": 25.489,
+"hl": false,
+"brk": false
+},
+{
+"w": "ministro",
+"t": 25.515,
+"e": 25.927,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 25.966,
+"e": 26.018,
+"hl": false,
+"brk": false
+},
+{
+"w": "Instrucción",
+"t": 26.044,
+"e": 26.585,
+"hl": true,
+"brk": false
+},
+{
+"w": "Pública,",
+"t": 26.624,
+"e": 27.049,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 27.268,
+"end": 28.673,
+"words": [
+{
+"w": "nombró",
+"t": 27.268,
+"e": 27.603,
+"hl": false,
+"brk": false
+},
+{
+"w": "a",
+"t": 27.616,
+"e": 27.642,
+"hl": false,
+"brk": false
+},
+{
+"w": "una",
+"t": 27.668,
+"e": 27.836,
+"hl": false,
+"brk": false
+},
+{
+"w": "joven",
+"t": 27.861,
+"e": 28.183,
+"hl": false,
+"brk": false
+},
+{
+"w": "profesora",
+"t": 28.183,
+"e": 28.621,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 28.673,
+"end": 29.974,
+"words": [
+{
+"w": "como",
+"t": 28.673,
+"e": 28.841,
+"hl": false,
+"brk": false
+},
+{
+"w": "directora",
+"t": 28.879,
+"e": 29.356,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 29.381,
+"e": 29.471,
+"hl": false,
+"brk": false
+},
+{
+"w": "un",
+"t": 29.497,
+"e": 29.6,
+"hl": false,
+"brk": false
+},
+{
+"w": "liceo",
+"t": 29.626,
+"e": 29.948,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 29.974,
+"end": 31.095,
+"words": [
+{
+"w": "en",
+"t": 29.974,
+"e": 30.116,
+"hl": false,
+"brk": false
+},
+{
+"w": "Punta",
+"t": 30.142,
+"e": 30.4,
+"hl": true,
+"brk": false
+},
+{
+"w": "Arenas:",
+"t": 30.412,
+"e": 30.85,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 31.095,
+"end": 32.572,
+"words": [
+{
+"w": "Gabriela",
+"t": 31.095,
+"e": 31.495,
+"hl": true,
+"brk": false
+},
+{
+"w": "Mistral.",
+"t": 31.521,
+"e": 31.972,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 32.874,
+"end": 33.608,
+"words": [
+{
+"w": "Lo",
+"t": 32.874,
+"e": 33.003,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 33.028,
+"e": 33.105,
+"hl": false,
+"brk": false
+},
+{
+"w": "Don",
+"t": 33.131,
+"e": 33.324,
+"hl": true,
+"brk": false
+},
+{
+"w": "Tinto",
+"t": 33.35,
+"e": 33.582,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 33.608,
+"end": 34.961,
+"words": [
+{
+"w": "venía",
+"t": 33.608,
+"e": 33.904,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 33.918,
+"e": 33.995,
+"hl": false,
+"brk": false
+},
+{
+"w": "su",
+"t": 34.008,
+"e": 34.124,
+"hl": false,
+"brk": false
+},
+{
+"w": "piel",
+"t": 34.188,
+"e": 34.343,
+"hl": false,
+"brk": false
+},
+{
+"w": "morena…",
+"t": 34.369,
+"e": 34.794,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 34.961,
+"end": 36.386,
+"words": [
+{
+"w": "y",
+"t": 34.961,
+"e": 35.013,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 35.052,
+"e": 35.142,
+"hl": false,
+"brk": false
+},
+{
+"w": "sus",
+"t": 35.155,
+"e": 35.335,
+"hl": false,
+"brk": false
+},
+{
+"w": "viñas.",
+"t": 35.374,
+"e": 35.786,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 36.74,
+"end": 38.235,
+"words": [
+{
+"w": "En",
+"t": 36.74,
+"e": 36.895,
+"hl": false,
+"brk": false
+},
+{
+"w": "1938",
+"t": 36.946,
+"e": 38.209,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 38.235,
+"end": 39.021,
+"words": [
+{
+"w": "fue",
+"t": 38.235,
+"e": 38.39,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 38.402,
+"e": 38.479,
+"hl": false,
+"brk": false
+},
+{
+"w": "candidato",
+"t": 38.518,
+"e": 38.995,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 39.021,
+"end": 40.232,
+"words": [
+{
+"w": "del",
+"t": 39.021,
+"e": 39.15,
+"hl": false,
+"brk": false
+},
+{
+"w": "Frente",
+"t": 39.175,
+"e": 39.446,
+"hl": true,
+"brk": false
+},
+{
+"w": "Popular,",
+"t": 39.51,
+"e": 39.935,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 40.232,
+"end": 41.366,
+"words": [
+{
+"w": "con",
+"t": 40.232,
+"e": 40.348,
+"hl": false,
+"brk": false
+},
+{
+"w": "un",
+"t": 40.348,
+"e": 40.464,
+"hl": false,
+"brk": false
+},
+{
+"w": "lema",
+"t": 40.49,
+"e": 40.709,
+"hl": false,
+"brk": false
+},
+{
+"w": "simple:",
+"t": 40.722,
+"e": 41.134,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 41.366,
+"end": 43.191,
+"words": [
+{
+"w": "pan,",
+"t": 41.366,
+"e": 41.585,
+"hl": true,
+"brk": true
+},
+{
+"w": "techo",
+"t": 41.804,
+"e": 42.075,
+"hl": true,
+"brk": false
+},
+{
+"w": "y",
+"t": 42.126,
+"e": 42.178,
+"hl": false,
+"brk": false
+},
+{
+"w": "abrigo.",
+"t": 42.191,
+"e": 42.591,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 43.518,
+"end": 44.407,
+"words": [
+{
+"w": "Ganó",
+"t": 43.518,
+"e": 43.827,
+"hl": false,
+"brk": false
+},
+{
+"w": "por",
+"t": 43.892,
+"e": 43.995,
+"hl": false,
+"brk": false
+},
+{
+"w": "apenas",
+"t": 43.995,
+"e": 44.382,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 44.407,
+"end": 46.167,
+"words": [
+{
+"w": "unos",
+"t": 44.407,
+"e": 44.6,
+"hl": false,
+"brk": false
+},
+{
+"w": "cuatro",
+"t": 44.652,
+"e": 44.897,
+"hl": true,
+"brk": false
+},
+{
+"w": "mil",
+"t": 44.936,
+"e": 45.104,
+"hl": true,
+"brk": false
+},
+{
+"w": "votos.",
+"t": 45.155,
+"e": 45.567,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 46.533,
+"end": 47.642,
+"words": [
+{
+"w": "En",
+"t": 46.533,
+"e": 46.662,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 46.701,
+"e": 46.778,
+"hl": false,
+"brk": false
+},
+{
+"w": "parte",
+"t": 46.856,
+"e": 47.114,
+"hl": false,
+"brk": false
+},
+{
+"w": "dos:",
+"t": 47.139,
+"e": 47.422,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 47.642,
+"end": 48.595,
+"words": [
+{
+"w": "un",
+"t": 47.642,
+"e": 47.81,
+"hl": false,
+"brk": false
+},
+{
+"w": "terremoto,",
+"t": 47.822,
+"e": 48.363,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 48.595,
+"end": 50.245,
+"words": [
+{
+"w": "un",
+"t": 48.595,
+"e": 48.724,
+"hl": false,
+"brk": false
+},
+{
+"w": "barco",
+"t": 48.763,
+"e": 49.046,
+"hl": true,
+"brk": false
+},
+{
+"w": "lleno",
+"t": 49.085,
+"e": 49.291,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 49.317,
+"e": 49.394,
+"hl": false,
+"brk": false
+},
+{
+"w": "refugiados…",
+"t": 49.42,
+"e": 50.051,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 50.245,
+"end": 51.657,
+"words": [
+{
+"w": "y",
+"t": 50.245,
+"e": 50.322,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 50.348,
+"e": 50.425,
+"hl": false,
+"brk": false
+},
+{
+"w": "Antártica.",
+"t": 50.451,
+"e": 51.057,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 51.972,
+"end": 54.041,
+"words": [
+{
+"w": "Sígueme",
+"t": 51.972,
+"e": 52.41,
+"hl": true,
+"brk": false
+},
+{
+"w": "para",
+"t": 52.487,
+"e": 52.642,
+"hl": false,
+"brk": false
+},
+{
+"w": "no",
+"t": 52.668,
+"e": 52.784,
+"hl": false,
+"brk": false
+},
+{
+"w": "perdértela.",
+"t": 52.848,
+"e": 53.441,
+"hl": false,
+"brk": true
+}
+]
+}
+]
