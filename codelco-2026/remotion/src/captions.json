@@ -1,0 +1,2420 @@
+[
+{
+"start": 0.102,
+"end": 3.053,
+"words": [
+{
+"w": "Codelco",
+"t": 0.102,
+"e": 0.489,
+"hl": true,
+"brk": false
+},
+{
+"w": "perdió",
+"t": 0.565,
+"e": 0.861,
+"hl": false,
+"brk": false
+},
+{
+"w": "377",
+"t": 0.926,
+"e": 1.699,
+"hl": true,
+"brk": false
+},
+{
+"w": "millones",
+"t": 1.699,
+"e": 2.472,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 2.511,
+"e": 2.575,
+"hl": false,
+"brk": false
+},
+{
+"w": "dólares",
+"t": 2.614,
+"e": 3.052,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 3.053,
+"end": 3.748,
+"words": [
+{
+"w": "este",
+"t": 3.053,
+"e": 3.259,
+"hl": false,
+"brk": false
+},
+{
+"w": "año…",
+"t": 3.272,
+"e": 3.53,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 3.748,
+"end": 5.74,
+"words": [
+{
+"w": "a",
+"t": 3.748,
+"e": 3.825,
+"hl": false,
+"brk": false
+},
+{
+"w": "pesar",
+"t": 3.89,
+"e": 4.186,
+"hl": false,
+"brk": false
+},
+{
+"w": "del",
+"t": 4.225,
+"e": 4.367,
+"hl": false,
+"brk": false
+},
+{
+"w": "alza",
+"t": 4.38,
+"e": 4.638,
+"hl": false,
+"brk": false
+},
+{
+"w": "del",
+"t": 4.663,
+"e": 4.766,
+"hl": false,
+"brk": false
+},
+{
+"w": "cobre.",
+"t": 4.831,
+"e": 5.14,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 6.057,
+"end": 7.075,
+"words": [
+{
+"w": "¿Qué",
+"t": 6.057,
+"e": 6.16,
+"hl": false,
+"brk": false
+},
+{
+"w": "le",
+"t": 6.186,
+"e": 6.25,
+"hl": false,
+"brk": false
+},
+{
+"w": "pasa",
+"t": 6.327,
+"e": 6.572,
+"hl": false,
+"brk": false
+},
+{
+"w": "a",
+"t": 6.572,
+"e": 6.636,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 6.637,
+"e": 6.689,
+"hl": false,
+"brk": false
+},
+{
+"w": "empresa",
+"t": 6.701,
+"e": 7.049,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 7.075,
+"end": 8.886,
+"words": [
+{
+"w": "más",
+"t": 7.075,
+"e": 7.255,
+"hl": false,
+"brk": false
+},
+{
+"w": "importante",
+"t": 7.281,
+"e": 7.822,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 7.848,
+"e": 7.938,
+"hl": false,
+"brk": false
+},
+{
+"w": "Chile?",
+"t": 8.003,
+"e": 8.286,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 9.214,
+"end": 11.778,
+"words": [
+{
+"w": "Codelco",
+"t": 9.214,
+"e": 9.588,
+"hl": true,
+"brk": false
+},
+{
+"w": "nació",
+"t": 9.626,
+"e": 9.922,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 9.923,
+"e": 10.0,
+"hl": false,
+"brk": false
+},
+{
+"w": "1976,",
+"t": 10.064,
+"e": 11.507,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 11.778,
+"end": 13.582,
+"words": [
+{
+"w": "tras",
+"t": 11.778,
+"e": 11.946,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 11.985,
+"e": 12.062,
+"hl": false,
+"brk": false
+},
+{
+"w": "nacionalización",
+"t": 12.088,
+"e": 12.848,
+"hl": true,
+"brk": false
+},
+{
+"w": "del",
+"t": 12.887,
+"e": 12.964,
+"hl": false,
+"brk": false
+},
+{
+"w": "cobre,",
+"t": 13.041,
+"e": 13.35,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 13.582,
+"end": 14.884,
+"words": [
+{
+"w": "y",
+"t": 13.582,
+"e": 13.646,
+"hl": false,
+"brk": false
+},
+{
+"w": "por",
+"t": 13.724,
+"e": 13.814,
+"hl": false,
+"brk": false
+},
+{
+"w": "décadas",
+"t": 13.853,
+"e": 14.265,
+"hl": false,
+"brk": false
+},
+{
+"w": "fue",
+"t": 14.291,
+"e": 14.42,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 14.446,
+"e": 14.523,
+"hl": false,
+"brk": false
+},
+{
+"w": "mayor",
+"t": 14.549,
+"e": 14.82,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 14.884,
+"end": 16.901,
+"words": [
+{
+"w": "productora",
+"t": 14.884,
+"e": 15.361,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 15.387,
+"e": 15.464,
+"hl": false,
+"brk": false
+},
+{
+"w": "cobre",
+"t": 15.541,
+"e": 15.773,
+"hl": true,
+"brk": false
+},
+{
+"w": "del",
+"t": 15.799,
+"e": 15.928,
+"hl": false,
+"brk": false
+},
+{
+"w": "mundo.",
+"t": 15.966,
+"e": 16.301,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 17.216,
+"end": 19.918,
+"words": [
+{
+"w": "Sus",
+"t": 17.216,
+"e": 17.461,
+"hl": false,
+"brk": false
+},
+{
+"w": "aportes",
+"t": 17.461,
+"e": 17.912,
+"hl": false,
+"brk": false
+},
+{
+"w": "ayudan",
+"t": 17.912,
+"e": 18.247,
+"hl": false,
+"brk": false
+},
+{
+"w": "a",
+"t": 18.247,
+"e": 18.299,
+"hl": false,
+"brk": false
+},
+{
+"w": "financiar",
+"t": 18.325,
+"e": 18.815,
+"hl": false,
+"brk": false
+},
+{
+"w": "al",
+"t": 18.814,
+"e": 18.904,
+"hl": false,
+"brk": false
+},
+{
+"w": "Estado.",
+"t": 18.918,
+"e": 19.318,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 20.271,
+"end": 21.688,
+"words": [
+{
+"w": "Hoy",
+"t": 20.271,
+"e": 20.413,
+"hl": false,
+"brk": false
+},
+{
+"w": "vive",
+"t": 20.464,
+"e": 20.722,
+"hl": false,
+"brk": false
+},
+{
+"w": "uno",
+"t": 20.735,
+"e": 20.903,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 20.928,
+"e": 21.005,
+"hl": false,
+"brk": false
+},
+{
+"w": "sus",
+"t": 21.018,
+"e": 21.173,
+"hl": false,
+"brk": false
+},
+{
+"w": "momentos",
+"t": 21.211,
+"e": 21.649,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 21.688,
+"end": 23.088,
+"words": [
+{
+"w": "más",
+"t": 21.688,
+"e": 21.83,
+"hl": false,
+"brk": false
+},
+{
+"w": "difíciles.",
+"t": 21.869,
+"e": 22.488,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 23.428,
+"end": 24.588,
+"words": [
+{
+"w": "Entre",
+"t": 23.428,
+"e": 23.686,
+"hl": false,
+"brk": false
+},
+{
+"w": "enero",
+"t": 23.698,
+"e": 23.943,
+"hl": false,
+"brk": false
+},
+{
+"w": "y",
+"t": 23.982,
+"e": 24.021,
+"hl": false,
+"brk": false
+},
+{
+"w": "septiembre",
+"t": 24.046,
+"e": 24.523,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 24.588,
+"end": 27.603,
+"words": [
+{
+"w": "produjo",
+"t": 24.588,
+"e": 24.949,
+"hl": false,
+"brk": false
+},
+{
+"w": "853",
+"t": 24.948,
+"e": 25.625,
+"hl": true,
+"brk": false
+},
+{
+"w": "mil",
+"t": 25.625,
+"e": 26.302,
+"hl": false,
+"brk": false
+},
+{
+"w": "toneladas",
+"t": 26.366,
+"e": 26.843,
+"hl": false,
+"brk": false
+},
+{
+"w": "propias,",
+"t": 26.92,
+"e": 27.345,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 27.603,
+"end": 28.84,
+"words": [
+{
+"w": "un",
+"t": 27.603,
+"e": 27.706,
+"hl": false,
+"brk": false
+},
+{
+"w": "9",
+"t": 27.719,
+"e": 27.938,
+"hl": true,
+"brk": false
+},
+{
+"w": "por",
+"t": 28.015,
+"e": 28.131,
+"hl": false,
+"brk": false
+},
+{
+"w": "ciento",
+"t": 28.144,
+"e": 28.453,
+"hl": false,
+"brk": false
+},
+{
+"w": "menos",
+"t": 28.479,
+"e": 28.775,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 28.84,
+"end": 30.342,
+"words": [
+{
+"w": "que",
+"t": 28.84,
+"e": 28.917,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 28.943,
+"e": 29.059,
+"hl": false,
+"brk": false
+},
+{
+"w": "año",
+"t": 29.059,
+"e": 29.265,
+"hl": false,
+"brk": false
+},
+{
+"w": "pasado.",
+"t": 29.33,
+"e": 29.742,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 30.67,
+"end": 32.217,
+"words": [
+{
+"w": "Y",
+"t": 30.67,
+"e": 30.773,
+"hl": false,
+"brk": false
+},
+{
+"w": "producir",
+"t": 30.838,
+"e": 31.276,
+"hl": false,
+"brk": false
+},
+{
+"w": "le",
+"t": 31.289,
+"e": 31.353,
+"hl": false,
+"brk": false
+},
+{
+"w": "cuesta",
+"t": 31.418,
+"e": 31.701,
+"hl": false,
+"brk": false
+},
+{
+"w": "más:",
+"t": 31.727,
+"e": 32.01,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 32.217,
+"end": 34.84,
+"words": [
+{
+"w": "su",
+"t": 32.217,
+"e": 32.346,
+"hl": false,
+"brk": false
+},
+{
+"w": "costo",
+"t": 32.41,
+"e": 32.668,
+"hl": false,
+"brk": false
+},
+{
+"w": "directo",
+"t": 32.706,
+"e": 33.041,
+"hl": false,
+"brk": false
+},
+{
+"w": "subió",
+"t": 33.054,
+"e": 33.376,
+"hl": false,
+"brk": false
+},
+{
+"w": "10",
+"t": 33.415,
+"e": 33.634,
+"hl": true,
+"brk": false
+},
+{
+"w": "por",
+"t": 33.711,
+"e": 33.814,
+"hl": false,
+"brk": false
+},
+{
+"w": "ciento.",
+"t": 33.84,
+"e": 34.24,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 35.155,
+"end": 37.075,
+"words": [
+{
+"w": "El",
+"t": 35.155,
+"e": 35.31,
+"hl": false,
+"brk": false
+},
+{
+"w": "golpe",
+"t": 35.335,
+"e": 35.606,
+"hl": false,
+"brk": false
+},
+{
+"w": "más",
+"t": 35.631,
+"e": 35.799,
+"hl": false,
+"brk": false
+},
+{
+"w": "fuerte",
+"t": 35.825,
+"e": 36.134,
+"hl": false,
+"brk": false
+},
+{
+"w": "fue",
+"t": 36.16,
+"e": 36.289,
+"hl": false,
+"brk": false
+},
+{
+"w": "contable:",
+"t": 36.34,
+"e": 36.791,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 37.075,
+"end": 38.608,
+"words": [
+{
+"w": "castigó",
+"t": 37.075,
+"e": 37.449,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 37.461,
+"e": 37.513,
+"hl": false,
+"brk": false
+},
+{
+"w": "valor",
+"t": 37.552,
+"e": 37.797,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 37.835,
+"e": 37.925,
+"hl": false,
+"brk": false
+},
+{
+"w": "sus",
+"t": 37.938,
+"e": 38.131,
+"hl": false,
+"brk": false
+},
+{
+"w": "activos",
+"t": 38.131,
+"e": 38.608,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 38.608,
+"end": 41.759,
+"words": [
+{
+"w": "en",
+"t": 38.608,
+"e": 38.685,
+"hl": false,
+"brk": false
+},
+{
+"w": "más",
+"t": 38.737,
+"e": 38.879,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 38.918,
+"e": 38.97,
+"hl": false,
+"brk": false
+},
+{
+"w": "4.800",
+"t": 39.046,
+"e": 39.774,
+"hl": true,
+"brk": false
+},
+{
+"w": "millones",
+"t": 39.774,
+"e": 40.502,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 40.541,
+"e": 40.605,
+"hl": false,
+"brk": false
+},
+{
+"w": "dólares.",
+"t": 40.644,
+"e": 41.159,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 42.113,
+"end": 43.853,
+"words": [
+{
+"w": "Por",
+"t": 42.113,
+"e": 42.281,
+"hl": false,
+"brk": false
+},
+{
+"w": "eso,",
+"t": 42.281,
+"e": 42.577,
+"hl": false,
+"brk": true
+},
+{
+"w": "aunque",
+"t": 42.822,
+"e": 43.067,
+"hl": false,
+"brk": false
+},
+{
+"w": "su",
+"t": 43.08,
+"e": 43.196,
+"hl": false,
+"brk": false
+},
+{
+"w": "Ebitda",
+"t": 43.222,
+"e": 43.841,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 43.853,
+"end": 45.09,
+"words": [
+{
+"w": "subió",
+"t": 43.853,
+"e": 44.162,
+"hl": false,
+"brk": false
+},
+{
+"w": "80",
+"t": 44.175,
+"e": 44.523,
+"hl": true,
+"brk": false
+},
+{
+"w": "por",
+"t": 44.6,
+"e": 44.716,
+"hl": false,
+"brk": false
+},
+{
+"w": "ciento",
+"t": 44.742,
+"e": 45.064,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 45.09,
+"end": 48.235,
+"words": [
+{
+"w": "y",
+"t": 45.09,
+"e": 45.129,
+"hl": false,
+"brk": false
+},
+{
+"w": "aportó",
+"t": 45.142,
+"e": 45.529,
+"hl": false,
+"brk": false
+},
+{
+"w": "1.945",
+"t": 45.567,
+"e": 46.521,
+"hl": true,
+"brk": false
+},
+{
+"w": "millones",
+"t": 46.521,
+"e": 47.475,
+"hl": true,
+"brk": false
+},
+{
+"w": "al",
+"t": 47.474,
+"e": 47.564,
+"hl": false,
+"brk": false
+},
+{
+"w": "Fisco,",
+"t": 47.59,
+"e": 47.977,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 48.235,
+"end": 49.981,
+"words": [
+{
+"w": "terminó",
+"t": 48.235,
+"e": 48.583,
+"hl": false,
+"brk": false
+},
+{
+"w": "con",
+"t": 48.647,
+"e": 48.84,
+"hl": false,
+"brk": false
+},
+{
+"w": "pérdidas.",
+"t": 48.853,
+"e": 49.381,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 50.335,
+"end": 51.74,
+"words": [
+{
+"w": "Y",
+"t": 50.335,
+"e": 50.438,
+"hl": false,
+"brk": false
+},
+{
+"w": "su",
+"t": 50.464,
+"e": 50.58,
+"hl": false,
+"brk": false
+},
+{
+"w": "deuda",
+"t": 50.631,
+"e": 50.889,
+"hl": true,
+"brk": false
+},
+{
+"w": "bruta",
+"t": 50.928,
+"e": 51.173,
+"hl": false,
+"brk": false
+},
+{
+"w": "ya",
+"t": 51.211,
+"e": 51.34,
+"hl": false,
+"brk": false
+},
+{
+"w": "supera",
+"t": 51.353,
+"e": 51.727,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 51.74,
+"end": 54.363,
+"words": [
+{
+"w": "los",
+"t": 51.74,
+"e": 51.869,
+"hl": false,
+"brk": false
+},
+{
+"w": "27",
+"t": 51.907,
+"e": 52.294,
+"hl": true,
+"brk": false
+},
+{
+"w": "mil",
+"t": 52.294,
+"e": 52.681,
+"hl": false,
+"brk": false
+},
+{
+"w": "millones",
+"t": 52.719,
+"e": 53.119,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 53.157,
+"e": 53.221,
+"hl": false,
+"brk": false
+},
+{
+"w": "dólares.",
+"t": 53.26,
+"e": 53.763,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 54.717,
+"end": 56.559,
+"words": [
+{
+"w": "Detrás",
+"t": 54.717,
+"e": 55.168,
+"hl": false,
+"brk": false
+},
+{
+"w": "hay",
+"t": 55.167,
+"e": 55.244,
+"hl": false,
+"brk": false
+},
+{
+"w": "minas",
+"t": 55.283,
+"e": 55.566,
+"hl": false,
+"brk": false
+},
+{
+"w": "envejecidas,",
+"t": 55.567,
+"e": 56.276,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 56.559,
+"end": 57.268,
+"words": [
+{
+"w": "con",
+"t": 56.559,
+"e": 56.675,
+"hl": false,
+"brk": false
+},
+{
+"w": "menos",
+"t": 56.727,
+"e": 56.972,
+"hl": true,
+"brk": false
+},
+{
+"w": "cobre",
+"t": 57.023,
+"e": 57.255,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 57.268,
+"end": 58.853,
+"words": [
+{
+"w": "en",
+"t": 57.268,
+"e": 57.41,
+"hl": false,
+"brk": false
+},
+{
+"w": "cada",
+"t": 57.423,
+"e": 57.603,
+"hl": false,
+"brk": false
+},
+{
+"w": "tonelada",
+"t": 57.667,
+"e": 58.079,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 58.106,
+"e": 58.209,
+"hl": false,
+"brk": false
+},
+{
+"w": "roca,",
+"t": 58.247,
+"e": 58.621,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 58.853,
+"end": 60.477,
+"words": [
+{
+"w": "y",
+"t": 58.853,
+"e": 58.917,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 58.943,
+"e": 59.033,
+"hl": false,
+"brk": false
+},
+{
+"w": "tragedia",
+"t": 59.085,
+"e": 59.536,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 59.562,
+"e": 59.626,
+"hl": false,
+"brk": false
+},
+{
+"w": "El",
+"t": 59.691,
+"e": 59.794,
+"hl": false,
+"brk": false
+},
+{
+"w": "Teniente:",
+"t": 59.807,
+"e": 60.258,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 60.477,
+"end": 62.358,
+"words": [
+{
+"w": "en",
+"t": 60.477,
+"e": 60.645,
+"hl": false,
+"brk": false
+},
+{
+"w": "julio",
+"t": 60.657,
+"e": 61.147,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 61.147,
+"e": 61.637,
+"hl": false,
+"brk": false
+},
+{
+"w": "2025,",
+"t": 61.637,
+"e": 62.127,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 62.358,
+"end": 64.446,
+"words": [
+{
+"w": "un",
+"t": 62.358,
+"e": 62.474,
+"hl": false,
+"brk": false
+},
+{
+"w": "derrumbe",
+"t": 62.513,
+"e": 62.861,
+"hl": false,
+"brk": false
+},
+{
+"w": "mató",
+"t": 62.899,
+"e": 63.17,
+"hl": false,
+"brk": false
+},
+{
+"w": "a",
+"t": 63.183,
+"e": 63.235,
+"hl": false,
+"brk": false
+},
+{
+"w": "seis",
+"t": 63.247,
+"e": 63.479,
+"hl": true,
+"brk": false
+},
+{
+"w": "trabajadores,",
+"t": 63.544,
+"e": 64.24,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 64.446,
+"end": 66.863,
+"words": [
+{
+"w": "y",
+"t": 64.446,
+"e": 64.51,
+"hl": false,
+"brk": false
+},
+{
+"w": "parte",
+"t": 64.626,
+"e": 64.897,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 64.923,
+"e": 65.0,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 65.026,
+"e": 65.103,
+"hl": false,
+"brk": false
+},
+{
+"w": "mina",
+"t": 65.129,
+"e": 65.387,
+"hl": false,
+"brk": false
+},
+{
+"w": "sigue",
+"t": 65.412,
+"e": 65.683,
+"hl": false,
+"brk": false
+},
+{
+"w": "detenida.",
+"t": 65.722,
+"e": 66.263,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 67.191,
+"end": 67.977,
+"words": [
+{
+"w": "En",
+"t": 67.191,
+"e": 67.333,
+"hl": false,
+"brk": false
+},
+{
+"w": "mayo,",
+"t": 67.384,
+"e": 67.693,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 67.977,
+"end": 69.549,
+"words": [
+{
+"w": "el",
+"t": 67.977,
+"e": 68.08,
+"hl": false,
+"brk": false
+},
+{
+"w": "gobierno",
+"t": 68.106,
+"e": 68.493,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 68.518,
+"e": 68.595,
+"hl": false,
+"brk": false
+},
+{
+"w": "José",
+"t": 68.608,
+"e": 68.891,
+"hl": false,
+"brk": false
+},
+{
+"w": "Antonio",
+"t": 68.892,
+"e": 69.304,
+"hl": false,
+"brk": false
+},
+{
+"w": "Kast",
+"t": 69.356,
+"e": 69.511,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 69.549,
+"end": 71.469,
+"words": [
+{
+"w": "cambió",
+"t": 69.549,
+"e": 69.82,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 69.845,
+"e": 69.909,
+"hl": false,
+"brk": false
+},
+{
+"w": "presidencia",
+"t": 69.974,
+"e": 70.489,
+"hl": false,
+"brk": false
+},
+{
+"w": "del",
+"t": 70.515,
+"e": 70.618,
+"hl": false,
+"brk": false
+},
+{
+"w": "directorio:",
+"t": 70.67,
+"e": 71.224,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 71.469,
+"end": 73.028,
+"words": [
+{
+"w": "llegó",
+"t": 71.469,
+"e": 71.688,
+"hl": false,
+"brk": false
+},
+{
+"w": "Bernardo",
+"t": 71.714,
+"e": 72.178,
+"hl": true,
+"brk": false
+},
+{
+"w": "Fontaine,",
+"t": 72.204,
+"e": 72.758,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 73.028,
+"end": 74.265,
+"words": [
+{
+"w": "con",
+"t": 73.028,
+"e": 73.144,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 73.144,
+"e": 73.247,
+"hl": false,
+"brk": false
+},
+{
+"w": "mandato",
+"t": 73.273,
+"e": 73.685,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 73.711,
+"e": 73.788,
+"hl": false,
+"brk": false
+},
+{
+"w": "revisar",
+"t": 73.827,
+"e": 74.252,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 74.265,
+"end": 76.038,
+"words": [
+{
+"w": "las",
+"t": 74.265,
+"e": 74.394,
+"hl": false,
+"brk": false
+},
+{
+"w": "cuentas",
+"t": 74.446,
+"e": 74.768,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 74.807,
+"e": 74.871,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 74.897,
+"e": 74.936,
+"hl": false,
+"brk": false
+},
+{
+"w": "empresa.",
+"t": 74.987,
+"e": 75.438,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 76.353,
+"end": 77.726,
+"words": [
+{
+"w": "¿Y",
+"t": 76.353,
+"e": 76.43,
+"hl": false,
+"brk": false
+},
+{
+"w": "qué",
+"t": 76.495,
+"e": 76.585,
+"hl": false,
+"brk": false
+},
+{
+"w": "se",
+"t": 76.598,
+"e": 76.688,
+"hl": false,
+"brk": false
+},
+{
+"w": "espera?",
+"t": 76.701,
+"e": 77.126,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 78.067,
+"end": 79.672,
+"words": [
+{
+"w": "Las",
+"t": 78.067,
+"e": 78.273,
+"hl": false,
+"brk": false
+},
+{
+"w": "metas",
+"t": 78.299,
+"e": 78.582,
+"hl": false,
+"brk": false
+},
+{
+"w": "bajaron.",
+"t": 78.608,
+"e": 79.072,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 79.987,
+"end": 81.173,
+"words": [
+{
+"w": "La",
+"t": 79.987,
+"e": 80.129,
+"hl": false,
+"brk": false
+},
+{
+"w": "administración",
+"t": 80.142,
+"e": 80.761,
+"hl": false,
+"brk": false
+},
+{
+"w": "anterior",
+"t": 80.76,
+"e": 81.172,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 81.173,
+"end": 83.66,
+"words": [
+{
+"w": "apuntaba",
+"t": 81.173,
+"e": 81.701,
+"hl": false,
+"brk": false
+},
+{
+"w": "a",
+"t": 81.714,
+"e": 81.74,
+"hl": false,
+"brk": false
+},
+{
+"w": "1,7",
+"t": 81.765,
+"e": 82.358,
+"hl": true,
+"brk": false
+},
+{
+"w": "millones",
+"t": 82.358,
+"e": 82.951,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 82.99,
+"e": 83.054,
+"hl": false,
+"brk": false
+},
+{
+"w": "toneladas",
+"t": 83.119,
+"e": 83.66,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 83.66,
+"end": 85.291,
+"words": [
+{
+"w": "hacia",
+"t": 83.66,
+"e": 83.879,
+"hl": false,
+"brk": false
+},
+{
+"w": "2030.",
+"t": 83.905,
+"e": 84.691,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 85.606,
+"end": 88.054,
+"words": [
+{
+"w": "La",
+"t": 85.606,
+"e": 85.761,
+"hl": false,
+"brk": false
+},
+{
+"w": "actual",
+"t": 85.773,
+"e": 85.979,
+"hl": false,
+"brk": false
+},
+{
+"w": "proyecta",
+"t": 86.044,
+"e": 86.431,
+"hl": false,
+"brk": false
+},
+{
+"w": "cerca",
+"t": 86.443,
+"e": 86.778,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 86.804,
+"e": 86.907,
+"hl": false,
+"brk": false
+},
+{
+"w": "1,2",
+"t": 86.933,
+"e": 87.494,
+"hl": true,
+"brk": false
+},
+{
+"w": "millones",
+"t": 87.494,
+"e": 88.055,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 88.054,
+"end": 90.374,
+"words": [
+{
+"w": "en",
+"t": 88.054,
+"e": 88.131,
+"hl": false,
+"brk": false
+},
+{
+"w": "2026",
+"t": 88.196,
+"e": 89.085,
+"hl": false,
+"brk": false
+},
+{
+"w": "y",
+"t": 89.098,
+"e": 89.111,
+"hl": false,
+"brk": false
+},
+{
+"w": "2027,",
+"t": 89.162,
+"e": 90.116,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 90.374,
+"end": 93.564,
+"words": [
+{
+"w": "y",
+"t": 90.374,
+"e": 90.451,
+"hl": false,
+"brk": false
+},
+{
+"w": "unos",
+"t": 90.477,
+"e": 90.962,
+"hl": false,
+"brk": false
+},
+{
+"w": "1,3",
+"t": 90.962,
+"e": 91.447,
+"hl": true,
+"brk": false
+},
+{
+"w": "millones",
+"t": 91.448,
+"e": 91.933,
+"hl": true,
+"brk": false
+},
+{
+"w": "hacia",
+"t": 91.933,
+"e": 92.152,
+"hl": false,
+"brk": false
+},
+{
+"w": "2030.",
+"t": 92.178,
+"e": 92.964,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 93.879,
+"end": 95.722,
+"words": [
+{
+"w": "Codelco",
+"t": 93.879,
+"e": 94.253,
+"hl": true,
+"brk": false
+},
+{
+"w": "prepara",
+"t": 94.304,
+"e": 94.626,
+"hl": false,
+"brk": false
+},
+{
+"w": "un",
+"t": 94.652,
+"e": 94.794,
+"hl": false,
+"brk": false
+},
+{
+"w": "plan",
+"t": 94.807,
+"e": 94.949,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 95.0,
+"e": 95.052,
+"hl": false,
+"brk": false
+},
+{
+"w": "recuperación",
+"t": 95.077,
+"e": 95.708,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 95.722,
+"end": 97.049,
+"words": [
+{
+"w": "centrado",
+"t": 95.722,
+"e": 96.147,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 96.147,
+"e": 96.224,
+"hl": false,
+"brk": false
+},
+{
+"w": "seguridad,",
+"t": 96.237,
+"e": 96.791,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 97.049,
+"end": 98.376,
+"words": [
+{
+"w": "costos",
+"t": 97.049,
+"e": 97.397,
+"hl": true,
+"brk": false
+},
+{
+"w": "y",
+"t": 97.41,
+"e": 97.436,
+"hl": false,
+"brk": false
+},
+{
+"w": "productividad,",
+"t": 97.5,
+"e": 98.131,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 98.376,
+"end": 99.523,
+"words": [
+{
+"w": "y",
+"t": 98.376,
+"e": 98.453,
+"hl": false,
+"brk": false
+},
+{
+"w": "revisará",
+"t": 98.479,
+"e": 98.93,
+"hl": false,
+"brk": false
+},
+{
+"w": "contratos",
+"t": 98.982,
+"e": 99.472,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 99.523,
+"end": 101.701,
+"words": [
+{
+"w": "que",
+"t": 99.523,
+"e": 99.587,
+"hl": false,
+"brk": false
+},
+{
+"w": "representan",
+"t": 99.626,
+"e": 100.206,
+"hl": false,
+"brk": false
+},
+{
+"w": "cerca",
+"t": 100.219,
+"e": 100.567,
+"hl": false,
+"brk": false
+},
+{
+"w": "del",
+"t": 100.593,
+"e": 100.683,
+"hl": false,
+"brk": false
+},
+{
+"w": "40",
+"t": 100.747,
+"e": 101.108,
+"hl": true,
+"brk": false
+},
+{
+"w": "por",
+"t": 101.186,
+"e": 101.302,
+"hl": false,
+"brk": false
+},
+{
+"w": "ciento",
+"t": 101.314,
+"e": 101.662,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 101.701,
+"end": 103.074,
+"words": [
+{
+"w": "de",
+"t": 101.701,
+"e": 101.791,
+"hl": false,
+"brk": false
+},
+{
+"w": "sus",
+"t": 101.804,
+"e": 101.972,
+"hl": false,
+"brk": false
+},
+{
+"w": "costos.",
+"t": 102.023,
+"e": 102.474,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 103.428,
+"end": 105.361,
+"words": [
+{
+"w": "Su",
+"t": 103.428,
+"e": 103.634,
+"hl": false,
+"brk": false
+},
+{
+"w": "gran",
+"t": 103.673,
+"e": 103.841,
+"hl": false,
+"brk": false
+},
+{
+"w": "apuesta",
+"t": 103.84,
+"e": 104.24,
+"hl": false,
+"brk": false
+},
+{
+"w": "nueva",
+"t": 104.265,
+"e": 104.536,
+"hl": false,
+"brk": false
+},
+{
+"w": "es",
+"t": 104.549,
+"e": 104.665,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 104.665,
+"e": 104.729,
+"hl": false,
+"brk": false
+},
+{
+"w": "litio:",
+"t": 104.729,
+"e": 105.09,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 105.361,
+"end": 107.59,
+"words": [
+{
+"w": "con",
+"t": 105.361,
+"e": 105.49,
+"hl": false,
+"brk": false
+},
+{
+"w": "SQM",
+"t": 105.49,
+"e": 106.018,
+"hl": true,
+"brk": false
+},
+{
+"w": "formó",
+"t": 106.044,
+"e": 106.34,
+"hl": false,
+"brk": false
+},
+{
+"w": "NovaAndino",
+"t": 106.379,
+"e": 106.92,
+"hl": true,
+"brk": false
+},
+{
+"w": "Litio,",
+"t": 106.946,
+"e": 107.294,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 107.59,
+"end": 109.704,
+"words": [
+{
+"w": "y",
+"t": 107.59,
+"e": 107.654,
+"hl": false,
+"brk": false
+},
+{
+"w": "desde",
+"t": 107.693,
+"e": 107.912,
+"hl": false,
+"brk": false
+},
+{
+"w": "2031",
+"t": 107.951,
+"e": 108.84,
+"hl": true,
+"brk": false
+},
+{
+"w": "tomará",
+"t": 108.905,
+"e": 109.188,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 109.188,
+"e": 109.252,
+"hl": false,
+"brk": false
+},
+{
+"w": "control",
+"t": 109.304,
+"e": 109.652,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 109.704,
+"end": 112.378,
+"words": [
+{
+"w": "de",
+"t": 109.704,
+"e": 109.756,
+"hl": false,
+"brk": false
+},
+{
+"w": "las",
+"t": 109.794,
+"e": 109.936,
+"hl": false,
+"brk": false
+},
+{
+"w": "operaciones",
+"t": 109.948,
+"e": 110.579,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 110.58,
+"e": 110.657,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 110.657,
+"e": 110.773,
+"hl": false,
+"brk": false
+},
+{
+"w": "Salar",
+"t": 110.773,
+"e": 111.108,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 111.147,
+"e": 111.224,
+"hl": false,
+"brk": false
+},
+{
+"w": "Atacama.",
+"t": 111.263,
+"e": 111.778,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 112.719,
+"end": 115.098,
+"words": [
+{
+"w": "¿Crees",
+"t": 112.719,
+"e": 112.951,
+"hl": false,
+"brk": false
+},
+{
+"w": "que",
+"t": 112.99,
+"e": 113.054,
+"hl": false,
+"brk": false
+},
+{
+"w": "Codelco",
+"t": 113.106,
+"e": 113.493,
+"hl": true,
+"brk": false
+},
+{
+"w": "puede",
+"t": 113.582,
+"e": 113.762,
+"hl": false,
+"brk": false
+},
+{
+"w": "recuperarse?",
+"t": 113.789,
+"e": 114.498,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 115.438,
+"end": 117.185,
+"words": [
+{
+"w": "Te",
+"t": 115.438,
+"e": 115.541,
+"hl": false,
+"brk": false
+},
+{
+"w": "leo",
+"t": 115.567,
+"e": 115.747,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 115.76,
+"e": 115.889,
+"hl": false,
+"brk": false
+},
+{
+"w": "comentarios.",
+"t": 115.889,
+"e": 116.585,
+"hl": true,
+"brk": true
+}
+]
+}
+]
