@@ -43,6 +43,20 @@ EPISODIOS = {
         ('l14', 'El mañana perfecto no existe. Solo existe hoy.', 0.9, '-10%', '-6Hz'),
         ('l15', '¿Qué vas a empezar hoy? Escríbelo en los comentarios.', 1.6, '-4%', '-4Hz'),
     ],
+    'ep2': [
+        ('l01', 'Lo desbloqueas sin pensar.', 0.7, '-10%', '-6Hz'),
+        ('l02', 'Una notificación. Un like. Un video de quince segundos.', 0.6, '-4%', '-5Hz'),
+        ('l03', 'Cada uno te da un chispazo de placer: dopamina.', 0.7, '-6%', '-5Hz'),
+        ('l04', 'Y tu cerebro aprende: ¿para qué esforzarte, si el placer está a un dedo?', 0.7, '-6%', '-5Hz'),
+        ('l05', 'Por eso leer te aburre. Entrenar te pesa. Estudiar te cansa.', 0.7, '-6%', '-5Hz'),
+        ('l06', 'No es que seas débil. Tu cerebro está sobreestimulado.', 1.1, '-8%', '-6Hz'),
+        ('l07', 'Pero el cerebro también puede reiniciarse.', 0.7, '-8%', '-6Hz'),
+        ('l08', 'Deja el celular en otra habitación. Aunque sea una hora.', 0.6, '-6%', '-5Hz'),
+        ('l09', 'Al principio vas a sentir ansiedad. Es normal.', 0.7, '-6%', '-5Hz'),
+        ('l10', 'Pero después... lo simple vuelve a sentirse bien.', 0.8, '-10%', '-6Hz'),
+        ('l11', 'Tú no eres esclavo del celular. Tú decides cuándo lo usas.', 0.8, '-6%', '-5Hz'),
+        ('l12', 'Si hoy aguantas una hora sin él, escribe en los comentarios: yo puedo.', 1.6, '-4%', '-4Hz'),
+    ],
 }
 INICIO = 0.5  # segundos de aire antes de la primera frase
 

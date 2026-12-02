@@ -13,8 +13,8 @@ const LINES = timeline.lines as Line[];
 export const EP1_DURATION = Math.ceil((timeline.duration + 0.35) * 30);
 const wt = (p: SP, i: number) => p.L.words[Math.min(i, p.L.words.length - 1)].t - p.s0;
 
-const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
-const lerpPose = (a: Pose, b: Pose, k: number): Pose => {
+export const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+export const lerpPose = (a: Pose, b: Pose, k: number): Pose => {
   const out: Pose = { ...b };
   (['la', 'ra', 'll', 'rl'] as const).forEach((key) => {
     const A = a[key], B = b[key];
@@ -24,7 +24,7 @@ const lerpPose = (a: Pose, b: Pose, k: number): Pose => {
 };
 
 /** lienzo de cada escena: svg con filtros, empuje de cámara y "pop" de corte */
-const Stage: React.FC<{ bg: string; children: React.ReactNode; push?: number; origin?: [number, number]; text?: React.ReactNode; vignette?: number }> = ({
+export const Stage: React.FC<{ bg: string; children: React.ReactNode; push?: number; origin?: [number, number]; text?: React.ReactNode; vignette?: number }> = ({
   bg, children, push = 0.05, origin = [540, 900], text, vignette,
 }) => {
   const { t, f } = useT();
@@ -48,7 +48,7 @@ const Stage: React.FC<{ bg: string; children: React.ReactNode; push?: number; or
 };
 
 /* ---------- fondos y objetos ---------- */
-const Bedroom: React.FC<{ bed?: boolean; dawn?: number }> = ({ bed = true }) => (
+export const Bedroom: React.FC<{ bed?: boolean; dawn?: number }> = ({ bed = true }) => (
   <g>
     <rect width={1080} height={1920} fill="#1a2034" />
     <rect y={1440} width={1080} height={480} fill="#141828" />
@@ -70,20 +70,20 @@ const Bedroom: React.FC<{ bed?: boolean; dawn?: number }> = ({ bed = true }) => 
     )}
   </g>
 );
-const Blanket: React.FC = () => (
+export const Blanket: React.FC = () => (
   <g>
     <path d="M 110 1150 Q 540 1080 970 1150 L 1000 1450 Q 540 1480 80 1450 Z" fill="#4a5c96" stroke={C.ink} strokeWidth={9} strokeLinejoin="round" />
     <path d="M 150 1250 Q 540 1200 930 1250 M 130 1350 Q 540 1310 950 1350" stroke="#3a4a7e" strokeWidth={14} fill="none" />
     <rect x={60} y={1440} width={960} height={70} rx={20} fill="#3a2a40" stroke={C.ink} strokeWidth={9} />
   </g>
 );
-const Phone: React.FC<{ x: number; y: number; s?: number; rot?: number; screen?: boolean }> = ({ x, y, s = 1, rot = 0, screen }) => (
+export const Phone: React.FC<{ x: number; y: number; s?: number; rot?: number; screen?: boolean }> = ({ x, y, s = 1, rot = 0, screen }) => (
   <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
     <rect x={-44} y={-78} width={88} height={156} rx={16} fill={screen ? '#9fd0ff' : '#23252e'} stroke={C.ink} strokeWidth={7} />
     {!screen && <circle cx={-20} cy={-52} r={9} fill="#11131a" stroke="#3a3d48" strokeWidth={3} />}
   </g>
 );
-const PHONE_POSE: Pose = { la: [-22, 128], ra: [22, -128] };
+export const PHONE_POSE: Pose = { la: [-22, 128], ra: [22, -128] };
 
 /* ---------- escenas ---------- */
 const S1: React.FC<SP> = (p) => {
@@ -108,7 +108,7 @@ const S1: React.FC<SP> = (p) => {
 };
 
 const WEEK = ['LUNES', 'MARTES', 'MIÉRCOLES', 'JUEVES', 'VIERNES', 'SÁBADO', 'DOMINGO'];
-const CalPage: React.FC<{ day: string; num: number | string; note?: string; x?: number; cross?: number }> = ({ day, num, note, cross = 0 }) => (
+export const CalPage: React.FC<{ day: string; num: number | string; note?: string; x?: number; cross?: number }> = ({ day, num, note, cross = 0 }) => (
   <g>
     <rect x={-300} y={-330} width={600} height={700} rx={26} fill={C.paper} stroke={C.ink} strokeWidth={10} />
     <path d="M -300 -304 Q -300 -330 -274 -330 H 274 Q 300 -330 300 -304 V -170 H -300 Z" fill={C.red} stroke={C.ink} strokeWidth={10} strokeLinejoin="round" />
@@ -335,7 +335,7 @@ const Hallway: React.FC<{ door: number; light: number }> = ({ door, light }) => 
     </g>
   );
 };
-const Couch: React.FC = () => (
+export const Couch: React.FC = () => (
   <path d="M -20 1430 Q 300 1380 640 1420 Q 760 1440 760 1520 L 760 1940 L -20 1940 Z" fill="#0a0b12" stroke={C.ink} strokeWidth={8} />
 );
 
@@ -397,8 +397,8 @@ const S9: React.FC<SP> = (p) => {
   );
 };
 
-const STAND_SAD: Pose = { la: [-14, 40], ra: [14, -40] };
-const STAND_POWER: Pose = { la: [-45, 40], ra: [122, 165] };
+export const STAND_SAD: Pose = { la: [-14, 40], ra: [14, -40] };
+export const STAND_POWER: Pose = { la: [-45, 40], ra: [122, 165] };
 const S10: React.FC<SP> = (p) => {
   const { t } = useT();
   const tMot = wt(p, 2), tNec = wt(p, 3), tEmp = wt(p, 4), tPeq = wt(p, 6);
@@ -444,19 +444,19 @@ const S10: React.FC<SP> = (p) => {
 };
 
 /* iconos de las tarjetas */
-const Book = () => (
+export const Book = () => (
   <g>
     <path d="M -80 -50 Q -40 -70 0 -45 Q 40 -70 80 -50 V 55 Q 40 35 0 60 Q -40 35 -80 55 Z" fill="#fff" stroke={C.ink} strokeWidth={8} strokeLinejoin="round" />
     <path d="M 0 -45 V 60 M -60 -20 Q -35 -32 -15 -20 M -60 5 Q -35 -7 -15 5 M 15 -20 Q 35 -32 60 -20 M 15 5 Q 35 -7 60 5" stroke={C.ink} strokeWidth={5} fill="none" />
   </g>
 );
-const Dumbbell = () => (
+export const Dumbbell = () => (
   <g>
     <rect x={-70} y={-8} width={140} height={16} rx={8} fill="#9aa0ad" stroke={C.ink} strokeWidth={6} />
     {[-1, 1].map((d) => <g key={d}><rect x={d * 60 - 16} y={-50} width={32} height={100} rx={10} fill="#3b4252" stroke={C.ink} strokeWidth={7} /><rect x={d * 88 - 12} y={-34} width={24} height={68} rx={8} fill="#3b4252" stroke={C.ink} strokeWidth={7} /></g>)}
   </g>
 );
-const Stopwatch: React.FC<{ a: number }> = ({ a }) => (
+export const Stopwatch: React.FC<{ a: number }> = ({ a }) => (
   <g>
     <rect x={-16} y={-92} width={32} height={22} rx={6} fill="#9aa0ad" stroke={C.ink} strokeWidth={6} />
     <circle r={68} fill="#fff" stroke={C.ink} strokeWidth={8} />
@@ -544,8 +544,8 @@ const S12: React.FC<SP> = (p) => {
   );
 };
 
-const READ_POSE: Pose = { la: [-22, 128], ra: [22, -128] };
-const HIPS_POSE: Pose = { la: [-48, 40], ra: [48, -40] };
+export const READ_POSE: Pose = { la: [-22, 128], ra: [22, -128] };
+export const HIPS_POSE: Pose = { la: [-48, 40], ra: [48, -40] };
 const S13: React.FC<SP> = (p) => {
   const { t } = useT();
   const b = [wt(p, 0), wt(p, 2), wt(p, 4)];
