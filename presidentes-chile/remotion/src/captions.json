@@ -1,0 +1,1140 @@
+[
+{
+"start": 0.099,
+"end": 1.043,
+"words": [
+{
+"w": "¿Sabías",
+"t": 0.099,
+"e": 0.528,
+"hl": false,
+"brk": false
+},
+{
+"w": "que",
+"t": 0.577,
+"e": 0.638,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 0.638,
+"e": 0.712,
+"hl": false,
+"brk": false
+},
+{
+"w": "primer",
+"t": 0.773,
+"e": 0.981,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 1.043,
+"end": 2.121,
+"words": [
+{
+"w": "presidente",
+"t": 1.043,
+"e": 1.484,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 1.508,
+"e": 1.594,
+"hl": false,
+"brk": false
+},
+{
+"w": "Chile…",
+"t": 1.655,
+"e": 1.949,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 2.121,
+"end": 3.824,
+"words": [
+{
+"w": "nació",
+"t": 2.121,
+"e": 2.415,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 2.427,
+"e": 2.501,
+"hl": false,
+"brk": false
+},
+{
+"w": "Buenos",
+"t": 2.538,
+"e": 2.832,
+"hl": true,
+"brk": false
+},
+{
+"w": "Aires?",
+"t": 2.832,
+"e": 3.224,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 4.13,
+"end": 5.551,
+"words": [
+{
+"w": "Fue",
+"t": 4.13,
+"e": 4.302,
+"hl": false,
+"brk": false
+},
+{
+"w": "Manuel",
+"t": 4.326,
+"e": 4.571,
+"hl": false,
+"brk": false
+},
+{
+"w": "Blanco",
+"t": 4.608,
+"e": 4.878,
+"hl": true,
+"brk": false
+},
+{
+"w": "Encalada,",
+"t": 4.89,
+"e": 5.405,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 5.551,
+"end": 6.813,
+"words": [
+{
+"w": "un",
+"t": 5.551,
+"e": 5.686,
+"hl": false,
+"brk": false
+},
+{
+"w": "almirante.",
+"t": 5.686,
+"e": 6.213,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 7.108,
+"end": 9.583,
+"words": [
+{
+"w": "Asumió",
+"t": 7.108,
+"e": 7.537,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 7.549,
+"e": 7.623,
+"hl": false,
+"brk": false
+},
+{
+"w": "1826…",
+"t": 7.672,
+"e": 8.983,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 9.902,
+"end": 10.858,
+"words": [
+{
+"w": "y",
+"t": 9.902,
+"e": 10.012,
+"hl": false,
+"brk": false
+},
+{
+"w": "renunció",
+"t": 10.024,
+"e": 10.465,
+"hl": false,
+"brk": false
+},
+{
+"w": "apenas",
+"t": 10.466,
+"e": 10.797,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 10.858,
+"end": 12.377,
+"words": [
+{
+"w": "dos",
+"t": 10.858,
+"e": 10.981,
+"hl": true,
+"brk": false
+},
+{
+"w": "meses",
+"t": 11.017,
+"e": 11.287,
+"hl": true,
+"brk": false
+},
+{
+"w": "después.",
+"t": 11.311,
+"e": 11.777,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 12.684,
+"end": 14.167,
+"words": [
+{
+"w": "Luego",
+"t": 12.684,
+"e": 12.917,
+"hl": false,
+"brk": false
+},
+{
+"w": "vinieron",
+"t": 12.953,
+"e": 13.296,
+"hl": false,
+"brk": false
+},
+{
+"w": "los",
+"t": 13.321,
+"e": 13.419,
+"hl": false,
+"brk": false
+},
+{
+"w": "decenios:",
+"t": 13.456,
+"e": 13.934,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 14.167,
+"end": 17.451,
+"words": [
+{
+"w": "entre",
+"t": 14.167,
+"e": 14.4,
+"hl": false,
+"brk": false
+},
+{
+"w": "1831",
+"t": 14.436,
+"e": 15.735,
+"hl": false,
+"brk": false
+},
+{
+"w": "y",
+"t": 15.772,
+"e": 15.809,
+"hl": false,
+"brk": false
+},
+{
+"w": "1871,",
+"t": 15.846,
+"e": 17.206,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 17.451,
+"end": 18.64,
+"words": [
+{
+"w": "cuatro",
+"t": 17.451,
+"e": 17.672,
+"hl": false,
+"brk": false
+},
+{
+"w": "presidentes",
+"t": 17.733,
+"e": 18.211,
+"hl": false,
+"brk": false
+},
+{
+"w": "seguidos",
+"t": 18.211,
+"e": 18.603,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 18.64,
+"end": 19.73,
+"words": [
+{
+"w": "gobernaron",
+"t": 18.64,
+"e": 19.13,
+"hl": false,
+"brk": false
+},
+{
+"w": "diez",
+"t": 19.179,
+"e": 19.412,
+"hl": true,
+"brk": false
+},
+{
+"w": "años",
+"t": 19.412,
+"e": 19.682,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 19.73,
+"end": 20.82,
+"words": [
+{
+"w": "cada",
+"t": 19.73,
+"e": 19.938,
+"hl": false,
+"brk": false
+},
+{
+"w": "uno.",
+"t": 19.963,
+"e": 20.22,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 21.103,
+"end": 22.292,
+"words": [
+{
+"w": "Prieto,",
+"t": 21.103,
+"e": 21.507,
+"hl": true,
+"brk": true
+},
+{
+"w": "Bulnes,",
+"t": 21.74,
+"e": 22.108,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 22.292,
+"end": 23.676,
+"words": [
+{
+"w": "Montt",
+"t": 22.292,
+"e": 22.574,
+"hl": true,
+"brk": false
+},
+{
+"w": "y",
+"t": 22.586,
+"e": 22.611,
+"hl": false,
+"brk": false
+},
+{
+"w": "Pérez.",
+"t": 22.696,
+"e": 23.076,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 23.971,
+"end": 25.429,
+"words": [
+{
+"w": "En",
+"t": 23.971,
+"e": 24.118,
+"hl": false,
+"brk": false
+},
+{
+"w": "1938",
+"t": 24.167,
+"e": 25.392,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 25.429,
+"end": 26.851,
+"words": [
+{
+"w": "llegó",
+"t": 25.429,
+"e": 25.637,
+"hl": false,
+"brk": false
+},
+{
+"w": "Pedro",
+"t": 25.723,
+"e": 25.907,
+"hl": false,
+"brk": false
+},
+{
+"w": "Aguirre",
+"t": 25.907,
+"e": 26.201,
+"hl": true,
+"brk": false
+},
+{
+"w": "Cerda,",
+"t": 26.226,
+"e": 26.594,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 26.851,
+"end": 27.353,
+"words": [
+{
+"w": "con",
+"t": 26.851,
+"e": 26.974,
+"hl": false,
+"brk": false
+},
+{
+"w": "un",
+"t": 26.973,
+"e": 27.071,
+"hl": false,
+"brk": false
+},
+{
+"w": "lema",
+"t": 27.096,
+"e": 27.292,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 27.353,
+"end": 28.689,
+"words": [
+{
+"w": "que",
+"t": 27.353,
+"e": 27.427,
+"hl": false,
+"brk": false
+},
+{
+"w": "todavía",
+"t": 27.512,
+"e": 27.892,
+"hl": false,
+"brk": false
+},
+{
+"w": "se",
+"t": 27.892,
+"e": 28.015,
+"hl": false,
+"brk": false
+},
+{
+"w": "repite:",
+"t": 28.051,
+"e": 28.468,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 28.689,
+"end": 30.294,
+"words": [
+{
+"w": "gobernar",
+"t": 28.689,
+"e": 29.106,
+"hl": true,
+"brk": false
+},
+{
+"w": "es",
+"t": 29.105,
+"e": 29.264,
+"hl": false,
+"brk": false
+},
+{
+"w": "educar.",
+"t": 29.265,
+"e": 29.694,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 30.576,
+"end": 31.507,
+"words": [
+{
+"w": "Y",
+"t": 30.576,
+"e": 30.674,
+"hl": false,
+"brk": false
+},
+{
+"w": "tras",
+"t": 30.735,
+"e": 30.943,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 30.944,
+"e": 31.018,
+"hl": false,
+"brk": false
+},
+{
+"w": "terremoto",
+"t": 31.078,
+"e": 31.482,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 31.507,
+"end": 32.243,
+"words": [
+{
+"w": "de",
+"t": 31.507,
+"e": 31.581,
+"hl": false,
+"brk": false
+},
+{
+"w": "Chillán,",
+"t": 31.63,
+"e": 32.022,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 32.243,
+"end": 33.541,
+"words": [
+{
+"w": "creó",
+"t": 32.243,
+"e": 32.464,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 32.488,
+"e": 32.574,
+"hl": false,
+"brk": false
+},
+{
+"w": "Corfo.",
+"t": 32.635,
+"e": 32.941,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 33.824,
+"end": 34.877,
+"words": [
+{
+"w": "En",
+"t": 33.824,
+"e": 33.971,
+"hl": false,
+"brk": false
+},
+{
+"w": "2006,",
+"t": 34.02,
+"e": 34.645,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 34.877,
+"end": 35.637,
+"words": [
+{
+"w": "Michelle",
+"t": 34.877,
+"e": 35.232,
+"hl": true,
+"brk": false
+},
+{
+"w": "Bachelet",
+"t": 35.257,
+"e": 35.625,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 35.637,
+"end": 37.047,
+"words": [
+{
+"w": "se",
+"t": 35.637,
+"e": 35.735,
+"hl": false,
+"brk": false
+},
+{
+"w": "convirtió",
+"t": 35.797,
+"e": 36.238,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 36.238,
+"e": 36.299,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 36.336,
+"e": 36.397,
+"hl": false,
+"brk": false
+},
+{
+"w": "primera",
+"t": 36.471,
+"e": 36.741,
+"hl": true,
+"brk": false
+},
+{
+"w": "mujer",
+"t": 36.765,
+"e": 37.047,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 37.047,
+"end": 38.651,
+"words": [
+{
+"w": "en",
+"t": 37.047,
+"e": 37.157,
+"hl": false,
+"brk": false
+},
+{
+"w": "llegar",
+"t": 37.169,
+"e": 37.451,
+"hl": false,
+"brk": false
+},
+{
+"w": "a",
+"t": 37.451,
+"e": 37.525,
+"hl": false,
+"brk": false
+},
+{
+"w": "La",
+"t": 37.537,
+"e": 37.623,
+"hl": false,
+"brk": false
+},
+{
+"w": "Moneda.",
+"t": 37.647,
+"e": 38.051,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 38.934,
+"end": 41.225,
+"words": [
+{
+"w": "Y",
+"t": 38.934,
+"e": 39.032,
+"hl": false,
+"brk": false
+},
+{
+"w": "volvió",
+"t": 39.069,
+"e": 39.4,
+"hl": false,
+"brk": false
+},
+{
+"w": "a",
+"t": 39.412,
+"e": 39.449,
+"hl": false,
+"brk": false
+},
+{
+"w": "ganar",
+"t": 39.473,
+"e": 39.73,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 39.73,
+"e": 39.816,
+"hl": false,
+"brk": false
+},
+{
+"w": "2014.",
+"t": 39.865,
+"e": 40.625,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 41.532,
+"end": 42.892,
+"words": [
+{
+"w": "Y",
+"t": 41.532,
+"e": 41.655,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 41.654,
+"e": 41.74,
+"hl": false,
+"brk": false
+},
+{
+"w": "2022,",
+"t": 41.789,
+"e": 42.61,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 42.892,
+"end": 43.468,
+"words": [
+{
+"w": "Gabriel",
+"t": 42.892,
+"e": 43.211,
+"hl": true,
+"brk": false
+},
+{
+"w": "Boric",
+"t": 43.248,
+"e": 43.469,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 43.468,
+"end": 45.466,
+"words": [
+{
+"w": "asumió",
+"t": 43.468,
+"e": 43.848,
+"hl": false,
+"brk": false
+},
+{
+"w": "con",
+"t": 43.909,
+"e": 44.056,
+"hl": false,
+"brk": false
+},
+{
+"w": "solo",
+"t": 44.069,
+"e": 44.314,
+"hl": false,
+"brk": false
+},
+{
+"w": "36",
+"t": 44.375,
+"e": 44.822,
+"hl": true,
+"brk": false
+},
+{
+"w": "años:",
+"t": 44.822,
+"e": 45.269,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 45.466,
+"end": 46.618,
+"words": [
+{
+"w": "el",
+"t": 45.466,
+"e": 45.576,
+"hl": false,
+"brk": false
+},
+{
+"w": "presidente",
+"t": 45.637,
+"e": 46.09,
+"hl": false,
+"brk": false
+},
+{
+"w": "más",
+"t": 46.127,
+"e": 46.299,
+"hl": false,
+"brk": false
+},
+{
+"w": "joven",
+"t": 46.324,
+"e": 46.569,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 46.618,
+"end": 48.223,
+"words": [
+{
+"w": "de",
+"t": 46.618,
+"e": 46.667,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 46.691,
+"e": 46.752,
+"hl": false,
+"brk": false
+},
+{
+"w": "historia",
+"t": 46.801,
+"e": 47.169,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 47.194,
+"e": 47.28,
+"hl": false,
+"brk": false
+},
+{
+"w": "Chile.",
+"t": 47.341,
+"e": 47.623,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 48.505,
+"end": 49.461,
+"words": [
+{
+"w": "¿Qué",
+"t": 48.505,
+"e": 48.603,
+"hl": false,
+"brk": false
+},
+{
+"w": "presidente",
+"t": 48.652,
+"e": 49.081,
+"hl": false,
+"brk": false
+},
+{
+"w": "quieres",
+"t": 49.154,
+"e": 49.399,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 49.461,
+"end": 50.98,
+"words": [
+{
+"w": "para",
+"t": 49.461,
+"e": 49.584,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 49.583,
+"e": 49.657,
+"hl": false,
+"brk": false
+},
+{
+"w": "próximo",
+"t": 49.73,
+"e": 50.061,
+"hl": false,
+"brk": false
+},
+{
+"w": "video?",
+"t": 50.098,
+"e": 50.38,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 51.287,
+"end": 52.794,
+"words": [
+{
+"w": "Déjalo",
+"t": 51.287,
+"e": 51.704,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 51.703,
+"e": 51.764,
+"hl": false,
+"brk": false
+},
+{
+"w": "los",
+"t": 51.801,
+"e": 51.899,
+"hl": false,
+"brk": false
+},
+{
+"w": "comentarios,",
+"t": 51.949,
+"e": 52.574,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 52.794,
+"end": 53.333,
+"words": [
+{
+"w": "y",
+"t": 52.794,
+"e": 52.855,
+"hl": false,
+"brk": false
+},
+{
+"w": "sígueme",
+"t": 52.892,
+"e": 53.26,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 53.333,
+"end": 55.134,
+"words": [
+{
+"w": "para",
+"t": 53.333,
+"e": 53.48,
+"hl": false,
+"brk": false
+},
+{
+"w": "más",
+"t": 53.505,
+"e": 53.701,
+"hl": false,
+"brk": false
+},
+{
+"w": "historia",
+"t": 53.725,
+"e": 54.105,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 54.13,
+"e": 54.216,
+"hl": false,
+"brk": false
+},
+{
+"w": "Chile.",
+"t": 54.277,
+"e": 54.534,
+"hl": false,
+"brk": true
+}
+]
+}
+]
