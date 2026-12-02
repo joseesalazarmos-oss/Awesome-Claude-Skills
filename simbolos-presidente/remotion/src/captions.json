@@ -1,0 +1,1240 @@
+[
+{
+"start": 0.102,
+"end": 1.131,
+"words": [
+{
+"w": "Esta",
+"t": 0.102,
+"e": 0.349,
+"hl": false,
+"brk": false
+},
+{
+"w": "pequeña",
+"t": 0.415,
+"e": 0.714,
+"hl": false,
+"brk": false
+},
+{
+"w": "estrella",
+"t": 0.714,
+"e": 1.105,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 1.131,
+"end": 2.576,
+"words": [
+{
+"w": "es",
+"t": 1.131,
+"e": 1.248,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 1.248,
+"e": 1.352,
+"hl": false,
+"brk": false
+},
+{
+"w": "símbolo",
+"t": 1.378,
+"e": 1.743,
+"hl": true,
+"brk": false
+},
+{
+"w": "más",
+"t": 1.769,
+"e": 1.964,
+"hl": false,
+"brk": false
+},
+{
+"w": "importante",
+"t": 1.99,
+"e": 2.55,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 2.576,
+"end": 3.709,
+"words": [
+{
+"w": "del",
+"t": 2.576,
+"e": 2.68,
+"hl": false,
+"brk": false
+},
+{
+"w": "poder",
+"t": 2.771,
+"e": 3.005,
+"hl": true,
+"brk": false
+},
+{
+"w": "en",
+"t": 3.006,
+"e": 3.175,
+"hl": false,
+"brk": false
+},
+{
+"w": "Chile…",
+"t": 3.175,
+"e": 3.514,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 3.709,
+"end": 5.702,
+"words": [
+{
+"w": "y",
+"t": 3.709,
+"e": 3.787,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 3.813,
+"e": 3.904,
+"hl": false,
+"brk": false
+},
+{
+"w": "original",
+"t": 3.93,
+"e": 4.399,
+"hl": true,
+"brk": false
+},
+{
+"w": "desapareció.",
+"t": 4.438,
+"e": 5.102,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 6.081,
+"end": 7.526,
+"words": [
+{
+"w": "Es",
+"t": 6.081,
+"e": 6.237,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 6.263,
+"e": 6.328,
+"hl": false,
+"brk": false
+},
+{
+"w": "piocha",
+"t": 6.406,
+"e": 6.666,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 6.693,
+"e": 6.771,
+"hl": false,
+"brk": false
+},
+{
+"w": "O'Higgins:",
+"t": 6.784,
+"e": 7.292,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 7.526,
+"end": 8.971,
+"words": [
+{
+"w": "una",
+"t": 7.526,
+"e": 7.656,
+"hl": false,
+"brk": false
+},
+{
+"w": "estrella",
+"t": 7.656,
+"e": 8.034,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 8.047,
+"e": 8.138,
+"hl": false,
+"brk": false
+},
+{
+"w": "cinco",
+"t": 8.177,
+"e": 8.489,
+"hl": true,
+"brk": false
+},
+{
+"w": "puntas",
+"t": 8.581,
+"e": 8.907,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 8.971,
+"end": 10.43,
+"words": [
+{
+"w": "que",
+"t": 8.971,
+"e": 9.049,
+"hl": false,
+"brk": false
+},
+{
+"w": "usó",
+"t": 9.076,
+"e": 9.297,
+"hl": false,
+"brk": false
+},
+{
+"w": "Bernardo",
+"t": 9.323,
+"e": 9.753,
+"hl": true,
+"brk": false
+},
+{
+"w": "O'Higgins,",
+"t": 9.753,
+"e": 10.222,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 10.43,
+"end": 11.172,
+"words": [
+{
+"w": "y",
+"t": 10.43,
+"e": 10.495,
+"hl": false,
+"brk": false
+},
+{
+"w": "que",
+"t": 10.573,
+"e": 10.664,
+"hl": false,
+"brk": false
+},
+{
+"w": "hoy",
+"t": 10.677,
+"e": 10.794,
+"hl": false,
+"brk": false
+},
+{
+"w": "cuelga",
+"t": 10.859,
+"e": 11.145,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 11.172,
+"end": 12.957,
+"words": [
+{
+"w": "de",
+"t": 11.172,
+"e": 11.237,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 11.263,
+"e": 11.354,
+"hl": false,
+"brk": false
+},
+{
+"w": "banda",
+"t": 11.393,
+"e": 11.627,
+"hl": true,
+"brk": false
+},
+{
+"w": "presidencial.",
+"t": 11.693,
+"e": 12.357,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 13.281,
+"end": 14.427,
+"words": [
+{
+"w": "La",
+"t": 13.281,
+"e": 13.424,
+"hl": false,
+"brk": false
+},
+{
+"w": "original",
+"t": 13.451,
+"e": 13.881,
+"hl": true,
+"brk": false
+},
+{
+"w": "se",
+"t": 13.88,
+"e": 13.997,
+"hl": false,
+"brk": false
+},
+{
+"w": "perdió",
+"t": 14.076,
+"e": 14.362,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 14.427,
+"end": 16.068,
+"words": [
+{
+"w": "tras",
+"t": 14.427,
+"e": 14.609,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 14.609,
+"e": 14.661,
+"hl": false,
+"brk": false
+},
+{
+"w": "bombardeo",
+"t": 14.714,
+"e": 15.209,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 15.234,
+"e": 15.299,
+"hl": false,
+"brk": false
+},
+{
+"w": "La",
+"t": 15.326,
+"e": 15.391,
+"hl": false,
+"brk": false
+},
+{
+"w": "Moneda,",
+"t": 15.417,
+"e": 15.834,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 16.068,
+"end": 18.399,
+"words": [
+{
+"w": "en",
+"t": 16.068,
+"e": 16.185,
+"hl": false,
+"brk": false
+},
+{
+"w": "1973.",
+"t": 16.237,
+"e": 17.799,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 18.763,
+"end": 19.779,
+"words": [
+{
+"w": "Desde",
+"t": 18.763,
+"e": 19.036,
+"hl": false,
+"brk": false
+},
+{
+"w": "entonces,",
+"t": 19.036,
+"e": 19.583,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 19.779,
+"end": 21.499,
+"words": [
+{
+"w": "se",
+"t": 19.779,
+"e": 19.935,
+"hl": false,
+"brk": false
+},
+{
+"w": "usa",
+"t": 19.961,
+"e": 20.195,
+"hl": false,
+"brk": false
+},
+{
+"w": "una",
+"t": 20.221,
+"e": 20.403,
+"hl": false,
+"brk": false
+},
+{
+"w": "réplica.",
+"t": 20.43,
+"e": 20.899,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 21.823,
+"end": 22.943,
+"words": [
+{
+"w": "La",
+"t": 21.823,
+"e": 21.966,
+"hl": false,
+"brk": false
+},
+{
+"w": "banda",
+"t": 22.005,
+"e": 22.226,
+"hl": true,
+"brk": false
+},
+{
+"w": "presidencial",
+"t": 22.292,
+"e": 22.917,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 22.943,
+"end": 24.375,
+"words": [
+{
+"w": "lleva",
+"t": 22.943,
+"e": 23.164,
+"hl": false,
+"brk": false
+},
+{
+"w": "los",
+"t": 23.177,
+"e": 23.307,
+"hl": false,
+"brk": false
+},
+{
+"w": "colores",
+"t": 23.359,
+"e": 23.737,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 23.763,
+"e": 23.815,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 23.854,
+"e": 23.919,
+"hl": false,
+"brk": false
+},
+{
+"w": "bandera",
+"t": 23.958,
+"e": 24.349,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 24.375,
+"end": 25.391,
+"words": [
+{
+"w": "y",
+"t": 24.375,
+"e": 24.453,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 24.453,
+"e": 24.544,
+"hl": false,
+"brk": false
+},
+{
+"w": "escudo",
+"t": 24.544,
+"e": 24.896,
+"hl": true,
+"brk": false
+},
+{
+"w": "nacional",
+"t": 24.922,
+"e": 25.352,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 25.391,
+"end": 26.889,
+"words": [
+{
+"w": "bordado",
+"t": 25.391,
+"e": 25.743,
+"hl": true,
+"brk": false
+},
+{
+"w": "al",
+"t": 25.742,
+"e": 25.846,
+"hl": false,
+"brk": false
+},
+{
+"w": "centro.",
+"t": 25.872,
+"e": 26.289,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 27.214,
+"end": 28.112,
+"words": [
+{
+"w": "Y",
+"t": 27.214,
+"e": 27.292,
+"hl": false,
+"brk": false
+},
+{
+"w": "cada",
+"t": 27.37,
+"e": 27.565,
+"hl": false,
+"brk": false
+},
+{
+"w": "presidente",
+"t": 27.63,
+"e": 28.099,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 28.112,
+"end": 29.44,
+"words": [
+{
+"w": "estrena",
+"t": 28.112,
+"e": 28.464,
+"hl": false,
+"brk": false
+},
+{
+"w": "una",
+"t": 28.49,
+"e": 28.646,
+"hl": false,
+"brk": false
+},
+{
+"w": "banda",
+"t": 28.685,
+"e": 28.906,
+"hl": true,
+"brk": false
+},
+{
+"w": "nueva,",
+"t": 28.932,
+"e": 29.258,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 29.44,
+"end": 30.678,
+"words": [
+{
+"w": "hecha",
+"t": 29.44,
+"e": 29.713,
+"hl": false,
+"brk": false
+},
+{
+"w": "a",
+"t": 29.727,
+"e": 29.74,
+"hl": false,
+"brk": false
+},
+{
+"w": "mano.",
+"t": 29.766,
+"e": 30.078,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 31.016,
+"end": 32.175,
+"words": [
+{
+"w": "El",
+"t": 31.016,
+"e": 31.185,
+"hl": false,
+"brk": false
+},
+{
+"w": "11",
+"t": 31.198,
+"e": 31.419,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 31.445,
+"e": 31.51,
+"hl": false,
+"brk": false
+},
+{
+"w": "marzo,",
+"t": 31.549,
+"e": 31.914,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 32.175,
+"end": 33.203,
+"words": [
+{
+"w": "en",
+"t": 32.175,
+"e": 32.279,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 32.279,
+"e": 32.383,
+"hl": false,
+"brk": false
+},
+{
+"w": "Congreso,",
+"t": 32.422,
+"e": 32.93,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 33.203,
+"end": 34.284,
+"words": [
+{
+"w": "el",
+"t": 33.203,
+"e": 33.307,
+"hl": false,
+"brk": false
+},
+{
+"w": "presidente",
+"t": 33.372,
+"e": 33.828,
+"hl": false,
+"brk": false
+},
+{
+"w": "saliente",
+"t": 33.854,
+"e": 34.284,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 34.284,
+"end": 35.651,
+"words": [
+{
+"w": "entrega",
+"t": 34.284,
+"e": 34.701,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 34.701,
+"e": 34.792,
+"hl": false,
+"brk": false
+},
+{
+"w": "banda",
+"t": 34.831,
+"e": 35.091,
+"hl": true,
+"brk": false
+},
+{
+"w": "y",
+"t": 35.117,
+"e": 35.169,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 35.195,
+"e": 35.286,
+"hl": false,
+"brk": false
+},
+{
+"w": "piocha",
+"t": 35.365,
+"e": 35.651,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 35.651,
+"end": 37.135,
+"words": [
+{
+"w": "al",
+"t": 35.651,
+"e": 35.716,
+"hl": false,
+"brk": false
+},
+{
+"w": "presidente",
+"t": 35.781,
+"e": 36.263,
+"hl": false,
+"brk": false
+},
+{
+"w": "del",
+"t": 36.289,
+"e": 36.445,
+"hl": false,
+"brk": false
+},
+{
+"w": "Senado…",
+"t": 36.445,
+"e": 36.862,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 37.135,
+"end": 37.8,
+"words": [
+{
+"w": "que",
+"t": 37.135,
+"e": 37.226,
+"hl": false,
+"brk": false
+},
+{
+"w": "se",
+"t": 37.24,
+"e": 37.344,
+"hl": false,
+"brk": false
+},
+{
+"w": "las",
+"t": 37.383,
+"e": 37.513,
+"hl": false,
+"brk": false
+},
+{
+"w": "pone",
+"t": 37.604,
+"e": 37.799,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 37.8,
+"end": 39.389,
+"words": [
+{
+"w": "al",
+"t": 37.8,
+"e": 37.917,
+"hl": false,
+"brk": false
+},
+{
+"w": "nuevo",
+"t": 37.917,
+"e": 38.164,
+"hl": true,
+"brk": false
+},
+{
+"w": "mandatario.",
+"t": 38.19,
+"e": 38.789,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 39.727,
+"end": 40.716,
+"words": [
+{
+"w": "Y",
+"t": 39.727,
+"e": 39.818,
+"hl": false,
+"brk": false
+},
+{
+"w": "cuando",
+"t": 39.883,
+"e": 40.104,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 40.104,
+"e": 40.169,
+"hl": false,
+"brk": false
+},
+{
+"w": "presidente",
+"t": 40.234,
+"e": 40.703,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 40.716,
+"end": 41.745,
+"words": [
+{
+"w": "está",
+"t": 40.716,
+"e": 40.924,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 40.925,
+"e": 40.99,
+"hl": false,
+"brk": false
+},
+{
+"w": "La",
+"t": 41.029,
+"e": 41.081,
+"hl": false,
+"brk": false
+},
+{
+"w": "Moneda,",
+"t": 41.107,
+"e": 41.537,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 41.745,
+"end": 43.724,
+"words": [
+{
+"w": "se",
+"t": 41.745,
+"e": 41.888,
+"hl": false,
+"brk": false
+},
+{
+"w": "iza",
+"t": 41.927,
+"e": 42.122,
+"hl": true,
+"brk": false
+},
+{
+"w": "el",
+"t": 42.122,
+"e": 42.2,
+"hl": false,
+"brk": false
+},
+{
+"w": "estandarte",
+"t": 42.201,
+"e": 42.761,
+"hl": true,
+"brk": false
+},
+{
+"w": "presidencial:",
+"t": 42.826,
+"e": 43.503,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 43.724,
+"end": 46.004,
+"words": [
+{
+"w": "la",
+"t": 43.724,
+"e": 43.841,
+"hl": false,
+"brk": false
+},
+{
+"w": "bandera",
+"t": 43.867,
+"e": 44.206,
+"hl": true,
+"brk": false
+},
+{
+"w": "con",
+"t": 44.271,
+"e": 44.388,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 44.388,
+"e": 44.492,
+"hl": false,
+"brk": false
+},
+{
+"w": "escudo",
+"t": 44.492,
+"e": 44.844,
+"hl": true,
+"brk": false
+},
+{
+"w": "al",
+"t": 44.844,
+"e": 44.948,
+"hl": false,
+"brk": false
+},
+{
+"w": "centro.",
+"t": 44.974,
+"e": 45.404,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 46.315,
+"end": 47.305,
+"words": [
+{
+"w": "¿Cuál",
+"t": 46.315,
+"e": 46.484,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 46.523,
+"e": 46.601,
+"hl": false,
+"brk": false
+},
+{
+"w": "estos",
+"t": 46.628,
+"e": 46.849,
+"hl": false,
+"brk": false
+},
+{
+"w": "símbolos",
+"t": 46.849,
+"e": 47.279,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 47.305,
+"end": 48.686,
+"words": [
+{
+"w": "no",
+"t": 47.305,
+"e": 47.422,
+"hl": false,
+"brk": false
+},
+{
+"w": "conocías?",
+"t": 47.474,
+"e": 48.086,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 49.05,
+"end": 50.404,
+"words": [
+{
+"w": "Te",
+"t": 49.05,
+"e": 49.167,
+"hl": false,
+"brk": false
+},
+{
+"w": "leo",
+"t": 49.193,
+"e": 49.362,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 49.375,
+"e": 49.492,
+"hl": false,
+"brk": false
+},
+{
+"w": "comentarios,",
+"t": 49.492,
+"e": 50.156,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 50.404,
+"end": 52.839,
+"words": [
+{
+"w": "y",
+"t": 50.404,
+"e": 50.469,
+"hl": false,
+"brk": false
+},
+{
+"w": "sígueme",
+"t": 50.508,
+"e": 50.899,
+"hl": true,
+"brk": false
+},
+{
+"w": "para",
+"t": 50.977,
+"e": 51.12,
+"hl": false,
+"brk": false
+},
+{
+"w": "más",
+"t": 51.146,
+"e": 51.341,
+"hl": false,
+"brk": false
+},
+{
+"w": "historia",
+"t": 51.367,
+"e": 51.771,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 51.797,
+"e": 51.888,
+"hl": false,
+"brk": false
+},
+{
+"w": "Chile.",
+"t": 51.953,
+"e": 52.239,
+"hl": false,
+"brk": true
+}
+]
+}
+]
