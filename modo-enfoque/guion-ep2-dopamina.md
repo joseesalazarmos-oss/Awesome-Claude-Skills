@@ -26,3 +26,9 @@ Música sintetizada (`tools/banda_sonora_ep2.py`) con efectos de Epidemic Sound 
 | 10 | Luz cálida, Nico lee con un café | Pero después… lo simple vuelve a sentirse bien. |
 | 11 | Cadena del celular a la muñeca: «¿ESCLAVO?» → se rompe → «TÚ DECIDES.» | Tú no eres esclavo del celular. Tú decides cuándo lo usas. |
 | 12 | «RETO: 1 HORA SIN CELULAR», burbuja «YO PUEDO», logo | Si hoy aguantas una hora sin él, escribe en los comentarios: yo puedo. |
+
+## Descripción para TikTok
+
+¿Por qué no puedes soltar el celular? 📱 No eres débil: tu cerebro está sobreestimulado. Reto de hoy: 1 hora sin celular. Si puedes, comenta YO PUEDO 💪
+
+#modoenfoque #dopamina #detoxdigital #disciplina #motivacion #habitos #productividad #animacion

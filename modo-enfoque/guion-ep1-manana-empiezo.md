@@ -37,3 +37,9 @@ Narrador: es-MX-JorgeNeural (Microsoft neural, acento mexicano), algo más lento
 | 13c | Nico arranca la hoja «LUNES» y aparece «HOY» | Así que deja de esperar al lunes. Deja de esperar el momento perfecto. |
 | 14 | Amanecer en la ventana, Nico y su yo futuro juntos | El mañana perfecto no existe. Solo existe hoy. |
 | 15 | Llamada a la acción | ¿Qué vas a empezar hoy? Escríbelo en los comentarios. |
+
+## Descripción para TikTok
+
+Mañana empiezo… eso dijiste ayer también 👀 No necesitas motivación, necesitas empezar ridículamente pequeño. ¿Qué vas a empezar HOY? 👇
+
+#modoenfoque #motivacion #disciplina #habitos #procrastinacion #superacionpersonal #desarrollopersonal #animacion
