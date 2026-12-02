@@ -1,0 +1,323 @@
+# Descripciones para TikTok y YouTube: todos los videos
+*Cada video también tiene su `descripciones.md` en su carpeta.*
+
+### El concreto que se cura solo
+*Video:* `el-concreto-que-se-cura-solo.mp4`
+
+#### TikTok
+```
+¿Un muro que repara sus propias grietas? 🧱✨ Existe, y funciona con BACTERIAS 🦠
+
+En la Universidad de Delft (Países Bajos), el microbiólogo Henk Jonkers mezcló el concreto con bacterias dormidas y su "comida". Cuando entra agua por una grieta, despiertan y producen piedra caliza que la sella 🤯
+
+¿Vivirías en una casa que se cura sola? Te leo 👇
+
+#ciencia #innovacion #tecnologia #construccion #ingenieria #bacterias #datoscuriosos #aprendeentiktok #sabiasque #arquitectura
+```
+
+#### YouTube Shorts
+**Título:**
+```
+El CONCRETO que se REPARA SOLO con bacterias 🦠🧱 #shorts
+```
+**Descripción:**
+```
+¿Sabías que existe un concreto capaz de sellar sus propias grietas?
+
+El microbiólogo Henk Jonkers, de la Universidad Técnica de Delft (Países Bajos), desarrolló un concreto con bacterias que permanecen dormidas dentro de pequeñas cápsulas junto a su alimento: lactato de calcio. Cuando se abre una grieta y entra el agua, las bacterias despiertan, comen y producen piedra caliza (carbonato de calcio), que rellena fisuras de hasta unos 0,8 mm.
+
+¿Por qué importa?
+✅ Menos reparaciones
+✅ Estructuras que duran más
+✅ Menos cemento nuevo: su producción genera cerca del 8 % del CO₂ mundial
+
+💬 ¿Vivirías en una casa que se cura sola? Déjalo en los comentarios.
+🔔 Suscríbete para más innovaciones que están cambiando el mundo.
+
+Fuentes: TU Delft / Henk Jonkers (Basilisk); Chatham House (2018).
+
+#shorts #ciencia #innovacion #tecnologia #ingenieria #construccion #sostenibilidad
+```
+
+---
+
+### Presidentes de Chile: 5 datos curiosos
+*Video:* `presidentes-de-chile-datos-curiosos.mp4`
+
+#### TikTok
+```
+El PRIMER presidente de Chile nació en… Buenos Aires 🇦🇷🤯
+
+5 datos curiosos de los presidentes de Chile 🇨🇱
+1️⃣ Blanco Encalada duró solo 2 meses
+2️⃣ Los decenios: 4 presidentes, 10 años cada uno
+3️⃣ "Gobernar es educar"
+4️⃣ La primera presidenta
+5️⃣ El más joven de la historia
+
+¿Qué presidente quieres en el próximo video? 👇
+
+#historiadechile #chile #presidentesdechile #historia #datoscuriosos #sabiasque #aprendeentiktok #chilenos #lamoneda
+```
+
+#### YouTube Shorts
+**Título:**
+```
+5 DATOS CURIOSOS de los presidentes de Chile 🇨🇱 #shorts
+```
+**Descripción:**
+```
+¿Sabías que el primer presidente de Chile nació en Buenos Aires?
+
+En este short:
+🔹 Manuel Blanco Encalada, el primero en llevar el título de presidente (1826), renunció a los dos meses.
+🔹 Los decenios (1831–1871): Prieto, Bulnes, Montt y Pérez gobernaron diez años cada uno.
+🔹 Pedro Aguirre Cerda (1938): "Gobernar es educar" y la creación de la Corfo tras el terremoto de Chillán.
+🔹 Michelle Bachelet: la primera mujer en llegar a La Moneda (2006) y reelegida en 2014.
+🔹 Gabriel Boric: asumió en 2022 con 36 años, el presidente más joven de la historia de Chile.
+
+💬 ¿Qué presidente quieres para el próximo video?
+🔔 Suscríbete para más historia de Chile.
+
+#shorts #historiadechile #chile #presidentes #historia #datoscuriosos
+```
+
+---
+
+### Presidentes de Chile que volvieron al poder
+*Video:* `presidentes-con-dos-mandatos.mp4`
+
+#### TikTok
+```
+Durante 16 años, Chile tuvo SOLO 2 presidentes… y se turnaron 🔄🇨🇱
+
+Bachelet y Piñera no fueron los únicos que volvieron:
+🦁 Arturo Alessandri, el León de Tarapacá
+🧹 Carlos Ibáñez y su escoba
+📜 Los decenios del siglo XIX
+
+¿Votarías de nuevo por un expresidente? 👇
+
+#historiadechile #chile #presidentesdechile #bachelet #piñera #alessandri #ibañez #historia #sabiasque #politica
+```
+
+#### YouTube Shorts
+**Título:**
+```
+Los presidentes de Chile que VOLVIERON al poder 🔄🇨🇱 #shorts
+```
+**Descripción:**
+```
+Entre 2006 y 2022, Michelle Bachelet y Sebastián Piñera se alternaron cuatro periodos seguidos. ¿Por qué? Porque en Chile no hay reelección inmediata: hay que esperar un periodo.
+
+Pero no fueron los primeros en volver:
+🦁 Arturo Alessandri (1920–1925 y 1932–1938): salió del país en 1924, regresó para promulgar la Constitución de 1925 y volvió a ganar en 1932.
+🧹 Carlos Ibáñez del Campo (1927–1931 y 1952–1958): cayó en 1931 y regresó elegido en 1952, con una escoba como símbolo.
+📜 Los decenios (siglo XIX): Prieto, Bulnes, Montt y Pérez se reelegían de inmediato, con dos periodos de cinco años.
+
+💬 ¿Votarías de nuevo por un expresidente?
+🔔 Suscríbete para más historia de Chile.
+
+#shorts #historiadechile #chile #presidentes #bachelet #piñera #historia
+```
+
+---
+
+### Presidentes de Chile y las huelgas que marcaron su gobierno
+*Video:* `presidentes-y-huelgas.mp4`
+
+#### TikTok
+```
+Una huelga en Chile terminó en una escuela… con cientos de muertos 🕯️
+
+4 huelgas que marcaron a 4 presidentes:
+⛏️ 1907 · Escuela Santa María de Iquique (Pedro Montt)
+🚚 1972 · Paro de octubre (Salvador Allende)
+🐧 2006 · Revolución pingüina (Michelle Bachelet)
+✊ 2019 · Huelga general (Sebastián Piñera)
+
+¿Cuál crees que cambió más a Chile? 👇
+
+#historiadechile #chile #huelga #santamariadeiquique #revolucionpinguina #estallidosocial #historia #memoria #sabiasque
+```
+
+#### YouTube Shorts
+**Título:**
+```
+4 HUELGAS que marcaron a presidentes de Chile 🇨🇱 #shorts
+```
+**Descripción:**
+```
+Cuatro huelgas y movilizaciones que marcaron la historia de Chile y el gobierno de sus presidentes:
+
+🕯️ 1907 · Pedro Montt: miles de obreros del salitre llegaron a Iquique para pedir que les pagaran en dinero y no en fichas. El 21 de diciembre, el ejército abrió fuego en la Escuela Santa María. La cifra de víctimas aún se discute.
+🚚 1972 · Salvador Allende: el paro de octubre de camioneros y comerciantes paralizó el país durante casi un mes.
+🐧 2006 · Michelle Bachelet: la revolución pingüina, con tomas de liceos de estudiantes secundarios, llevó a reemplazar la LOCE por la LGE.
+✊ 2019 · Sebastián Piñera: en pleno estallido social, la huelga general del 12 de noviembre. El 15 de noviembre se firmó el acuerdo para una nueva Constitución.
+
+💬 ¿Cuál crees que cambió más a Chile?
+🔔 Suscríbete para más historia de Chile.
+
+#shorts #historiadechile #chile #huelga #historia #memoria
+```
+
+---
+
+### Balmaceda y la Guerra Civil de 1891
+*Video:* `balmaceda-guerra-civil-1891.mp4`
+
+#### TikTok
+```
+1891: Chile se partió en DOS ⚔️ El Ejército con el presidente… y la Armada contra él 🚢
+
+José Manuel Balmaceda llenó Chile de obras (¡hola, viaducto del Malleco! 🚂), pero chocó con el Congreso por el presupuesto, y estalló la guerra civil. Torpedos en Caldera, batallas en Concón y Placilla… y un final trágico.
+
+¿Visionario o autoritario? Te leo 👇
+
+#historiadechile #chile #balmaceda #guerracivil #1891 #historia #presidentesdechile #sabiasque #valparaiso
+```
+
+#### YouTube Shorts
+**Título:**
+```
+BALMACEDA y la Guerra Civil de 1891 ⚔️🇨🇱 #shorts
+```
+**Descripción:**
+```
+En 1891, Chile se partió en dos: el Ejército, con el presidente José Manuel Balmaceda, y la Armada, con el Congreso.
+
+🚂 Balmaceda (1886–1891) usó la riqueza del salitre para llenar el país de obras: ferrocarriles, escuelas, puertos y el viaducto del Malleco.
+📜 En 1891 el Congreso no aprobó el presupuesto y Balmaceda decidió gobernar con el del año anterior.
+🚢 La escuadra se sublevó, zarpó al norte y tomó las salitreras. En Caldera, un torpedo hundió al blindado Blanco Encalada.
+⚔️ En agosto, las batallas de Concón y Placilla dieron la victoria al Congreso. Murieron miles de chilenos.
+🕯️ Balmaceda se refugió en la Legación Argentina y murió el 19 de septiembre de 1891, un día después de terminar su mandato. Comenzaba la república parlamentaria.
+
+💬 ¿Visionario o autoritario?
+🔔 Suscríbete para más historia de Chile.
+
+#shorts #historiadechile #chile #balmaceda #guerracivil #historia
+```
+
+---
+
+### Pedro Aguirre Cerda · Parte 1: Don Tinto
+*Video:* `aguirre-cerda-parte-1.mp4`
+
+#### TikTok
+```
+Le decían "DON TINTO" 🍷… y fue uno de los presidentes más queridos de Chile 🇨🇱
+
+👨‍🌾 Hijo de campesinos de Pocuro
+👨‍🏫 Profesor y abogado
+✍️ Nombró a Gabriela Mistral directora de un liceo en Punta Arenas
+🗳️ Ganó en 1938 por apenas ~4.000 votos: "pan, techo y abrigo"
+
+Parte 2 muy pronto 👀 ¡Sígueme para no perdértela!
+
+#historiadechile #chile #pedroaguirrecerda #dontinto #gabrielamistral #presidentesdechile #historia #sabiasque #parte1
+```
+
+#### YouTube Shorts
+**Título:**
+```
+¿Por qué le decían DON TINTO? 🍷 Pedro Aguirre Cerda · Parte 1 #shorts
+```
+**Descripción:**
+```
+Pedro Aguirre Cerda, el presidente al que le decían "Don Tinto" (por su piel morena y por sus viñas).
+
+📍 Nació en 1879 en Pocuro, cerca de Los Andes, en una familia campesina, y quedó huérfano de padre siendo niño.
+👨‍🏫 Fue profesor y abogado, y nunca dejó de pensar como maestro.
+✍️ En 1918, como ministro de Instrucción Pública, nombró a Gabriela Mistral directora del Liceo de Niñas de Punta Arenas. Años después, ella ganaría el Nobel de Literatura (1945).
+🗳️ En 1938 fue el candidato del Frente Popular con el lema "Pan, techo y abrigo", y ganó por apenas unos 4.000 votos.
+
+▶️ Parte 2: un terremoto, un barco lleno de refugiados… y la Antártica.
+🔔 Suscríbete para no perdértela.
+
+#shorts #historiadechile #chile #pedroaguirrecerda #gabrielamistral #historia
+```
+
+---
+
+### Pedro Aguirre Cerda · Parte 2: Gobernar es educar
+*Video:* `aguirre-cerda-parte-2.mp4`
+
+#### TikTok
+```
+Llevaba 1 mes en el poder… cuando ocurrió el terremoto más mortífero de la historia de Chile 💥
+
+Pedro Aguirre Cerda · Parte 2:
+🏭 Creó la Corfo
+🚢 Llegó el Winnipeg con +2.000 refugiados (gracias a Neruda)
+🧊 Fijó el Territorio Chileno Antártico
+🏫 "Gobernar es educar": cientos de escuelas
+
+¿Qué presidente quieres que cuente ahora? 👇
+
+#historiadechile #chile #pedroaguirrecerda #terremotodechillan #winnipeg #neruda #antartica #corfo #historia #parte2
+```
+
+#### YouTube Shorts
+**Título:**
+```
+Terremoto, Winnipeg y Antártica: Pedro Aguirre Cerda · Parte 2 🇨🇱 #shorts
+```
+**Descripción:**
+```
+Segunda parte de la historia de Pedro Aguirre Cerda (1938–1941):
+
+💥 24 de enero de 1939: el terremoto de Chillán, el más mortífero de la historia de Chile, cuando llevaba solo un mes en el poder.
+🏭 Para levantar el país creó la Corfo, que después impulsaría Endesa, ENAP y la CAP.
+🚢 1939: el Winnipeg llegó a Valparaíso con más de dos mil refugiados españoles, gracias a la gestión de Pablo Neruda.
+🧊 1940: fijó los límites del Territorio Chileno Antártico (entre los meridianos 53° y 90° O).
+🏫 "Gobernar es educar": abrió cientos de escuelas a lo largo de Chile.
+🕯️ Murió de tuberculosis en noviembre de 1941, sin terminar su mandato, y miles de personas lo despidieron en las calles.
+
+▶️ Mira la Parte 1: "¿Por qué le decían Don Tinto?"
+💬 ¿Qué presidente quieres que cuente ahora?
+🔔 Suscríbete para más historia de Chile.
+
+#shorts #historiadechile #chile #pedroaguirrecerda #winnipeg #antartica #historia
+```
+
+---
+
+### Los poderes del Estado de Chile
+*Video:* `poderes-del-estado-de-chile.mp4`
+
+#### TikTok
+```
+¿Sabías que el Congreso de Chile NO está en Santiago? 🏛️ Está en Valparaíso.
+
+Los 3 poderes del Estado explicados en 1 minuto 🇨🇱
+🔴 Ejecutivo: el Presidente, 4 años, sin reelección inmediata
+🔵 Legislativo: 155 diputados + 50 senadores
+🟡 Judicial: Corte Suprema con 21 ministros
+⚖️ ¡Y se controlan entre sí!
+
+¿Cuál crees que tiene más poder? 👇
+
+#chile #educacioncivica #poderesdelestado #congreso #constitucion #aprendeentiktok #estudiantes #historiadechile #sabiasque #civica
+```
+
+#### YouTube Shorts
+**Título:**
+```
+Los 3 PODERES del Estado de Chile en 1 minuto 🏛️🇨🇱 #shorts
+```
+**Descripción:**
+```
+¿Sabías que el Congreso de Chile no está en Santiago, sino en Valparaíso? Te explico los tres poderes del Estado en un minuto:
+
+🔴 Poder Ejecutivo: lo encabeza el Presidente de la República, jefe de Estado y de Gobierno. Gobierna desde La Moneda por cuatro años, sin reelección inmediata, junto a sus ministros.
+🔵 Poder Legislativo: el Congreso Nacional, con la Cámara de Diputadas y Diputados (155) y el Senado (50). Discuten y aprueban las leyes, y sesionan en Valparaíso desde 1990.
+🟡 Poder Judicial: resuelve los conflictos y aplica la ley. Lo encabeza la Corte Suprema, con 21 ministros.
+
+⚖️ Se controlan entre sí: veto presidencial, insistencia del Congreso con dos tercios y acusación constitucional (la Cámara acusa y el Senado juzga).
+🏛️ También hay órganos autónomos, como la Contraloría, el Tribunal Constitucional, el Banco Central y el Servel.
+
+💬 ¿Cuál crees que tiene más poder?
+🔔 Suscríbete para aprender más de Chile.
+
+#shorts #chile #educacioncivica #constitucion #congreso #estudiantes
+```
