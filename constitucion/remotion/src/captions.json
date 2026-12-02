@@ -1,0 +1,1190 @@
+[
+{
+"start": 0.097,
+"end": 1.182,
+"words": [
+{
+"w": "En",
+"t": 0.097,
+"e": 0.238,
+"hl": false,
+"brk": false
+},
+{
+"w": "2020,",
+"t": 0.286,
+"e": 0.923,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 1.182,
+"end": 3.081,
+"words": [
+{
+"w": "Chile",
+"t": 1.182,
+"e": 1.382,
+"hl": false,
+"brk": false
+},
+{
+"w": "votó",
+"t": 1.406,
+"e": 1.618,
+"hl": false,
+"brk": false
+},
+{
+"w": "por",
+"t": 1.689,
+"e": 1.783,
+"hl": false,
+"brk": false
+},
+{
+"w": "cambiar",
+"t": 1.831,
+"e": 2.114,
+"hl": true,
+"brk": false
+},
+{
+"w": "su",
+"t": 2.114,
+"e": 2.22,
+"hl": false,
+"brk": false
+},
+{
+"w": "Constitución…",
+"t": 2.267,
+"e": 2.892,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 3.081,
+"end": 3.894,
+"words": [
+{
+"w": "y",
+"t": 3.081,
+"e": 3.128,
+"hl": false,
+"brk": false
+},
+{
+"w": "después",
+"t": 3.163,
+"e": 3.481,
+"hl": false,
+"brk": false
+},
+{
+"w": "rechazó",
+"t": 3.482,
+"e": 3.859,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 3.894,
+"end": 5.614,
+"words": [
+{
+"w": "dos",
+"t": 3.894,
+"e": 4.024,
+"hl": true,
+"brk": false
+},
+{
+"w": "propuestas",
+"t": 4.095,
+"e": 4.52,
+"hl": true,
+"brk": false
+},
+{
+"w": "seguidas.",
+"t": 4.519,
+"e": 5.014,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 5.884,
+"end": 7.31,
+"words": [
+{
+"w": "¿Cómo",
+"t": 5.884,
+"e": 6.084,
+"hl": false,
+"brk": false
+},
+{
+"w": "llegamos",
+"t": 6.12,
+"e": 6.474,
+"hl": false,
+"brk": false
+},
+{
+"w": "aquí?",
+"t": 6.474,
+"e": 6.71,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 7.571,
+"end": 8.325,
+"words": [
+{
+"w": "La",
+"t": 7.571,
+"e": 7.689,
+"hl": false,
+"brk": false
+},
+{
+"w": "Constitución",
+"t": 7.748,
+"e": 8.314,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 8.325,
+"end": 10.153,
+"words": [
+{
+"w": "es",
+"t": 8.325,
+"e": 8.431,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 8.467,
+"e": 8.55,
+"hl": false,
+"brk": false
+},
+{
+"w": "ley",
+"t": 8.561,
+"e": 8.702,
+"hl": true,
+"brk": false
+},
+{
+"w": "más",
+"t": 8.738,
+"e": 8.915,
+"hl": false,
+"brk": false
+},
+{
+"w": "importante",
+"t": 8.939,
+"e": 9.446,
+"hl": true,
+"brk": false
+},
+{
+"w": "del",
+"t": 9.469,
+"e": 9.575,
+"hl": false,
+"brk": false
+},
+{
+"w": "país:",
+"t": 9.646,
+"e": 9.941,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 10.153,
+"end": 11.038,
+"words": [
+{
+"w": "organiza",
+"t": 10.153,
+"e": 10.613,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 10.625,
+"e": 10.684,
+"hl": false,
+"brk": false
+},
+{
+"w": "Estado",
+"t": 10.684,
+"e": 11.002,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 11.038,
+"end": 12.994,
+"words": [
+{
+"w": "y",
+"t": 11.038,
+"e": 11.05,
+"hl": false,
+"brk": false
+},
+{
+"w": "garantiza",
+"t": 11.097,
+"e": 11.592,
+"hl": false,
+"brk": false
+},
+{
+"w": "nuestros",
+"t": 11.616,
+"e": 11.899,
+"hl": false,
+"brk": false
+},
+{
+"w": "derechos.",
+"t": 11.934,
+"e": 12.394,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 13.267,
+"end": 14.964,
+"words": [
+{
+"w": "Chile",
+"t": 13.267,
+"e": 13.515,
+"hl": false,
+"brk": false
+},
+{
+"w": "ha",
+"t": 13.514,
+"e": 13.561,
+"hl": false,
+"brk": false
+},
+{
+"w": "tenido",
+"t": 13.62,
+"e": 13.903,
+"hl": false,
+"brk": false
+},
+{
+"w": "varias.",
+"t": 13.939,
+"e": 14.364,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 15.236,
+"end": 16.722,
+"words": [
+{
+"w": "La",
+"t": 15.236,
+"e": 15.366,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 15.389,
+"e": 15.46,
+"hl": false,
+"brk": false
+},
+{
+"w": "1833",
+"t": 15.483,
+"e": 16.674,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 16.722,
+"end": 18.031,
+"words": [
+{
+"w": "duró",
+"t": 16.722,
+"e": 16.899,
+"hl": false,
+"brk": false
+},
+{
+"w": "92",
+"t": 16.922,
+"e": 17.37,
+"hl": true,
+"brk": false
+},
+{
+"w": "años,",
+"t": 17.37,
+"e": 17.818,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 18.031,
+"end": 20.081,
+"words": [
+{
+"w": "la",
+"t": 18.031,
+"e": 18.149,
+"hl": false,
+"brk": false
+},
+{
+"w": "más",
+"t": 18.16,
+"e": 18.313,
+"hl": false,
+"brk": false
+},
+{
+"w": "longeva",
+"t": 18.349,
+"e": 18.703,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 18.726,
+"e": 18.797,
+"hl": false,
+"brk": false
+},
+{
+"w": "nuestra",
+"t": 18.833,
+"e": 19.045,
+"hl": false,
+"brk": false
+},
+{
+"w": "historia.",
+"t": 19.092,
+"e": 19.481,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 20.33,
+"end": 21.757,
+"words": [
+{
+"w": "La",
+"t": 20.33,
+"e": 20.471,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 20.495,
+"e": 20.566,
+"hl": false,
+"brk": false
+},
+{
+"w": "1925",
+"t": 20.59,
+"e": 21.746,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 21.757,
+"end": 23.772,
+"words": [
+{
+"w": "separó",
+"t": 21.757,
+"e": 22.111,
+"hl": false,
+"brk": false
+},
+{
+"w": "a",
+"t": 22.111,
+"e": 22.182,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 22.182,
+"e": 22.265,
+"hl": false,
+"brk": false
+},
+{
+"w": "Iglesia",
+"t": 22.335,
+"e": 22.689,
+"hl": true,
+"brk": false
+},
+{
+"w": "del",
+"t": 22.712,
+"e": 22.806,
+"hl": false,
+"brk": false
+},
+{
+"w": "Estado.",
+"t": 22.818,
+"e": 23.172,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 24.033,
+"end": 25.861,
+"words": [
+{
+"w": "La",
+"t": 24.033,
+"e": 24.163,
+"hl": false,
+"brk": false
+},
+{
+"w": "actual",
+"t": 24.175,
+"e": 24.423,
+"hl": false,
+"brk": false
+},
+{
+"w": "es",
+"t": 24.422,
+"e": 24.505,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 24.54,
+"e": 24.587,
+"hl": false,
+"brk": false
+},
+{
+"w": "1980,",
+"t": 24.623,
+"e": 25.661,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 25.861,
+"end": 27.217,
+"words": [
+{
+"w": "redactada",
+"t": 25.861,
+"e": 26.333,
+"hl": false,
+"brk": false
+},
+{
+"w": "durante",
+"t": 26.356,
+"e": 26.639,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 26.663,
+"e": 26.722,
+"hl": false,
+"brk": false
+},
+{
+"w": "dictadura",
+"t": 26.745,
+"e": 27.193,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 27.217,
+"end": 28.725,
+"words": [
+{
+"w": "de",
+"t": 27.217,
+"e": 27.276,
+"hl": false,
+"brk": false
+},
+{
+"w": "Augusto",
+"t": 27.276,
+"e": 27.653,
+"hl": true,
+"brk": false
+},
+{
+"w": "Pinochet.",
+"t": 27.712,
+"e": 28.125,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 28.986,
+"end": 30.731,
+"words": [
+{
+"w": "Ha",
+"t": 28.986,
+"e": 29.104,
+"hl": false,
+"brk": false
+},
+{
+"w": "sido",
+"t": 29.116,
+"e": 29.364,
+"hl": false,
+"brk": false
+},
+{
+"w": "reformada",
+"t": 29.387,
+"e": 29.823,
+"hl": true,
+"brk": false
+},
+{
+"w": "muchas",
+"t": 29.847,
+"e": 30.142,
+"hl": false,
+"brk": false
+},
+{
+"w": "veces,",
+"t": 30.177,
+"e": 30.519,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 30.731,
+"end": 31.91,
+"words": [
+{
+"w": "como",
+"t": 30.731,
+"e": 30.896,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 30.908,
+"e": 30.967,
+"hl": false,
+"brk": false
+},
+{
+"w": "2005,",
+"t": 31.014,
+"e": 31.686,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 31.91,
+"end": 33.442,
+"words": [
+{
+"w": "con",
+"t": 31.91,
+"e": 32.051,
+"hl": false,
+"brk": false
+},
+{
+"w": "Ricardo",
+"t": 32.052,
+"e": 32.441,
+"hl": true,
+"brk": false
+},
+{
+"w": "Lagos.",
+"t": 32.465,
+"e": 32.842,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 33.726,
+"end": 35.035,
+"words": [
+{
+"w": "Tras",
+"t": 33.726,
+"e": 33.95,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 33.95,
+"e": 34.021,
+"hl": false,
+"brk": false
+},
+{
+"w": "estallido",
+"t": 34.021,
+"e": 34.41,
+"hl": true,
+"brk": false
+},
+{
+"w": "social,",
+"t": 34.41,
+"e": 34.835,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 35.035,
+"end": 36.05,
+"words": [
+{
+"w": "en",
+"t": 35.035,
+"e": 35.129,
+"hl": false,
+"brk": false
+},
+{
+"w": "2020,",
+"t": 35.177,
+"e": 35.826,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 36.05,
+"end": 36.733,
+"words": [
+{
+"w": "el",
+"t": 36.05,
+"e": 36.144,
+"hl": false,
+"brk": false
+},
+{
+"w": "Apruebo",
+"t": 36.144,
+"e": 36.427,
+"hl": true,
+"brk": false
+},
+{
+"w": "ganó",
+"t": 36.462,
+"e": 36.674,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 36.733,
+"end": 38.808,
+"words": [
+{
+"w": "con",
+"t": 36.733,
+"e": 36.851,
+"hl": false,
+"brk": false
+},
+{
+"w": "un",
+"t": 36.863,
+"e": 36.969,
+"hl": false,
+"brk": false
+},
+{
+"w": "78",
+"t": 36.981,
+"e": 37.665,
+"hl": true,
+"brk": false
+},
+{
+"w": "por",
+"t": 37.724,
+"e": 37.818,
+"hl": false,
+"brk": false
+},
+{
+"w": "ciento.",
+"t": 37.842,
+"e": 38.208,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 39.033,
+"end": 40.283,
+"words": [
+{
+"w": "Pero",
+"t": 39.033,
+"e": 39.198,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 39.198,
+"e": 39.257,
+"hl": false,
+"brk": false
+},
+{
+"w": "2022,",
+"t": 39.292,
+"e": 40.047,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 40.283,
+"end": 41.521,
+"words": [
+{
+"w": "la",
+"t": 40.283,
+"e": 40.377,
+"hl": false,
+"brk": false
+},
+{
+"w": "propuesta",
+"t": 40.436,
+"e": 40.825,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 40.849,
+"e": 40.92,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 40.943,
+"e": 41.002,
+"hl": false,
+"brk": false
+},
+{
+"w": "Convención",
+"t": 41.061,
+"e": 41.509,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 41.521,
+"end": 42.17,
+"words": [
+{
+"w": "fue",
+"t": 41.521,
+"e": 41.651,
+"hl": false,
+"brk": false
+},
+{
+"w": "rechazada",
+"t": 41.651,
+"e": 42.111,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 42.17,
+"end": 43.833,
+"words": [
+{
+"w": "con",
+"t": 42.17,
+"e": 42.288,
+"hl": false,
+"brk": false
+},
+{
+"w": "un",
+"t": 42.3,
+"e": 42.406,
+"hl": false,
+"brk": false
+},
+{
+"w": "62",
+"t": 42.417,
+"e": 43.018,
+"hl": true,
+"brk": false
+},
+{
+"w": "por",
+"t": 43.09,
+"e": 43.184,
+"hl": false,
+"brk": false
+},
+{
+"w": "ciento…",
+"t": 43.208,
+"e": 43.585,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 43.833,
+"end": 45.059,
+"words": [
+{
+"w": "y",
+"t": 43.833,
+"e": 43.916,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 43.915,
+"e": 43.998,
+"hl": false,
+"brk": false
+},
+{
+"w": "2023,",
+"t": 44.045,
+"e": 44.882,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 45.059,
+"end": 46.509,
+"words": [
+{
+"w": "el",
+"t": 45.059,
+"e": 45.189,
+"hl": false,
+"brk": false
+},
+{
+"w": "segundo",
+"t": 45.189,
+"e": 45.519,
+"hl": true,
+"brk": false
+},
+{
+"w": "texto",
+"t": 45.601,
+"e": 45.86,
+"hl": false,
+"brk": false
+},
+{
+"w": "también,",
+"t": 45.92,
+"e": 46.297,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 46.509,
+"end": 48.195,
+"words": [
+{
+"w": "con",
+"t": 46.509,
+"e": 46.639,
+"hl": false,
+"brk": false
+},
+{
+"w": "un",
+"t": 46.639,
+"e": 46.757,
+"hl": false,
+"brk": false
+},
+{
+"w": "56.",
+"t": 46.769,
+"e": 47.595,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 48.467,
+"end": 49.139,
+"words": [
+{
+"w": "Por",
+"t": 48.467,
+"e": 48.62,
+"hl": false,
+"brk": false
+},
+{
+"w": "eso,",
+"t": 48.62,
+"e": 48.915,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 49.139,
+"end": 51.014,
+"words": [
+{
+"w": "la",
+"t": 49.139,
+"e": 49.233,
+"hl": false,
+"brk": false
+},
+{
+"w": "Constitución",
+"t": 49.292,
+"e": 49.834,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 49.882,
+"e": 49.941,
+"hl": false,
+"brk": false
+},
+{
+"w": "1980",
+"t": 49.976,
+"e": 51.002,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 51.014,
+"end": 52.333,
+"words": [
+{
+"w": "sigue",
+"t": 51.014,
+"e": 51.25,
+"hl": false,
+"brk": false
+},
+{
+"w": "vigente.",
+"t": 51.285,
+"e": 51.733,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 52.583,
+"end": 54.763,
+"words": [
+{
+"w": "¿Crees",
+"t": 52.583,
+"e": 52.783,
+"hl": false,
+"brk": false
+},
+{
+"w": "que",
+"t": 52.818,
+"e": 52.889,
+"hl": false,
+"brk": false
+},
+{
+"w": "Chile",
+"t": 52.948,
+"e": 53.172,
+"hl": false,
+"brk": false
+},
+{
+"w": "necesita",
+"t": 53.196,
+"e": 53.668,
+"hl": false,
+"brk": false
+},
+{
+"w": "una",
+"t": 53.679,
+"e": 53.844,
+"hl": false,
+"brk": false
+},
+{
+"w": "nueva?",
+"t": 53.868,
+"e": 54.163,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 55.024,
+"end": 56.673,
+"words": [
+{
+"w": "Te",
+"t": 55.024,
+"e": 55.118,
+"hl": false,
+"brk": false
+},
+{
+"w": "leo",
+"t": 55.142,
+"e": 55.307,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 55.318,
+"e": 55.436,
+"hl": false,
+"brk": false
+},
+{
+"w": "comentarios.",
+"t": 55.436,
+"e": 56.073,
+"hl": true,
+"brk": true
+}
+]
+}
+]
