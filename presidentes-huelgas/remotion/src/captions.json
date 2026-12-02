@@ -1,0 +1,1163 @@
+[
+{
+"start": 0.099,
+"end": 0.957,
+"words": [
+{
+"w": "Una",
+"t": 0.099,
+"e": 0.283,
+"hl": false,
+"brk": false
+},
+{
+"w": "huelga",
+"t": 0.32,
+"e": 0.553,
+"hl": true,
+"brk": false
+},
+{
+"w": "en",
+"t": 0.552,
+"e": 0.675,
+"hl": false,
+"brk": false
+},
+{
+"w": "Chile",
+"t": 0.675,
+"e": 0.883,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 0.957,
+"end": 2.109,
+"words": [
+{
+"w": "terminó",
+"t": 0.957,
+"e": 1.288,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 1.312,
+"e": 1.373,
+"hl": false,
+"brk": false
+},
+{
+"w": "una",
+"t": 1.386,
+"e": 1.509,
+"hl": false,
+"brk": false
+},
+{
+"w": "escuela…",
+"t": 1.521,
+"e": 1.95,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 2.109,
+"end": 3.738,
+"words": [
+{
+"w": "con",
+"t": 2.109,
+"e": 2.232,
+"hl": false,
+"brk": false
+},
+{
+"w": "cientos",
+"t": 2.256,
+"e": 2.599,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 2.624,
+"e": 2.673,
+"hl": false,
+"brk": false
+},
+{
+"w": "muertos.",
+"t": 2.697,
+"e": 3.138,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 4.032,
+"end": 6.347,
+"words": [
+{
+"w": "Iquique,",
+"t": 4.032,
+"e": 4.498,
+"hl": true,
+"brk": true
+},
+{
+"w": "1907.",
+"t": 4.718,
+"e": 5.747,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 6.63,
+"end": 8.603,
+"words": [
+{
+"w": "Presidente:",
+"t": 6.63,
+"e": 7.243,
+"hl": false,
+"brk": true
+},
+{
+"w": "Pedro",
+"t": 7.476,
+"e": 7.709,
+"hl": true,
+"brk": false
+},
+{
+"w": "Montt.",
+"t": 7.733,
+"e": 8.003,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 8.873,
+"end": 10.123,
+"words": [
+{
+"w": "Miles",
+"t": 8.873,
+"e": 9.179,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 9.216,
+"e": 9.265,
+"hl": false,
+"brk": false
+},
+{
+"w": "obreros",
+"t": 9.265,
+"e": 9.584,
+"hl": false,
+"brk": false
+},
+{
+"w": "del",
+"t": 9.608,
+"e": 9.731,
+"hl": false,
+"brk": false
+},
+{
+"w": "salitre",
+"t": 9.73,
+"e": 10.085,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 10.123,
+"end": 11.042,
+"words": [
+{
+"w": "bajaron",
+"t": 10.123,
+"e": 10.466,
+"hl": false,
+"brk": false
+},
+{
+"w": "a",
+"t": 10.478,
+"e": 10.551,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 10.551,
+"e": 10.637,
+"hl": false,
+"brk": false
+},
+{
+"w": "ciudad",
+"t": 10.649,
+"e": 10.968,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 11.042,
+"end": 12.39,
+"words": [
+{
+"w": "para",
+"t": 11.042,
+"e": 11.152,
+"hl": false,
+"brk": false
+},
+{
+"w": "exigir",
+"t": 11.176,
+"e": 11.495,
+"hl": false,
+"brk": false
+},
+{
+"w": "algo",
+"t": 11.495,
+"e": 11.691,
+"hl": false,
+"brk": false
+},
+{
+"w": "básico:",
+"t": 11.728,
+"e": 12.145,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 12.39,
+"end": 13.738,
+"words": [
+{
+"w": "que",
+"t": 12.39,
+"e": 12.464,
+"hl": false,
+"brk": false
+},
+{
+"w": "les",
+"t": 12.488,
+"e": 12.611,
+"hl": false,
+"brk": false
+},
+{
+"w": "pagaran",
+"t": 12.672,
+"e": 13.015,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 13.027,
+"e": 13.113,
+"hl": false,
+"brk": false
+},
+{
+"w": "dinero,",
+"t": 13.149,
+"e": 13.504,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 13.738,
+"end": 15.183,
+"words": [
+{
+"w": "y",
+"t": 13.738,
+"e": 13.824,
+"hl": false,
+"brk": false
+},
+{
+"w": "no",
+"t": 13.86,
+"e": 13.983,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 14.02,
+"e": 14.13,
+"hl": false,
+"brk": false
+},
+{
+"w": "fichas.",
+"t": 14.13,
+"e": 14.583,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 15.49,
+"end": 16.924,
+"words": [
+{
+"w": "El",
+"t": 15.49,
+"e": 15.613,
+"hl": false,
+"brk": false
+},
+{
+"w": "21",
+"t": 15.637,
+"e": 16.041,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 16.066,
+"e": 16.14,
+"hl": false,
+"brk": false
+},
+{
+"w": "diciembre,",
+"t": 16.176,
+"e": 16.678,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 16.924,
+"end": 18.064,
+"words": [
+{
+"w": "el",
+"t": 16.924,
+"e": 17.022,
+"hl": false,
+"brk": false
+},
+{
+"w": "ejército",
+"t": 17.022,
+"e": 17.512,
+"hl": false,
+"brk": false
+},
+{
+"w": "abrió",
+"t": 17.512,
+"e": 17.757,
+"hl": false,
+"brk": false
+},
+{
+"w": "fuego",
+"t": 17.782,
+"e": 18.039,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 18.064,
+"end": 19.902,
+"words": [
+{
+"w": "en",
+"t": 18.064,
+"e": 18.113,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 18.149,
+"e": 18.198,
+"hl": false,
+"brk": false
+},
+{
+"w": "escuela",
+"t": 18.235,
+"e": 18.59,
+"hl": true,
+"brk": false
+},
+{
+"w": "Santa",
+"t": 18.591,
+"e": 18.897,
+"hl": true,
+"brk": false
+},
+{
+"w": "María.",
+"t": 18.922,
+"e": 19.302,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 20.172,
+"end": 21.667,
+"words": [
+{
+"w": "1972.",
+"t": 20.172,
+"e": 21.557,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 21.667,
+"end": 23.762,
+"words": [
+{
+"w": "Presidente:",
+"t": 21.667,
+"e": 22.194,
+"hl": false,
+"brk": true
+},
+{
+"w": "Salvador",
+"t": 22.341,
+"e": 22.77,
+"hl": true,
+"brk": false
+},
+{
+"w": "Allende.",
+"t": 22.77,
+"e": 23.162,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 24.044,
+"end": 25.282,
+"words": [
+{
+"w": "Camioneros",
+"t": 24.044,
+"e": 24.595,
+"hl": true,
+"brk": false
+},
+{
+"w": "y",
+"t": 24.608,
+"e": 24.62,
+"hl": false,
+"brk": false
+},
+{
+"w": "comerciantes",
+"t": 24.681,
+"e": 25.269,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 25.282,
+"end": 26.814,
+"words": [
+{
+"w": "iniciaron",
+"t": 25.282,
+"e": 25.723,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 25.735,
+"e": 25.821,
+"hl": false,
+"brk": false
+},
+{
+"w": "paro",
+"t": 25.895,
+"e": 26.067,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 26.103,
+"e": 26.164,
+"hl": false,
+"brk": false
+},
+{
+"w": "octubre,",
+"t": 26.176,
+"e": 26.568,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 26.814,
+"end": 27.843,
+"words": [
+{
+"w": "que",
+"t": 26.814,
+"e": 26.888,
+"hl": false,
+"brk": false
+},
+{
+"w": "paralizó",
+"t": 26.949,
+"e": 27.39,
+"hl": true,
+"brk": false
+},
+{
+"w": "al",
+"t": 27.39,
+"e": 27.464,
+"hl": false,
+"brk": false
+},
+{
+"w": "país",
+"t": 27.537,
+"e": 27.794,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 27.843,
+"end": 29.497,
+"words": [
+{
+"w": "durante",
+"t": 27.843,
+"e": 28.162,
+"hl": false,
+"brk": false
+},
+{
+"w": "casi",
+"t": 28.235,
+"e": 28.468,
+"hl": false,
+"brk": false
+},
+{
+"w": "un",
+"t": 28.493,
+"e": 28.591,
+"hl": false,
+"brk": false
+},
+{
+"w": "mes.",
+"t": 28.627,
+"e": 28.897,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 29.804,
+"end": 30.674,
+"words": [
+{
+"w": "2006.",
+"t": 29.804,
+"e": 30.539,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 30.674,
+"end": 32.855,
+"words": [
+{
+"w": "Presidenta:",
+"t": 30.674,
+"e": 31.25,
+"hl": false,
+"brk": true
+},
+{
+"w": "Michelle",
+"t": 31.446,
+"e": 31.85,
+"hl": true,
+"brk": false
+},
+{
+"w": "Bachelet.",
+"t": 31.875,
+"e": 32.255,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 33.15,
+"end": 34.571,
+"words": [
+{
+"w": "Miles",
+"t": 33.15,
+"e": 33.456,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 33.493,
+"e": 33.542,
+"hl": false,
+"brk": false
+},
+{
+"w": "estudiantes",
+"t": 33.554,
+"e": 34.032,
+"hl": false,
+"brk": false
+},
+{
+"w": "secundarios",
+"t": 34.032,
+"e": 34.571,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 34.571,
+"end": 36.323,
+"words": [
+{
+"w": "se",
+"t": 34.571,
+"e": 34.669,
+"hl": false,
+"brk": false
+},
+{
+"w": "tomaron",
+"t": 34.73,
+"e": 35.049,
+"hl": false,
+"brk": false
+},
+{
+"w": "sus",
+"t": 35.049,
+"e": 35.221,
+"hl": false,
+"brk": false
+},
+{
+"w": "liceos.",
+"t": 35.257,
+"e": 35.723,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 36.642,
+"end": 37.672,
+"words": [
+{
+"w": "La",
+"t": 36.642,
+"e": 36.777,
+"hl": false,
+"brk": false
+},
+{
+"w": "revolución",
+"t": 36.801,
+"e": 37.291,
+"hl": false,
+"brk": false
+},
+{
+"w": "pingüina",
+"t": 37.316,
+"e": 37.659,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 37.672,
+"end": 38.468,
+"words": [
+{
+"w": "obligó",
+"t": 37.672,
+"e": 38.003,
+"hl": false,
+"brk": false
+},
+{
+"w": "a",
+"t": 38.002,
+"e": 38.051,
+"hl": false,
+"brk": false
+},
+{
+"w": "cambiar",
+"t": 38.113,
+"e": 38.456,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 38.468,
+"end": 40.036,
+"words": [
+{
+"w": "la",
+"t": 38.468,
+"e": 38.566,
+"hl": false,
+"brk": false
+},
+{
+"w": "ley",
+"t": 38.578,
+"e": 38.75,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 38.799,
+"e": 38.848,
+"hl": false,
+"brk": false
+},
+{
+"w": "educación.",
+"t": 38.897,
+"e": 39.436,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 40.319,
+"end": 41.385,
+"words": [
+{
+"w": "2019.",
+"t": 40.319,
+"e": 41.238,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 41.385,
+"end": 43.615,
+"words": [
+{
+"w": "Presidente:",
+"t": 41.385,
+"e": 41.936,
+"hl": false,
+"brk": true
+},
+{
+"w": "Sebastián",
+"t": 42.12,
+"e": 42.622,
+"hl": true,
+"brk": false
+},
+{
+"w": "Piñera.",
+"t": 42.635,
+"e": 43.015,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 43.897,
+"end": 45.392,
+"words": [
+{
+"w": "En",
+"t": 43.897,
+"e": 44.093,
+"hl": false,
+"brk": false
+},
+{
+"w": "pleno",
+"t": 44.105,
+"e": 44.289,
+"hl": false,
+"brk": false
+},
+{
+"w": "estallido",
+"t": 44.289,
+"e": 44.718,
+"hl": true,
+"brk": false
+},
+{
+"w": "social,",
+"t": 44.718,
+"e": 45.147,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 45.392,
+"end": 46.262,
+"words": [
+{
+"w": "una",
+"t": 45.392,
+"e": 45.539,
+"hl": false,
+"brk": false
+},
+{
+"w": "huelga",
+"t": 45.588,
+"e": 45.809,
+"hl": true,
+"brk": false
+},
+{
+"w": "general",
+"t": 45.821,
+"e": 46.201,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 46.262,
+"end": 48.578,
+"words": [
+{
+"w": "paralizó",
+"t": 46.262,
+"e": 46.679,
+"hl": true,
+"brk": false
+},
+{
+"w": "Chile",
+"t": 46.752,
+"e": 46.985,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 47.034,
+"e": 47.095,
+"hl": false,
+"brk": false
+},
+{
+"w": "12",
+"t": 47.157,
+"e": 47.402,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 47.439,
+"e": 47.513,
+"hl": false,
+"brk": false
+},
+{
+"w": "noviembre.",
+"t": 47.549,
+"e": 47.978,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 48.86,
+"end": 49.975,
+"words": [
+{
+"w": "Tres",
+"t": 48.86,
+"e": 49.056,
+"hl": false,
+"brk": false
+},
+{
+"w": "días",
+"t": 49.093,
+"e": 49.277,
+"hl": false,
+"brk": false
+},
+{
+"w": "después,",
+"t": 49.314,
+"e": 49.755,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 49.975,
+"end": 50.931,
+"words": [
+{
+"w": "se",
+"t": 49.975,
+"e": 50.098,
+"hl": false,
+"brk": false
+},
+{
+"w": "firmó",
+"t": 50.123,
+"e": 50.393,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 50.404,
+"e": 50.465,
+"hl": false,
+"brk": false
+},
+{
+"w": "acuerdo",
+"t": 50.466,
+"e": 50.858,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 50.931,
+"end": 52.842,
+"words": [
+{
+"w": "para",
+"t": 50.931,
+"e": 51.09,
+"hl": false,
+"brk": false
+},
+{
+"w": "una",
+"t": 51.115,
+"e": 51.287,
+"hl": false,
+"brk": false
+},
+{
+"w": "nueva",
+"t": 51.311,
+"e": 51.532,
+"hl": false,
+"brk": false
+},
+{
+"w": "Constitución.",
+"t": 51.593,
+"e": 52.242,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 53.113,
+"end": 55.147,
+"words": [
+{
+"w": "¿Cuál",
+"t": 53.113,
+"e": 53.285,
+"hl": false,
+"brk": false
+},
+{
+"w": "crees",
+"t": 53.333,
+"e": 53.505,
+"hl": false,
+"brk": false
+},
+{
+"w": "que",
+"t": 53.554,
+"e": 53.615,
+"hl": false,
+"brk": false
+},
+{
+"w": "cambió",
+"t": 53.664,
+"e": 53.946,
+"hl": false,
+"brk": false
+},
+{
+"w": "más",
+"t": 53.971,
+"e": 54.155,
+"hl": false,
+"brk": false
+},
+{
+"w": "a",
+"t": 54.154,
+"e": 54.203,
+"hl": false,
+"brk": false
+},
+{
+"w": "Chile?",
+"t": 54.265,
+"e": 54.547,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 55.441,
+"end": 58.076,
+"words": [
+{
+"w": "Comenta,",
+"t": 55.441,
+"e": 55.943,
+"hl": true,
+"brk": true
+},
+{
+"w": "y",
+"t": 56.164,
+"e": 56.238,
+"hl": false,
+"brk": false
+},
+{
+"w": "sígueme",
+"t": 56.262,
+"e": 56.605,
+"hl": true,
+"brk": false
+},
+{
+"w": "para",
+"t": 56.679,
+"e": 56.826,
+"hl": false,
+"brk": false
+},
+{
+"w": "más",
+"t": 56.85,
+"e": 57.034,
+"hl": false,
+"brk": false
+},
+{
+"w": "historia.",
+"t": 57.059,
+"e": 57.476,
+"hl": false,
+"brk": true
+}
+]
+}
+]
