@@ -57,6 +57,25 @@ EPISODIOS = {
         ('l11', 'Tú no eres esclavo del celular. Tú decides cuándo lo usas.', 0.8, '-6%', '-5Hz'),
         ('l12', 'Si hoy aguantas una hora sin él, escribe en los comentarios: yo puedo.', 1.6, '-4%', '-4Hz'),
     ],
+    'ep3': [
+        ('l01', 'La motivación no dura.', 0.8, '-10%', '-6Hz'),
+        ('l02', 'El lunes estás a tope. El miércoles... ya no tanto. Y el viernes, ni te acuerdas.', 0.7, '-6%', '-5Hz'),
+        ('l03', 'Y entonces piensas que el problema eres tú.', 0.6, '-8%', '-6Hz'),
+        ('l04', 'Que a los demás les sale fácil. Que tú no naciste disciplinado.', 0.8, '-8%', '-6Hz'),
+        ('l05', 'Pero nadie nace disciplinado.', 0.8, '-8%', '-5Hz'),
+        ('l06', 'La motivación es como una chispa: enciende rápido... pero se apaga rápido.', 0.6, '-8%', '-5Hz'),
+        ('l07', 'La disciplina es como una brasa: pequeña, pero no se apaga.', 1.0, '-8%', '-6Hz'),
+        ('l08', 'Y aquí está lo que casi nadie te cuenta.', 0.8, '-10%', '-7Hz'),
+        ('l09', 'Mejorar un uno por ciento al día no se nota.', 0.5, '-6%', '-5Hz'),
+        ('l10', 'Ni en una semana. Ni en un mes.', 0.6, '-8%', '-5Hz'),
+        ('l11', 'Por eso la mayoría se rinde justo antes de que empiece a funcionar.', 0.8, '-6%', '-5Hz'),
+        ('l12', 'Pero en un año, ese uno por ciento te hace treinta y siete veces mejor.', 0.9, '-6%', '-5Hz'),
+        ('l13', 'Habrá días en los que no tengas ganas. Hazlo igual, aunque sea la versión más pequeña.', 0.7, '-6%', '-5Hz'),
+        ('l14', 'Y si un día fallas, no pasa nada. Solo no falles dos días seguidos.', 0.8, '-6%', '-5Hz'),
+        ('l15', 'No tienes que ser perfecto. Tienes que ser constante.', 0.9, '-8%', '-6Hz'),
+        ('l16', 'La chispa te hace empezar. La brasa te hace llegar.', 0.9, '-10%', '-6Hz'),
+        ('l17', '¿Cuántos días seguidos llevas? Escríbelo en los comentarios.', 1.6, '-4%', '-4Hz'),
+    ],
 }
 INICIO = 0.5  # segundos de aire antes de la primera frase
 

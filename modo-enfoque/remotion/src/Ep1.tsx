@@ -493,7 +493,7 @@ const Card: React.FC<{ at: number; icon: React.ReactNode; txt: string; col: stri
 };
 
 /* Nico haciendo flexión, de perfil. down: 0 arriba, 1 abajo */
-const NicoPlank: React.FC<{ uid: string; down: number; shake?: number; e?: any; x?: number; y?: number; s?: number }> = ({ uid, down, shake = 0, e = {}, x = 0, y = 0, s = 1 }) => {
+export const NicoPlank: React.FC<{ uid: string; down: number; shake?: number; e?: any; x?: number; y?: number; s?: number }> = ({ uid, down, shake = 0, e = {}, x = 0, y = 0, s = 1 }) => {
   const floor = 1300;
   const F: [number, number] = [190, floor - 30];
   const S: [number, number] = [730 + shake, floor - lerp(300, 160, down)];

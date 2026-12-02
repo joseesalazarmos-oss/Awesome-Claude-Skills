@@ -14,7 +14,7 @@ const wt = (p: SP, i: number) => p.L.words[Math.min(i, p.L.words.length - 1)].t 
 void clamp;
 
 /* ---------- decorado e iconos ---------- */
-const LivingRoom: React.FC<{ warm?: number }> = ({ warm = 0 }) => (
+export const LivingRoom: React.FC<{ warm?: number }> = ({ warm = 0 }) => (
   <g>
     <rect width={1080} height={1920} fill={warm ? '#4a3328' : '#251f3a'} />
     <rect y={1460} width={1080} height={460} fill={warm ? '#3a271f' : '#1b162c'} />
@@ -33,13 +33,13 @@ const LivingRoom: React.FC<{ warm?: number }> = ({ warm = 0 }) => (
     </g>
   </g>
 );
-const SofaBack: React.FC = () => (
+export const SofaBack: React.FC = () => (
   <g>
     <rect x={130} y={980} width={820} height={320} rx={70} fill="#7a3b4e" stroke={C.ink} strokeWidth={9} />
     <path d="M 540 1000 V 1260" stroke="#5e2c3c" strokeWidth={10} />
   </g>
 );
-const SofaFront: React.FC = () => (
+export const SofaFront: React.FC = () => (
   <g>
     <rect x={100} y={1240} width={880} height={220} rx={40} fill="#8e475c" stroke={C.ink} strokeWidth={9} />
     <rect x={60} y={1120} width={150} height={340} rx={60} fill="#7a3b4e" stroke={C.ink} strokeWidth={9} />
