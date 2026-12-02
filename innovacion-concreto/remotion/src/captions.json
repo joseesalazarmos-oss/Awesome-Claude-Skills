@@ -1,0 +1,1296 @@
+[
+{
+"start": 0.095,
+"end": 1.027,
+"words": [
+{
+"w": "Esta",
+"t": 0.095,
+"e": 0.356,
+"hl": false,
+"brk": false
+},
+{
+"w": "grieta…",
+"t": 0.368,
+"e": 0.788,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 1.027,
+"end": 2.73,
+"words": [
+{
+"w": "se",
+"t": 1.027,
+"e": 1.175,
+"hl": false,
+"brk": false
+},
+{
+"w": "va",
+"t": 1.186,
+"e": 1.334,
+"hl": false,
+"brk": false
+},
+{
+"w": "a",
+"t": 1.345,
+"e": 1.379,
+"hl": false,
+"brk": false
+},
+{
+"w": "cerrar",
+"t": 1.391,
+"e": 1.743,
+"hl": false,
+"brk": false
+},
+{
+"w": "sola.",
+"t": 1.755,
+"e": 2.13,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 2.92,
+"end": 4.748,
+"words": [
+{
+"w": "Sin",
+"t": 2.92,
+"e": 3.215,
+"hl": false,
+"brk": false
+},
+{
+"w": "que",
+"t": 3.227,
+"e": 3.341,
+"hl": false,
+"brk": false
+},
+{
+"w": "nadie",
+"t": 3.352,
+"e": 3.67,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 3.682,
+"e": 3.773,
+"hl": false,
+"brk": false
+},
+{
+"w": "toque.",
+"t": 3.784,
+"e": 4.148,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 4.932,
+"end": 6.25,
+"words": [
+{
+"w": "El",
+"t": 4.932,
+"e": 5.102,
+"hl": false,
+"brk": false
+},
+{
+"w": "concreto",
+"t": 5.114,
+"e": 5.569,
+"hl": true,
+"brk": false
+},
+{
+"w": "es",
+"t": 5.58,
+"e": 5.694,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 5.705,
+"e": 5.785,
+"hl": false,
+"brk": false
+},
+{
+"w": "material",
+"t": 5.795,
+"e": 6.238,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 6.25,
+"end": 7.534,
+"words": [
+{
+"w": "más",
+"t": 6.25,
+"e": 6.477,
+"hl": false,
+"brk": false
+},
+{
+"w": "usado",
+"t": 6.489,
+"e": 6.796,
+"hl": false,
+"brk": false
+},
+{
+"w": "del",
+"t": 6.807,
+"e": 6.943,
+"hl": false,
+"brk": false
+},
+{
+"w": "mundo,",
+"t": 6.955,
+"e": 7.285,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 7.534,
+"end": 8.94,
+"words": [
+{
+"w": "después",
+"t": 7.534,
+"e": 7.898,
+"hl": false,
+"brk": false
+},
+{
+"w": "del",
+"t": 7.909,
+"e": 8.034,
+"hl": false,
+"brk": false
+},
+{
+"w": "agua.",
+"t": 8.045,
+"e": 8.34,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 9.125,
+"end": 10.443,
+"words": [
+{
+"w": "Pero",
+"t": 9.125,
+"e": 9.318,
+"hl": false,
+"brk": false
+},
+{
+"w": "tiene",
+"t": 9.33,
+"e": 9.569,
+"hl": false,
+"brk": false
+},
+{
+"w": "un",
+"t": 9.58,
+"e": 9.682,
+"hl": false,
+"brk": false
+},
+{
+"w": "problema:",
+"t": 9.693,
+"e": 10.17,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 10.443,
+"end": 11.634,
+"words": [
+{
+"w": "se",
+"t": 10.443,
+"e": 10.557,
+"hl": false,
+"brk": false
+},
+{
+"w": "agrieta.",
+"t": 10.568,
+"e": 11.034,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 11.818,
+"end": 13.08,
+"words": [
+{
+"w": "Y",
+"t": 11.818,
+"e": 11.943,
+"hl": false,
+"brk": false
+},
+{
+"w": "cuando",
+"t": 11.955,
+"e": 12.194,
+"hl": false,
+"brk": false
+},
+{
+"w": "entra",
+"t": 12.205,
+"e": 12.432,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 12.443,
+"e": 12.534,
+"hl": false,
+"brk": false
+},
+{
+"w": "agua,",
+"t": 12.545,
+"e": 12.818,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 13.08,
+"end": 15.1,
+"words": [
+{
+"w": "oxida",
+"t": 13.08,
+"e": 13.478,
+"hl": true,
+"brk": false
+},
+{
+"w": "el",
+"t": 13.489,
+"e": 13.569,
+"hl": false,
+"brk": false
+},
+{
+"w": "acero",
+"t": 13.58,
+"e": 13.91,
+"hl": true,
+"brk": false
+},
+{
+"w": "por",
+"t": 13.92,
+"e": 14.079,
+"hl": false,
+"brk": false
+},
+{
+"w": "dentro.",
+"t": 14.091,
+"e": 14.5,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 15.284,
+"end": 15.977,
+"words": [
+{
+"w": "Por",
+"t": 15.284,
+"e": 15.454,
+"hl": false,
+"brk": false
+},
+{
+"w": "eso,",
+"t": 15.466,
+"e": 15.75,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 15.977,
+"end": 17.33,
+"words": [
+{
+"w": "en",
+"t": 15.977,
+"e": 16.125,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 16.136,
+"e": 16.204,
+"hl": false,
+"brk": false
+},
+{
+"w": "Universidad",
+"t": 16.216,
+"e": 16.807,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 16.818,
+"e": 16.886,
+"hl": false,
+"brk": false
+},
+{
+"w": "Delft,",
+"t": 16.898,
+"e": 17.148,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 17.33,
+"end": 18.534,
+"words": [
+{
+"w": "en",
+"t": 17.33,
+"e": 17.478,
+"hl": false,
+"brk": false
+},
+{
+"w": "Países",
+"t": 17.489,
+"e": 17.921,
+"hl": false,
+"brk": false
+},
+{
+"w": "Bajos,",
+"t": 17.932,
+"e": 18.296,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 18.534,
+"end": 19.341,
+"words": [
+{
+"w": "el",
+"t": 18.534,
+"e": 18.67,
+"hl": false,
+"brk": false
+},
+{
+"w": "microbiólogo",
+"t": 18.682,
+"e": 19.33,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 19.341,
+"end": 20.034,
+"words": [
+{
+"w": "Henk",
+"t": 19.341,
+"e": 19.58,
+"hl": false,
+"brk": false
+},
+{
+"w": "Jonkers",
+"t": 19.591,
+"e": 20.023,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 20.034,
+"end": 21.364,
+"words": [
+{
+"w": "tuvo",
+"t": 20.034,
+"e": 20.273,
+"hl": false,
+"brk": false
+},
+{
+"w": "una",
+"t": 20.284,
+"e": 20.489,
+"hl": false,
+"brk": false
+},
+{
+"w": "idea",
+"t": 20.5,
+"e": 20.761,
+"hl": false,
+"brk": false
+},
+{
+"w": "loca:",
+"t": 20.773,
+"e": 21.103,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 21.364,
+"end": 23.282,
+"words": [
+{
+"w": "mezclarlo",
+"t": 21.364,
+"e": 21.875,
+"hl": false,
+"brk": false
+},
+{
+"w": "con",
+"t": 21.886,
+"e": 22.022,
+"hl": false,
+"brk": false
+},
+{
+"w": "bacterias.",
+"t": 22.034,
+"e": 22.682,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 23.466,
+"end": 24.409,
+"words": [
+{
+"w": "Van",
+"t": 23.466,
+"e": 23.682,
+"hl": false,
+"brk": false
+},
+{
+"w": "dormidas",
+"t": 23.693,
+"e": 24.125,
+"hl": true,
+"brk": false
+},
+{
+"w": "dentro",
+"t": 24.136,
+"e": 24.397,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 24.409,
+"end": 25.67,
+"words": [
+{
+"w": "de",
+"t": 24.409,
+"e": 24.5,
+"hl": false,
+"brk": false
+},
+{
+"w": "pequeñas",
+"t": 24.511,
+"e": 24.943,
+"hl": false,
+"brk": false
+},
+{
+"w": "cápsulas,",
+"t": 24.955,
+"e": 25.489,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 25.67,
+"end": 26.92,
+"words": [
+{
+"w": "junto",
+"t": 25.67,
+"e": 25.977,
+"hl": false,
+"brk": false
+},
+{
+"w": "con",
+"t": 25.989,
+"e": 26.114,
+"hl": false,
+"brk": false
+},
+{
+"w": "su",
+"t": 26.125,
+"e": 26.239,
+"hl": false,
+"brk": false
+},
+{
+"w": "comida:",
+"t": 26.25,
+"e": 26.636,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 26.92,
+"end": 28.487,
+"words": [
+{
+"w": "lactato",
+"t": 26.92,
+"e": 27.34,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 27.352,
+"e": 27.443,
+"hl": false,
+"brk": false
+},
+{
+"w": "calcio.",
+"t": 27.455,
+"e": 27.887,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 28.67,
+"end": 29.705,
+"words": [
+{
+"w": "Y",
+"t": 28.67,
+"e": 28.795,
+"hl": false,
+"brk": false
+},
+{
+"w": "pueden",
+"t": 28.807,
+"e": 29.08,
+"hl": false,
+"brk": false
+},
+{
+"w": "esperar",
+"t": 29.091,
+"e": 29.466,
+"hl": false,
+"brk": false
+},
+{
+"w": "así",
+"t": 29.477,
+"e": 29.693,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 29.705,
+"end": 31.248,
+"words": [
+{
+"w": "durante",
+"t": 29.705,
+"e": 30.046,
+"hl": false,
+"brk": false
+},
+{
+"w": "décadas.",
+"t": 30.057,
+"e": 30.648,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 31.432,
+"end": 32.614,
+"words": [
+{
+"w": "Cuando",
+"t": 31.432,
+"e": 31.671,
+"hl": false,
+"brk": false
+},
+{
+"w": "se",
+"t": 31.682,
+"e": 31.83,
+"hl": false,
+"brk": false
+},
+{
+"w": "abre",
+"t": 31.841,
+"e": 32.046,
+"hl": false,
+"brk": false
+},
+{
+"w": "una",
+"t": 32.057,
+"e": 32.227,
+"hl": false,
+"brk": false
+},
+{
+"w": "grieta",
+"t": 32.239,
+"e": 32.603,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 32.614,
+"end": 33.591,
+"words": [
+{
+"w": "y",
+"t": 32.614,
+"e": 32.716,
+"hl": false,
+"brk": false
+},
+{
+"w": "entra",
+"t": 32.727,
+"e": 32.954,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 32.966,
+"e": 33.057,
+"hl": false,
+"brk": false
+},
+{
+"w": "agua…",
+"t": 33.068,
+"e": 33.329,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 33.591,
+"end": 34.827,
+"words": [
+{
+"w": "despiertan.",
+"t": 33.591,
+"e": 34.227,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 35.011,
+"end": 35.648,
+"words": [
+{
+"w": "Comen…",
+"t": 35.011,
+"e": 35.386,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 35.648,
+"end": 36.182,
+"words": [
+{
+"w": "y",
+"t": 35.648,
+"e": 35.693,
+"hl": false,
+"brk": false
+},
+{
+"w": "producen",
+"t": 35.705,
+"e": 36.171,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 36.182,
+"end": 37.193,
+"words": [
+{
+"w": "piedra",
+"t": 36.182,
+"e": 36.477,
+"hl": true,
+"brk": false
+},
+{
+"w": "caliza,",
+"t": 36.489,
+"e": 36.955,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 37.193,
+"end": 39.135,
+"words": [
+{
+"w": "que",
+"t": 37.193,
+"e": 37.307,
+"hl": false,
+"brk": false
+},
+{
+"w": "va",
+"t": 37.318,
+"e": 37.454,
+"hl": false,
+"brk": false
+},
+{
+"w": "rellenando",
+"t": 37.466,
+"e": 37.966,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 37.977,
+"e": 38.068,
+"hl": false,
+"brk": false
+},
+{
+"w": "grieta.",
+"t": 38.08,
+"e": 38.535,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 39.33,
+"end": 40.398,
+"words": [
+{
+"w": "Así",
+"t": 39.33,
+"e": 39.603,
+"hl": false,
+"brk": false
+},
+{
+"w": "sellan",
+"t": 39.614,
+"e": 39.932,
+"hl": false,
+"brk": false
+},
+{
+"w": "fisuras",
+"t": 39.943,
+"e": 40.386,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 40.398,
+"end": 42.157,
+"words": [
+{
+"w": "de",
+"t": 40.398,
+"e": 40.478,
+"hl": false,
+"brk": false
+},
+{
+"w": "casi",
+"t": 40.489,
+"e": 40.819,
+"hl": false,
+"brk": false
+},
+{
+"w": "un",
+"t": 40.83,
+"e": 40.944,
+"hl": false,
+"brk": false
+},
+{
+"w": "milímetro.",
+"t": 40.955,
+"e": 41.557,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 42.341,
+"end": 43.375,
+"words": [
+{
+"w": "El",
+"t": 42.341,
+"e": 42.511,
+"hl": false,
+"brk": false
+},
+{
+"w": "resultado:",
+"t": 42.523,
+"e": 43.103,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 43.375,
+"end": 44.591,
+"words": [
+{
+"w": "menos",
+"t": 43.375,
+"e": 43.659,
+"hl": false,
+"brk": false
+},
+{
+"w": "reparaciones,",
+"t": 43.67,
+"e": 44.363,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 44.591,
+"end": 46.148,
+"words": [
+{
+"w": "estructuras",
+"t": 44.591,
+"e": 45.182,
+"hl": false,
+"brk": false
+},
+{
+"w": "que",
+"t": 45.193,
+"e": 45.295,
+"hl": false,
+"brk": false
+},
+{
+"w": "duran",
+"t": 45.307,
+"e": 45.602,
+"hl": true,
+"brk": false
+},
+{
+"w": "más…",
+"t": 45.614,
+"e": 45.932,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 46.148,
+"end": 47.489,
+"words": [
+{
+"w": "y",
+"t": 46.148,
+"e": 46.216,
+"hl": false,
+"brk": false
+},
+{
+"w": "menos",
+"t": 46.227,
+"e": 46.511,
+"hl": false,
+"brk": false
+},
+{
+"w": "cemento",
+"t": 46.523,
+"e": 46.887,
+"hl": true,
+"brk": false
+},
+{
+"w": "nuevo,",
+"t": 46.898,
+"e": 47.228,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 47.489,
+"end": 48.455,
+"words": [
+{
+"w": "que",
+"t": 47.489,
+"e": 47.603,
+"hl": false,
+"brk": false
+},
+{
+"w": "hoy",
+"t": 47.614,
+"e": 47.762,
+"hl": false,
+"brk": false
+},
+{
+"w": "genera",
+"t": 47.773,
+"e": 48.114,
+"hl": false,
+"brk": false
+},
+{
+"w": "cerca",
+"t": 48.125,
+"e": 48.443,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 48.455,
+"end": 49.386,
+"words": [
+{
+"w": "del",
+"t": 48.455,
+"e": 48.637,
+"hl": false,
+"brk": false
+},
+{
+"w": "ocho",
+"t": 48.648,
+"e": 48.864,
+"hl": true,
+"brk": false
+},
+{
+"w": "por",
+"t": 48.875,
+"e": 49.045,
+"hl": false,
+"brk": false
+},
+{
+"w": "ciento",
+"t": 49.057,
+"e": 49.375,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 49.386,
+"end": 51.327,
+"words": [
+{
+"w": "del",
+"t": 49.386,
+"e": 49.556,
+"hl": false,
+"brk": false
+},
+{
+"w": "CO₂",
+"t": 49.568,
+"e": 50.102,
+"hl": true,
+"brk": false
+},
+{
+"w": "del",
+"t": 50.114,
+"e": 50.239,
+"hl": false,
+"brk": false
+},
+{
+"w": "planeta.",
+"t": 50.25,
+"e": 50.727,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 51.511,
+"end": 52.636,
+"words": [
+{
+"w": "¿Vivirías",
+"t": 51.511,
+"e": 52.034,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 52.045,
+"e": 52.147,
+"hl": false,
+"brk": false
+},
+{
+"w": "una",
+"t": 52.159,
+"e": 52.318,
+"hl": false,
+"brk": false
+},
+{
+"w": "casa",
+"t": 52.33,
+"e": 52.625,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 52.636,
+"end": 54.112,
+"words": [
+{
+"w": "que",
+"t": 52.636,
+"e": 52.738,
+"hl": false,
+"brk": false
+},
+{
+"w": "se",
+"t": 52.75,
+"e": 52.875,
+"hl": false,
+"brk": false
+},
+{
+"w": "cura",
+"t": 52.886,
+"e": 53.136,
+"hl": true,
+"brk": false
+},
+{
+"w": "sola?",
+"t": 53.148,
+"e": 53.512,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 54.295,
+"end": 55.807,
+"words": [
+{
+"w": "Sígueme",
+"t": 54.295,
+"e": 54.738,
+"hl": true,
+"brk": false
+},
+{
+"w": "para",
+"t": 54.75,
+"e": 54.932,
+"hl": false,
+"brk": false
+},
+{
+"w": "más",
+"t": 54.943,
+"e": 55.159,
+"hl": false,
+"brk": false
+},
+{
+"w": "innovaciones",
+"t": 55.17,
+"e": 55.795,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 55.807,
+"end": 57.736,
+"words": [
+{
+"w": "que",
+"t": 55.807,
+"e": 55.909,
+"hl": false,
+"brk": false
+},
+{
+"w": "están",
+"t": 55.92,
+"e": 56.215,
+"hl": false,
+"brk": false
+},
+{
+"w": "cambiando",
+"t": 56.227,
+"e": 56.659,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 56.67,
+"e": 56.738,
+"hl": false,
+"brk": false
+},
+{
+"w": "mundo.",
+"t": 56.75,
+"e": 57.136,
+"hl": false,
+"brk": true
+}
+]
+}
+]
