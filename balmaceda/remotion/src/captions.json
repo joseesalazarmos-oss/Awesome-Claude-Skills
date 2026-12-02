@@ -1,0 +1,1217 @@
+[
+{
+"start": 0.098,
+"end": 1.829,
+"words": [
+{
+"w": "En",
+"t": 0.098,
+"e": 0.242,
+"hl": false,
+"brk": false
+},
+{
+"w": "1891,",
+"t": 0.278,
+"e": 1.576,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 1.829,
+"end": 3.055,
+"words": [
+{
+"w": "Chile",
+"t": 1.829,
+"e": 2.033,
+"hl": false,
+"brk": false
+},
+{
+"w": "se",
+"t": 2.045,
+"e": 2.141,
+"hl": false,
+"brk": false
+},
+{
+"w": "partió",
+"t": 2.213,
+"e": 2.465,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 2.478,
+"e": 2.55,
+"hl": false,
+"brk": false
+},
+{
+"w": "dos:",
+"t": 2.61,
+"e": 2.85,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 3.055,
+"end": 4.93,
+"words": [
+{
+"w": "el",
+"t": 3.055,
+"e": 3.151,
+"hl": false,
+"brk": false
+},
+{
+"w": "Ejército,",
+"t": 3.151,
+"e": 3.728,
+"hl": true,
+"brk": true
+},
+{
+"w": "con",
+"t": 3.944,
+"e": 4.064,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 4.064,
+"e": 4.148,
+"hl": false,
+"brk": false
+},
+{
+"w": "presidente…",
+"t": 4.209,
+"e": 4.738,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 4.93,
+"end": 6.756,
+"words": [
+{
+"w": "y",
+"t": 4.93,
+"e": 5.002,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 5.026,
+"e": 5.11,
+"hl": false,
+"brk": false
+},
+{
+"w": "Armada,",
+"t": 5.134,
+"e": 5.531,
+"hl": true,
+"brk": true
+},
+{
+"w": "contra",
+"t": 5.711,
+"e": 5.987,
+"hl": false,
+"brk": false
+},
+{
+"w": "él.",
+"t": 6.024,
+"e": 6.156,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 6.995,
+"end": 7.837,
+"words": [
+{
+"w": "El",
+"t": 6.995,
+"e": 7.127,
+"hl": false,
+"brk": false
+},
+{
+"w": "presidente",
+"t": 7.188,
+"e": 7.681,
+"hl": false,
+"brk": false
+},
+{
+"w": "era",
+"t": 7.692,
+"e": 7.824,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 7.837,
+"end": 9.578,
+"words": [
+{
+"w": "José",
+"t": 7.837,
+"e": 8.101,
+"hl": true,
+"brk": false
+},
+{
+"w": "Manuel",
+"t": 8.125,
+"e": 8.389,
+"hl": true,
+"brk": false
+},
+{
+"w": "Balmaceda.",
+"t": 8.425,
+"e": 8.978,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 9.844,
+"end": 11.971,
+"words": [
+{
+"w": "Asumió",
+"t": 9.844,
+"e": 10.241,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 10.252,
+"e": 10.324,
+"hl": false,
+"brk": false
+},
+{
+"w": "1886",
+"t": 10.373,
+"e": 11.683,
+"hl": true,
+"brk": false
+},
+{
+"w": "y,",
+"t": 11.695,
+"e": 11.731,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 11.971,
+"end": 13.377,
+"words": [
+{
+"w": "con",
+"t": 11.971,
+"e": 12.067,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 12.079,
+"e": 12.163,
+"hl": false,
+"brk": false
+},
+{
+"w": "riqueza",
+"t": 12.175,
+"e": 12.536,
+"hl": false,
+"brk": false
+},
+{
+"w": "del",
+"t": 12.56,
+"e": 12.68,
+"hl": false,
+"brk": false
+},
+{
+"w": "salitre,",
+"t": 12.68,
+"e": 13.137,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 13.377,
+"end": 14.627,
+"words": [
+{
+"w": "llenó",
+"t": 13.377,
+"e": 13.593,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 13.618,
+"e": 13.678,
+"hl": false,
+"brk": false
+},
+{
+"w": "país",
+"t": 13.75,
+"e": 13.978,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 14.026,
+"e": 14.098,
+"hl": false,
+"brk": false
+},
+{
+"w": "obras:",
+"t": 14.111,
+"e": 14.436,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 14.627,
+"end": 16.226,
+"words": [
+{
+"w": "ferrocarriles,",
+"t": 14.627,
+"e": 15.36,
+"hl": true,
+"brk": true
+},
+{
+"w": "escuelas,",
+"t": 15.505,
+"e": 16.01,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 16.226,
+"end": 16.815,
+"words": [
+{
+"w": "puertos…",
+"t": 16.226,
+"e": 16.623,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 16.815,
+"end": 18.569,
+"words": [
+{
+"w": "y",
+"t": 16.815,
+"e": 16.911,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 16.911,
+"e": 16.995,
+"hl": false,
+"brk": false
+},
+{
+"w": "viaducto",
+"t": 17.031,
+"e": 17.416,
+"hl": true,
+"brk": false
+},
+{
+"w": "del",
+"t": 17.44,
+"e": 17.536,
+"hl": false,
+"brk": false
+},
+{
+"w": "Malleco.",
+"t": 17.572,
+"e": 17.969,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 18.822,
+"end": 20.648,
+"words": [
+{
+"w": "Pero",
+"t": 18.822,
+"e": 18.978,
+"hl": false,
+"brk": false
+},
+{
+"w": "chocó",
+"t": 19.026,
+"e": 19.278,
+"hl": false,
+"brk": false
+},
+{
+"w": "con",
+"t": 19.339,
+"e": 19.447,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 19.447,
+"e": 19.531,
+"hl": false,
+"brk": false
+},
+{
+"w": "Congreso.",
+"t": 19.567,
+"e": 20.048,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 20.925,
+"end": 22.62,
+"words": [
+{
+"w": "En",
+"t": 20.925,
+"e": 21.069,
+"hl": false,
+"brk": false
+},
+{
+"w": "1891,",
+"t": 21.106,
+"e": 22.392,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 22.62,
+"end": 24.603,
+"words": [
+{
+"w": "el",
+"t": 22.62,
+"e": 22.716,
+"hl": false,
+"brk": false
+},
+{
+"w": "Congreso",
+"t": 22.776,
+"e": 23.209,
+"hl": true,
+"brk": false
+},
+{
+"w": "no",
+"t": 23.233,
+"e": 23.353,
+"hl": false,
+"brk": false
+},
+{
+"w": "aprobó",
+"t": 23.377,
+"e": 23.653,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 23.678,
+"e": 23.726,
+"hl": false,
+"brk": false
+},
+{
+"w": "presupuesto,",
+"t": 23.786,
+"e": 24.351,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 24.603,
+"end": 26.046,
+"words": [
+{
+"w": "y",
+"t": 24.603,
+"e": 24.651,
+"hl": false,
+"brk": false
+},
+{
+"w": "Balmaceda",
+"t": 24.688,
+"e": 25.169,
+"hl": true,
+"brk": false
+},
+{
+"w": "decidió",
+"t": 25.192,
+"e": 25.553,
+"hl": false,
+"brk": false
+},
+{
+"w": "gobernar",
+"t": 25.577,
+"e": 25.986,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 26.046,
+"end": 27.668,
+"words": [
+{
+"w": "con",
+"t": 26.046,
+"e": 26.166,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 26.166,
+"e": 26.274,
+"hl": false,
+"brk": false
+},
+{
+"w": "del",
+"t": 26.31,
+"e": 26.418,
+"hl": false,
+"brk": false
+},
+{
+"w": "año",
+"t": 26.43,
+"e": 26.61,
+"hl": false,
+"brk": false
+},
+{
+"w": "anterior.",
+"t": 26.611,
+"e": 27.068,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 27.933,
+"end": 29.147,
+"words": [
+{
+"w": "La",
+"t": 27.933,
+"e": 28.041,
+"hl": false,
+"brk": false
+},
+{
+"w": "escuadra",
+"t": 28.053,
+"e": 28.414,
+"hl": true,
+"brk": false
+},
+{
+"w": "se",
+"t": 28.413,
+"e": 28.509,
+"hl": false,
+"brk": false
+},
+{
+"w": "sublevó,",
+"t": 28.522,
+"e": 28.943,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 29.147,
+"end": 29.928,
+"words": [
+{
+"w": "zarpó",
+"t": 29.147,
+"e": 29.484,
+"hl": false,
+"brk": false
+},
+{
+"w": "al",
+"t": 29.483,
+"e": 29.579,
+"hl": false,
+"brk": false
+},
+{
+"w": "norte",
+"t": 29.591,
+"e": 29.903,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 29.928,
+"end": 31.586,
+"words": [
+{
+"w": "y",
+"t": 29.928,
+"e": 29.94,
+"hl": false,
+"brk": false
+},
+{
+"w": "tomó",
+"t": 30.012,
+"e": 30.216,
+"hl": false,
+"brk": false
+},
+{
+"w": "las",
+"t": 30.24,
+"e": 30.336,
+"hl": false,
+"brk": false
+},
+{
+"w": "salitreras.",
+"t": 30.337,
+"e": 30.986,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 31.875,
+"end": 32.74,
+"words": [
+{
+"w": "En",
+"t": 31.875,
+"e": 32.079,
+"hl": false,
+"brk": false
+},
+{
+"w": "Caldera,",
+"t": 32.079,
+"e": 32.5,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 32.74,
+"end": 34.038,
+"words": [
+{
+"w": "un",
+"t": 32.74,
+"e": 32.884,
+"hl": false,
+"brk": false
+},
+{
+"w": "torpedo",
+"t": 32.909,
+"e": 33.258,
+"hl": true,
+"brk": false
+},
+{
+"w": "hundió",
+"t": 33.269,
+"e": 33.509,
+"hl": false,
+"brk": false
+},
+{
+"w": "al",
+"t": 33.51,
+"e": 33.594,
+"hl": false,
+"brk": false
+},
+{
+"w": "blindado",
+"t": 33.63,
+"e": 34.003,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 34.038,
+"end": 35.42,
+"words": [
+{
+"w": "Blanco",
+"t": 34.038,
+"e": 34.302,
+"hl": true,
+"brk": false
+},
+{
+"w": "Encalada.",
+"t": 34.315,
+"e": 34.82,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 35.673,
+"end": 36.454,
+"words": [
+{
+"w": "En",
+"t": 35.673,
+"e": 35.805,
+"hl": false,
+"brk": false
+},
+{
+"w": "agosto,",
+"t": 35.805,
+"e": 36.226,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 36.454,
+"end": 37.945,
+"words": [
+{
+"w": "las",
+"t": 36.454,
+"e": 36.598,
+"hl": false,
+"brk": false
+},
+{
+"w": "batallas",
+"t": 36.635,
+"e": 36.972,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 37.007,
+"e": 37.055,
+"hl": false,
+"brk": false
+},
+{
+"w": "Concón",
+"t": 37.103,
+"e": 37.428,
+"hl": true,
+"brk": false
+},
+{
+"w": "y",
+"t": 37.44,
+"e": 37.476,
+"hl": false,
+"brk": false
+},
+{
+"w": "Placilla",
+"t": 37.548,
+"e": 37.933,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 37.945,
+"end": 39.075,
+"words": [
+{
+"w": "lo",
+"t": 37.945,
+"e": 38.017,
+"hl": false,
+"brk": false
+},
+{
+"w": "decidieron",
+"t": 38.041,
+"e": 38.57,
+"hl": false,
+"brk": false
+},
+{
+"w": "todo:",
+"t": 38.606,
+"e": 38.858,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 39.075,
+"end": 40.516,
+"words": [
+{
+"w": "ganó",
+"t": 39.075,
+"e": 39.291,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 39.303,
+"e": 39.375,
+"hl": false,
+"brk": false
+},
+{
+"w": "Congreso.",
+"t": 39.435,
+"e": 39.916,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 40.769,
+"end": 42.692,
+"words": [
+{
+"w": "Murieron",
+"t": 40.769,
+"e": 41.154,
+"hl": false,
+"brk": false
+},
+{
+"w": "miles",
+"t": 41.202,
+"e": 41.442,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 41.478,
+"e": 41.55,
+"hl": false,
+"brk": false
+},
+{
+"w": "chilenos.",
+"t": 41.599,
+"e": 42.092,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 42.993,
+"end": 44.026,
+"words": [
+{
+"w": "Balmaceda",
+"t": 42.993,
+"e": 43.522,
+"hl": true,
+"brk": false
+},
+{
+"w": "se",
+"t": 43.522,
+"e": 43.63,
+"hl": false,
+"brk": false
+},
+{
+"w": "refugió",
+"t": 43.654,
+"e": 44.027,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 44.026,
+"end": 45.409,
+"words": [
+{
+"w": "en",
+"t": 44.026,
+"e": 44.086,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 44.123,
+"e": 44.183,
+"hl": false,
+"brk": false
+},
+{
+"w": "legación",
+"t": 44.195,
+"e": 44.592,
+"hl": true,
+"brk": false
+},
+{
+"w": "argentina,",
+"t": 44.603,
+"e": 45.168,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 45.409,
+"end": 46.899,
+"words": [
+{
+"w": "y",
+"t": 45.409,
+"e": 45.481,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 45.481,
+"e": 45.565,
+"hl": false,
+"brk": false
+},
+{
+"w": "19",
+"t": 45.601,
+"e": 46.022,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 46.058,
+"e": 46.13,
+"hl": false,
+"brk": false
+},
+{
+"w": "septiembre,",
+"t": 46.154,
+"e": 46.671,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 46.899,
+"end": 47.584,
+"words": [
+{
+"w": "un",
+"t": 46.899,
+"e": 46.995,
+"hl": false,
+"brk": false
+},
+{
+"w": "día",
+"t": 47.043,
+"e": 47.199,
+"hl": false,
+"brk": false
+},
+{
+"w": "después",
+"t": 47.212,
+"e": 47.537,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 47.584,
+"end": 48.858,
+"words": [
+{
+"w": "de",
+"t": 47.584,
+"e": 47.632,
+"hl": false,
+"brk": false
+},
+{
+"w": "terminar",
+"t": 47.692,
+"e": 48.065,
+"hl": false,
+"brk": false
+},
+{
+"w": "su",
+"t": 48.089,
+"e": 48.197,
+"hl": false,
+"brk": false
+},
+{
+"w": "mandato,",
+"t": 48.221,
+"e": 48.69,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 48.858,
+"end": 50.275,
+"words": [
+{
+"w": "se",
+"t": 48.858,
+"e": 48.99,
+"hl": false,
+"brk": false
+},
+{
+"w": "quitó",
+"t": 49.05,
+"e": 49.266,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 49.291,
+"e": 49.363,
+"hl": false,
+"brk": false
+},
+{
+"w": "vida.",
+"t": 49.399,
+"e": 49.675,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 50.541,
+"end": 51.202,
+"words": [
+{
+"w": "Con",
+"t": 50.541,
+"e": 50.673,
+"hl": false,
+"brk": false
+},
+{
+"w": "él",
+"t": 50.673,
+"e": 50.757,
+"hl": false,
+"brk": false
+},
+{
+"w": "comenzó",
+"t": 50.805,
+"e": 51.178,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 51.202,
+"end": 53.124,
+"words": [
+{
+"w": "la",
+"t": 51.202,
+"e": 51.274,
+"hl": false,
+"brk": false
+},
+{
+"w": "república",
+"t": 51.298,
+"e": 51.755,
+"hl": true,
+"brk": false
+},
+{
+"w": "parlamentaria.",
+"t": 51.827,
+"e": 52.524,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 53.377,
+"end": 55.215,
+"words": [
+{
+"w": "¿Visionario",
+"t": 53.377,
+"e": 53.942,
+"hl": true,
+"brk": false
+},
+{
+"w": "o",
+"t": 53.954,
+"e": 53.99,
+"hl": false,
+"brk": false
+},
+{
+"w": "autoritario?",
+"t": 54.002,
+"e": 54.615,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 55.493,
+"end": 57.162,
+"words": [
+{
+"w": "Te",
+"t": 55.493,
+"e": 55.589,
+"hl": false,
+"brk": false
+},
+{
+"w": "leo",
+"t": 55.613,
+"e": 55.781,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 55.793,
+"e": 55.913,
+"hl": false,
+"brk": false
+},
+{
+"w": "comentarios.",
+"t": 55.913,
+"e": 56.562,
+"hl": true,
+"brk": true
+}
+]
+}
+]
