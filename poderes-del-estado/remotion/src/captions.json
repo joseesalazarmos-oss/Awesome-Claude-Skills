@@ -1,0 +1,1279 @@
+[
+{
+"start": 0.098,
+"end": 1.576,
+"words": [
+{
+"w": "¿Sabías",
+"t": 0.098,
+"e": 0.531,
+"hl": false,
+"brk": false
+},
+{
+"w": "que",
+"t": 0.579,
+"e": 0.639,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 0.639,
+"e": 0.711,
+"hl": false,
+"brk": false
+},
+{
+"w": "Congreso",
+"t": 0.759,
+"e": 1.156,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 1.18,
+"e": 1.252,
+"hl": false,
+"brk": false
+},
+{
+"w": "Chile",
+"t": 1.312,
+"e": 1.552,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 1.576,
+"end": 3.09,
+"words": [
+{
+"w": "no",
+"t": 1.576,
+"e": 1.684,
+"hl": false,
+"brk": false
+},
+{
+"w": "está",
+"t": 1.697,
+"e": 1.901,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 1.901,
+"e": 1.985,
+"hl": false,
+"brk": false
+},
+{
+"w": "Santiago?",
+"t": 1.997,
+"e": 2.49,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 3.377,
+"end": 4.627,
+"words": [
+{
+"w": "Está",
+"t": 3.377,
+"e": 3.641,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 3.642,
+"e": 3.702,
+"hl": false,
+"brk": false
+},
+{
+"w": "Valparaíso…",
+"t": 3.738,
+"e": 4.375,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 4.627,
+"end": 5.276,
+"words": [
+{
+"w": "y",
+"t": 4.627,
+"e": 4.711,
+"hl": false,
+"brk": false
+},
+{
+"w": "es",
+"t": 4.724,
+"e": 4.82,
+"hl": false,
+"brk": false
+},
+{
+"w": "solo",
+"t": 4.82,
+"e": 5.072,
+"hl": false,
+"brk": false
+},
+{
+"w": "uno",
+"t": 5.096,
+"e": 5.252,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 5.276,
+"end": 7.175,
+"words": [
+{
+"w": "de",
+"t": 5.276,
+"e": 5.348,
+"hl": false,
+"brk": false
+},
+{
+"w": "los",
+"t": 5.373,
+"e": 5.493,
+"hl": false,
+"brk": false
+},
+{
+"w": "tres",
+"t": 5.553,
+"e": 5.709,
+"hl": true,
+"brk": false
+},
+{
+"w": "poderes",
+"t": 5.781,
+"e": 6.081,
+"hl": true,
+"brk": false
+},
+{
+"w": "del",
+"t": 6.106,
+"e": 6.19,
+"hl": false,
+"brk": false
+},
+{
+"w": "Estado.",
+"t": 6.202,
+"e": 6.575,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 7.452,
+"end": 8.401,
+"words": [
+{
+"w": "El",
+"t": 7.452,
+"e": 7.572,
+"hl": false,
+"brk": false
+},
+{
+"w": "Poder",
+"t": 7.644,
+"e": 7.836,
+"hl": true,
+"brk": false
+},
+{
+"w": "Ejecutivo",
+"t": 7.837,
+"e": 8.39,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 8.401,
+"end": 8.894,
+"words": [
+{
+"w": "lo",
+"t": 8.401,
+"e": 8.461,
+"hl": false,
+"brk": false
+},
+{
+"w": "encabeza",
+"t": 8.462,
+"e": 8.895,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 8.894,
+"end": 10.78,
+"words": [
+{
+"w": "el",
+"t": 8.894,
+"e": 8.942,
+"hl": false,
+"brk": false
+},
+{
+"w": "Presidente",
+"t": 9.002,
+"e": 9.447,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 9.471,
+"e": 9.543,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 9.567,
+"e": 9.639,
+"hl": false,
+"brk": false
+},
+{
+"w": "República.",
+"t": 9.651,
+"e": 10.18,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 11.034,
+"end": 12.163,
+"words": [
+{
+"w": "Gobierna",
+"t": 11.034,
+"e": 11.479,
+"hl": false,
+"brk": false
+},
+{
+"w": "desde",
+"t": 11.502,
+"e": 11.682,
+"hl": false,
+"brk": false
+},
+{
+"w": "La",
+"t": 11.719,
+"e": 11.779,
+"hl": false,
+"brk": false
+},
+{
+"w": "Moneda",
+"t": 11.803,
+"e": 12.091,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 12.163,
+"end": 13.137,
+"words": [
+{
+"w": "por",
+"t": 12.163,
+"e": 12.271,
+"hl": false,
+"brk": false
+},
+{
+"w": "cuatro",
+"t": 12.344,
+"e": 12.584,
+"hl": true,
+"brk": false
+},
+{
+"w": "años,",
+"t": 12.62,
+"e": 12.92,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 13.137,
+"end": 14.507,
+"words": [
+{
+"w": "sin",
+"t": 13.137,
+"e": 13.341,
+"hl": false,
+"brk": false
+},
+{
+"w": "reelección",
+"t": 13.341,
+"e": 13.762,
+"hl": true,
+"brk": false
+},
+{
+"w": "inmediata,",
+"t": 13.774,
+"e": 14.303,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 14.507,
+"end": 16.153,
+"words": [
+{
+"w": "junto",
+"t": 14.507,
+"e": 14.759,
+"hl": false,
+"brk": false
+},
+{
+"w": "a",
+"t": 14.76,
+"e": 14.808,
+"hl": false,
+"brk": false
+},
+{
+"w": "sus",
+"t": 14.808,
+"e": 14.964,
+"hl": false,
+"brk": false
+},
+{
+"w": "ministros.",
+"t": 15.0,
+"e": 15.553,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 16.442,
+"end": 17.488,
+"words": [
+{
+"w": "El",
+"t": 16.442,
+"e": 16.562,
+"hl": false,
+"brk": false
+},
+{
+"w": "Poder",
+"t": 16.635,
+"e": 16.839,
+"hl": true,
+"brk": false
+},
+{
+"w": "Legislativo",
+"t": 16.851,
+"e": 17.476,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 17.488,
+"end": 18.762,
+"words": [
+{
+"w": "es",
+"t": 17.488,
+"e": 17.596,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 17.596,
+"e": 17.644,
+"hl": false,
+"brk": false
+},
+{
+"w": "Congreso",
+"t": 17.704,
+"e": 18.077,
+"hl": true,
+"brk": false
+},
+{
+"w": "Nacional,",
+"t": 18.101,
+"e": 18.522,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 18.762,
+"end": 19.7,
+"words": [
+{
+"w": "con",
+"t": 18.762,
+"e": 18.87,
+"hl": false,
+"brk": false
+},
+{
+"w": "dos",
+"t": 18.93,
+"e": 19.074,
+"hl": true,
+"brk": false
+},
+{
+"w": "cámaras:",
+"t": 19.111,
+"e": 19.52,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 19.7,
+"end": 21.322,
+"words": [
+{
+"w": "155",
+"t": 19.7,
+"e": 20.505,
+"hl": true,
+"brk": false
+},
+{
+"w": "diputados",
+"t": 20.505,
+"e": 21.31,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 21.322,
+"end": 23.016,
+"words": [
+{
+"w": "y",
+"t": 21.322,
+"e": 21.346,
+"hl": false,
+"brk": false
+},
+{
+"w": "50",
+"t": 21.382,
+"e": 21.899,
+"hl": true,
+"brk": false
+},
+{
+"w": "senadores.",
+"t": 21.899,
+"e": 22.416,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 23.305,
+"end": 24.988,
+"words": [
+{
+"w": "Discuten",
+"t": 23.305,
+"e": 23.822,
+"hl": false,
+"brk": false
+},
+{
+"w": "y",
+"t": 23.834,
+"e": 23.882,
+"hl": false,
+"brk": false
+},
+{
+"w": "aprueban",
+"t": 23.894,
+"e": 24.219,
+"hl": false,
+"brk": false
+},
+{
+"w": "las",
+"t": 24.243,
+"e": 24.375,
+"hl": false,
+"brk": false
+},
+{
+"w": "leyes,",
+"t": 24.399,
+"e": 24.748,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 24.988,
+"end": 26.046,
+"words": [
+{
+"w": "y",
+"t": 24.988,
+"e": 25.048,
+"hl": false,
+"brk": false
+},
+{
+"w": "desde",
+"t": 25.084,
+"e": 25.276,
+"hl": false,
+"brk": false
+},
+{
+"w": "1990",
+"t": 25.312,
+"e": 26.045,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 26.046,
+"end": 28.148,
+"words": [
+{
+"w": "sesionan",
+"t": 26.046,
+"e": 26.779,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 26.779,
+"e": 26.875,
+"hl": false,
+"brk": false
+},
+{
+"w": "Valparaíso.",
+"t": 26.923,
+"e": 27.548,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 28.413,
+"end": 29.255,
+"words": [
+{
+"w": "El",
+"t": 28.413,
+"e": 28.521,
+"hl": false,
+"brk": false
+},
+{
+"w": "Poder",
+"t": 28.582,
+"e": 28.798,
+"hl": true,
+"brk": false
+},
+{
+"w": "Judicial",
+"t": 28.81,
+"e": 29.243,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 29.255,
+"end": 30.337,
+"words": [
+{
+"w": "resuelve",
+"t": 29.255,
+"e": 29.652,
+"hl": false,
+"brk": false
+},
+{
+"w": "los",
+"t": 29.675,
+"e": 29.783,
+"hl": false,
+"brk": false
+},
+{
+"w": "conflictos",
+"t": 29.82,
+"e": 30.325,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 30.337,
+"end": 31.609,
+"words": [
+{
+"w": "y",
+"t": 30.337,
+"e": 30.361,
+"hl": false,
+"brk": false
+},
+{
+"w": "aplica",
+"t": 30.373,
+"e": 30.722,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 30.733,
+"e": 30.805,
+"hl": false,
+"brk": false
+},
+{
+"w": "ley.",
+"t": 30.817,
+"e": 31.009,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 31.851,
+"end": 33.425,
+"words": [
+{
+"w": "Lo",
+"t": 31.851,
+"e": 31.947,
+"hl": false,
+"brk": false
+},
+{
+"w": "encabeza",
+"t": 31.959,
+"e": 32.392,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 32.404,
+"e": 32.476,
+"hl": false,
+"brk": false
+},
+{
+"w": "Corte",
+"t": 32.548,
+"e": 32.776,
+"hl": true,
+"brk": false
+},
+{
+"w": "Suprema,",
+"t": 32.788,
+"e": 33.245,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 33.425,
+"end": 35.119,
+"words": [
+{
+"w": "con",
+"t": 33.425,
+"e": 33.545,
+"hl": false,
+"brk": false
+},
+{
+"w": "21",
+"t": 33.606,
+"e": 34.063,
+"hl": true,
+"brk": false
+},
+{
+"w": "ministros.",
+"t": 34.062,
+"e": 34.519,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 35.409,
+"end": 36.731,
+"words": [
+{
+"w": "Y",
+"t": 35.409,
+"e": 35.505,
+"hl": false,
+"brk": false
+},
+{
+"w": "se",
+"t": 35.529,
+"e": 35.625,
+"hl": false,
+"brk": false
+},
+{
+"w": "controlan",
+"t": 35.673,
+"e": 36.082,
+"hl": true,
+"brk": false
+},
+{
+"w": "entre",
+"t": 36.082,
+"e": 36.298,
+"hl": false,
+"brk": false
+},
+{
+"w": "sí:",
+"t": 36.322,
+"e": 36.526,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 36.731,
+"end": 38.438,
+"words": [
+{
+"w": "el",
+"t": 36.731,
+"e": 36.827,
+"hl": false,
+"brk": false
+},
+{
+"w": "Presidente",
+"t": 36.899,
+"e": 37.32,
+"hl": true,
+"brk": false
+},
+{
+"w": "puede",
+"t": 37.404,
+"e": 37.56,
+"hl": false,
+"brk": false
+},
+{
+"w": "vetar",
+"t": 37.584,
+"e": 37.836,
+"hl": true,
+"brk": false
+},
+{
+"w": "una",
+"t": 37.849,
+"e": 38.017,
+"hl": false,
+"brk": false
+},
+{
+"w": "ley,",
+"t": 38.029,
+"e": 38.221,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 38.438,
+"end": 39.712,
+"words": [
+{
+"w": "el",
+"t": 38.438,
+"e": 38.534,
+"hl": false,
+"brk": false
+},
+{
+"w": "Congreso",
+"t": 38.582,
+"e": 38.979,
+"hl": true,
+"brk": false
+},
+{
+"w": "puede",
+"t": 39.062,
+"e": 39.206,
+"hl": false,
+"brk": false
+},
+{
+"w": "insistir",
+"t": 39.243,
+"e": 39.64,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 39.712,
+"end": 40.673,
+"words": [
+{
+"w": "con",
+"t": 39.712,
+"e": 39.82,
+"hl": false,
+"brk": false
+},
+{
+"w": "dos",
+"t": 39.892,
+"e": 40.012,
+"hl": true,
+"brk": false
+},
+{
+"w": "tercios,",
+"t": 40.072,
+"e": 40.457,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 40.673,
+"end": 41.791,
+"words": [
+{
+"w": "y",
+"t": 40.673,
+"e": 40.733,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 40.757,
+"e": 40.829,
+"hl": false,
+"brk": false
+},
+{
+"w": "Cámara",
+"t": 40.901,
+"e": 41.165,
+"hl": false,
+"brk": false
+},
+{
+"w": "puede",
+"t": 41.25,
+"e": 41.406,
+"hl": false,
+"brk": false
+},
+{
+"w": "acusar",
+"t": 41.406,
+"e": 41.743,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 41.791,
+"end": 42.788,
+"words": [
+{
+"w": "constitucionalmente",
+"t": 41.791,
+"e": 42.789,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 42.788,
+"end": 43.798,
+"words": [
+{
+"w": "a",
+"t": 42.788,
+"e": 42.848,
+"hl": false,
+"brk": false
+},
+{
+"w": "una",
+"t": 42.873,
+"e": 43.017,
+"hl": false,
+"brk": false
+},
+{
+"w": "autoridad,",
+"t": 43.029,
+"e": 43.534,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 43.798,
+"end": 45.552,
+"words": [
+{
+"w": "que",
+"t": 43.798,
+"e": 43.87,
+"hl": false,
+"brk": false
+},
+{
+"w": "luego",
+"t": 43.894,
+"e": 44.146,
+"hl": false,
+"brk": false
+},
+{
+"w": "juzga",
+"t": 44.171,
+"e": 44.447,
+"hl": true,
+"brk": false
+},
+{
+"w": "el",
+"t": 44.471,
+"e": 44.543,
+"hl": false,
+"brk": false
+},
+{
+"w": "Senado.",
+"t": 44.543,
+"e": 44.952,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 45.817,
+"end": 47.825,
+"words": [
+{
+"w": "Además,",
+"t": 45.817,
+"e": 46.274,
+"hl": false,
+"brk": true
+},
+{
+"w": "hay",
+"t": 46.526,
+"e": 46.646,
+"hl": false,
+"brk": false
+},
+{
+"w": "órganos",
+"t": 46.671,
+"e": 47.02,
+"hl": false,
+"brk": false
+},
+{
+"w": "autónomos,",
+"t": 47.019,
+"e": 47.584,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 47.825,
+"end": 48.99,
+"words": [
+{
+"w": "como",
+"t": 47.825,
+"e": 47.981,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 48.005,
+"e": 48.077,
+"hl": false,
+"brk": false
+},
+{
+"w": "Contraloría,",
+"t": 48.125,
+"e": 48.774,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 48.99,
+"end": 50.457,
+"words": [
+{
+"w": "el",
+"t": 48.99,
+"e": 49.098,
+"hl": false,
+"brk": false
+},
+{
+"w": "Tribunal",
+"t": 49.135,
+"e": 49.46,
+"hl": true,
+"brk": false
+},
+{
+"w": "Constitucional,",
+"t": 49.519,
+"e": 50.264,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 50.457,
+"end": 52.463,
+"words": [
+{
+"w": "el",
+"t": 50.457,
+"e": 50.577,
+"hl": false,
+"brk": false
+},
+{
+"w": "Banco",
+"t": 50.601,
+"e": 50.865,
+"hl": true,
+"brk": false
+},
+{
+"w": "Central",
+"t": 50.889,
+"e": 51.31,
+"hl": true,
+"brk": false
+},
+{
+"w": "y",
+"t": 51.322,
+"e": 51.394,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 51.394,
+"e": 51.49,
+"hl": false,
+"brk": false
+},
+{
+"w": "Servel.",
+"t": 51.49,
+"e": 51.863,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 52.704,
+"end": 54.542,
+"words": [
+{
+"w": "¿Cuál",
+"t": 52.704,
+"e": 52.86,
+"hl": false,
+"brk": false
+},
+{
+"w": "crees",
+"t": 52.909,
+"e": 53.089,
+"hl": false,
+"brk": false
+},
+{
+"w": "que",
+"t": 53.125,
+"e": 53.197,
+"hl": false,
+"brk": false
+},
+{
+"w": "tiene",
+"t": 53.269,
+"e": 53.425,
+"hl": false,
+"brk": false
+},
+{
+"w": "más",
+"t": 53.45,
+"e": 53.594,
+"hl": false,
+"brk": false
+},
+{
+"w": "poder?",
+"t": 53.654,
+"e": 53.942,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 54.808,
+"end": 56.477,
+"words": [
+{
+"w": "Te",
+"t": 54.808,
+"e": 54.904,
+"hl": false,
+"brk": false
+},
+{
+"w": "leo",
+"t": 54.928,
+"e": 55.096,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 55.108,
+"e": 55.228,
+"hl": false,
+"brk": false
+},
+{
+"w": "comentarios.",
+"t": 55.228,
+"e": 55.877,
+"hl": true,
+"brk": true
+}
+]
+}
+]
