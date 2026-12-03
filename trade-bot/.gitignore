@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+estado_bot.json
+config.json
+*.png
+data_cache/
+reports/results.pkl
+.telegram.env
+estado_*.json*

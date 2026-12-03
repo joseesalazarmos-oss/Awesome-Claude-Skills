@@ -1,0 +1,539 @@
+{
+  "holdout_desde": "2024-01-01",
+  "universo": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "BNBUSDT",
+    "XRPUSDT",
+    "ADAUSDT",
+    "LINKUSDT",
+    "LTCUSDT",
+    "DOGEUSDT",
+    "SOLUSDT",
+    "AVAXUSDT",
+    "LUNAUSDT",
+    "FTTUSDT"
+  ],
+  "riesgo": {
+    "sizing": "vol",
+    "target_vol": 0.5,
+    "max_position_pct": 0.95,
+    "max_drawdown": 1.0,
+    "daily_loss_limit": 1.0
+  },
+  "por_tf": {
+    "1d": {
+      "familias": {
+        "donchian": {
+          "mejor": "donchian entry=55 exit=20 trail_atr=5.0 stop_atr=3.0",
+          "params": {
+            "entry": 55,
+            "exit": 20,
+            "trend_period": null,
+            "trail_atr": 5.0,
+            "stop_atr": 3.0
+          },
+          "in_sample": {
+            "sharpe": 1.7134236479737561,
+            "cagr": 0.5669268623086612,
+            "retorno": 16.518722158002284,
+            "max_dd": 0.3044821422779045,
+            "calmar": 1.86193797136129,
+            "dias": 2327
+          },
+          "holdout": {
+            "sharpe": 0.48036570485039143,
+            "cagr": 0.0890563383401819,
+            "retorno": 0.28204358909633154,
+            "max_dd": 0.26765553101311745,
+            "calmar": 0.33272743515925085,
+            "dias": 1063
+          },
+          "vecinos_sharpe_mediano": 1.5865814283672517,
+          "vecinos_n": 9,
+          "deflated_sharpe_in_sample": 0.8006216551034451,
+          "psr_holdout": 0.7922696641320564,
+          "mediana_familia_in_sample": 1.3701147751622336,
+          "mediana_familia_holdout": 0.4373972887936954,
+          "pct_familia_holdout_sharpe_pos": 1.0
+        },
+        "donchian_ens": {
+          "mejor": "donchian_ens lookbacks=(10, 20, 40, 80) threshold=0.75 trail_atr=4.0 stop_atr=3.0",
+          "params": {
+            "lookbacks": [
+              10,
+              20,
+              40,
+              80
+            ],
+            "threshold": 0.75,
+            "trail_atr": 4.0,
+            "stop_atr": 3.0
+          },
+          "in_sample": {
+            "sharpe": 1.6860391637033385,
+            "cagr": 0.4918248171140205,
+            "retorno": 11.808864840420757,
+            "max_dd": 0.3898876410832919,
+            "calmar": 1.2614526989044819,
+            "dias": 2327
+          },
+          "holdout": {
+            "sharpe": 0.6161014363161884,
+            "cagr": 0.11387505041820156,
+            "retorno": 0.36899927260077914,
+            "max_dd": 0.23755835915005885,
+            "calmar": 0.4793561078028407,
+            "dias": 1063
+          },
+          "vecinos_sharpe_mediano": 1.2261857061457353,
+          "vecinos_n": 6,
+          "deflated_sharpe_in_sample": 0.769910103305361,
+          "psr_holdout": 0.8496753828108652,
+          "mediana_familia_in_sample": 1.2030128961702071,
+          "mediana_familia_holdout": 0.4230547792006256,
+          "pct_familia_holdout_sharpe_pos": 0.9583333333333334
+        },
+        "ema_cross": {
+          "mejor": "ema_cross fast=8 slow=26 stop_atr=2.0",
+          "params": {
+            "fast": 8,
+            "slow": 26,
+            "trend_period": null,
+            "take_profit_atr": null,
+            "trail_atr": null,
+            "stop_atr": 2.0
+          },
+          "in_sample": {
+            "sharpe": 1.9590863567517702,
+            "cagr": 0.8606964151014054,
+            "retorno": 51.39306438506423,
+            "max_dd": 0.3122746328745287,
+            "calmar": 2.7562162420257534,
+            "dias": 2327
+          },
+          "holdout": {
+            "sharpe": 0.6452308364020741,
+            "cagr": 0.15342129580045616,
+            "retorno": 0.5154071619160769,
+            "max_dd": 0.3177642028536446,
+            "calmar": 0.4828149125127185,
+            "dias": 1063
+          },
+          "vecinos_sharpe_mediano": 1.5625372505260653,
+          "vecinos_n": 7,
+          "deflated_sharpe_in_sample": 0.9287384561789687,
+          "psr_holdout": 0.8643524957024024,
+          "mediana_familia_in_sample": 0.9800159070258915,
+          "mediana_familia_holdout": 0.27469035396750774,
+          "pct_familia_holdout_sharpe_pos": 0.875
+        },
+        "tsmom": {
+          "mejor": "tsmom period=30 stop_atr=5.0",
+          "params": {
+            "period": 30,
+            "stop_atr": 5.0,
+            "trail_atr": null
+          },
+          "in_sample": {
+            "sharpe": 1.8415429001613537,
+            "cagr": 0.6688130580383307,
+            "retorno": 25.17732027557707,
+            "max_dd": 0.3368212710824594,
+            "calmar": 1.9856615821469132,
+            "dias": 2327
+          },
+          "holdout": {
+            "sharpe": 0.5899828703118872,
+            "cagr": 0.1293575401376892,
+            "retorno": 0.42515653449038293,
+            "max_dd": 0.3730329577602598,
+            "calmar": 0.3467724163418946,
+            "dias": 1063
+          },
+          "vecinos_sharpe_mediano": 1.5564379829814405,
+          "vecinos_n": 8,
+          "deflated_sharpe_in_sample": 0.8701173731084949,
+          "psr_holdout": 0.8435567511033721,
+          "mediana_familia_in_sample": 1.5122144840392115,
+          "mediana_familia_holdout": 0.5312922093833787,
+          "pct_familia_holdout_sharpe_pos": 0.9285714285714286
+        }
+      },
+      "walk_forward": {
+        "oos": {
+          "sharpe": 1.4990631753556956,
+          "cagr": 0.5081603199457105,
+          "retorno": 16.13865574980493,
+          "max_dd": 0.36707529525365457,
+          "calmar": 1.3843490055482053,
+          "dias": 2524
+        },
+        "por_año": [
+          {
+            "año": 2020,
+            "elegida": "ema_cross fast=20 slow=26 stop_atr=2.0",
+            "sharpe": 2.115,
+            "cagr": 1.055,
+            "retorno": 1.059,
+            "max_dd": 0.227,
+            "calmar": 4.652,
+            "dias": 366
+          },
+          {
+            "año": 2021,
+            "elegida": "tsmom period=60 stop_atr=5.0 trail_atr=4.0",
+            "sharpe": 3.788,
+            "cagr": 3.048,
+            "retorno": 3.048,
+            "max_dd": 0.162,
+            "calmar": 18.827,
+            "dias": 365
+          },
+          {
+            "año": 2022,
+            "elegida": "ema_cross fast=8 slow=26 stop_atr=2.0",
+            "sharpe": -1.374,
+            "cagr": -0.241,
+            "retorno": -0.241,
+            "max_dd": 0.245,
+            "calmar": -0.986,
+            "dias": 365
+          },
+          {
+            "año": 2023,
+            "elegida": "tsmom period=30 stop_atr=5.0",
+            "sharpe": 1.864,
+            "cagr": 0.648,
+            "retorno": 0.648,
+            "max_dd": 0.192,
+            "calmar": 3.373,
+            "dias": 365
+          },
+          {
+            "año": 2024,
+            "elegida": "ema_cross fast=8 slow=26 stop_atr=2.0",
+            "sharpe": 1.462,
+            "cagr": 0.603,
+            "retorno": 0.605,
+            "max_dd": 0.283,
+            "calmar": 2.132,
+            "dias": 366
+          },
+          {
+            "año": 2025,
+            "elegida": "tsmom period=30 stop_atr=3.0",
+            "sharpe": -0.084,
+            "cagr": -0.038,
+            "retorno": -0.038,
+            "max_dd": 0.174,
+            "calmar": -0.219,
+            "dias": 365
+          },
+          {
+            "año": 2026,
+            "elegida": "tsmom period=20 stop_atr=5.0",
+            "sharpe": 0.411,
+            "cagr": 0.071,
+            "retorno": 0.065,
+            "max_dd": 0.177,
+            "calmar": 0.402,
+            "dias": 332
+          }
+        ],
+        "psr": 0.9999570818388912
+      },
+      "comprar_y_mantener": {
+        "cartera_in_sample": {
+          "sharpe": 1.1462781702487128,
+          "cagr": 0.8531062226294661,
+          "retorno": 50.04535763955886,
+          "max_dd": 0.8665832878825039,
+          "calmar": 0.9844480438966587,
+          "dias": 2327
+        },
+        "cartera_holdout": {
+          "sharpe": 0.2306026710475395,
+          "cagr": -0.05426114038172325,
+          "retorno": -0.14996292468028605,
+          "max_dd": 0.6871925016976108,
+          "calmar": -0.07896061183391678,
+          "dias": 1063
+        },
+        "btc_holdout": {
+          "sharpe": 0.48194303664456467,
+          "cagr": 0.12361930535863142,
+          "retorno": 0.40417012939774954,
+          "max_dd": 0.529717659135106,
+          "calmar": 0.23336829200761447,
+          "dias": 1063
+        },
+        "cartera_walk_forward": {
+          "sharpe": 0.9984395701131509,
+          "cagr": 0.6008522677846495,
+          "retorno": 24.888264007942542,
+          "max_dd": 0.8547671248027146,
+          "calmar": 0.7029426499332551,
+          "dias": 2524
+        }
+      }
+    },
+    "4h": {
+      "familias": {
+        "donchian": {
+          "mejor": "donchian entry=120 exit=60 stop_atr=3.0",
+          "params": {
+            "entry": 120,
+            "exit": 60,
+            "trend_period": null,
+            "trail_atr": null,
+            "stop_atr": 3.0
+          },
+          "in_sample": {
+            "sharpe": 1.8194632122094725,
+            "cagr": 0.7081863612321477,
+            "retorno": 29.373291206568133,
+            "max_dd": 0.3176880442058766,
+            "calmar": 2.229187953869646,
+            "dias": 2327
+          },
+          "holdout": {
+            "sharpe": 0.539055220999344,
+            "cagr": 0.09695027319942207,
+            "retorno": 0.3096271940491764,
+            "max_dd": 0.3135446496879368,
+            "calmar": 0.3092072318756332,
+            "dias": 1064
+          },
+          "vecinos_sharpe_mediano": 1.4566098788112027,
+          "vecinos_n": 8,
+          "deflated_sharpe_in_sample": 0.8825096170324275,
+          "psr_holdout": 0.821799901895289,
+          "mediana_familia_in_sample": 1.2916386371440878,
+          "mediana_familia_holdout": 0.46318130468393937,
+          "pct_familia_holdout_sharpe_pos": 1.0
+        },
+        "donchian_ens": {
+          "mejor": "donchian_ens lookbacks=(60, 120, 240, 480) threshold=0.75 stop_atr=3.0",
+          "params": {
+            "lookbacks": [
+              60,
+              120,
+              240,
+              480
+            ],
+            "threshold": 0.75,
+            "trail_atr": null,
+            "stop_atr": 3.0
+          },
+          "in_sample": {
+            "sharpe": 1.5636501779087493,
+            "cagr": 0.4486380471126077,
+            "retorno": 9.62122001271115,
+            "max_dd": 0.21536659240303846,
+            "calmar": 2.0831366745731086,
+            "dias": 2327
+          },
+          "holdout": {
+            "sharpe": 0.7311922806098582,
+            "cagr": 0.11186691603522059,
+            "retorno": 0.36221948844984,
+            "max_dd": 0.15907346491834662,
+            "calmar": 0.7032405819075014,
+            "dias": 1064
+          },
+          "vecinos_sharpe_mediano": 1.1980557154456366,
+          "vecinos_n": 6,
+          "deflated_sharpe_in_sample": 0.7049185252300788,
+          "psr_holdout": 0.8984243773521308,
+          "mediana_familia_in_sample": 0.9739283798581465,
+          "mediana_familia_holdout": 0.6269739188217998,
+          "pct_familia_holdout_sharpe_pos": 1.0
+        },
+        "ema_cross": {
+          "mejor": "ema_cross fast=120 slow=300 stop_atr=2.0",
+          "params": {
+            "fast": 120,
+            "slow": 300,
+            "trend_period": null,
+            "take_profit_atr": null,
+            "trail_atr": null,
+            "stop_atr": 2.0
+          },
+          "in_sample": {
+            "sharpe": 1.513537103279151,
+            "cagr": 0.3802342271641552,
+            "retorno": 6.802737266513374,
+            "max_dd": 0.22052609592071348,
+            "calmar": 1.724214205020263,
+            "dias": 2327
+          },
+          "holdout": {
+            "sharpe": 0.18245797833033914,
+            "cagr": 0.015355412499301835,
+            "retorno": 0.04542331256463994,
+            "max_dd": 0.16281561958598345,
+            "calmar": 0.0943116670154155,
+            "dias": 1064
+          },
+          "vecinos_sharpe_mediano": 1.3188458531196399,
+          "vecinos_n": 7,
+          "deflated_sharpe_in_sample": 0.6465007442454769,
+          "psr_holdout": 0.6218413190962133,
+          "mediana_familia_in_sample": 0.3623768903401512,
+          "mediana_familia_holdout": 0.12583491193546012,
+          "pct_familia_holdout_sharpe_pos": 0.625
+        },
+        "tsmom": {
+          "mejor": "tsmom period=180 stop_atr=3.0",
+          "params": {
+            "period": 180,
+            "stop_atr": 3.0,
+            "trail_atr": null
+          },
+          "in_sample": {
+            "sharpe": 1.7599863766996153,
+            "cagr": 0.6278560415409349,
+            "retorno": 21.34212327303755,
+            "max_dd": 0.32130527767597283,
+            "calmar": 1.9540794539145718,
+            "dias": 2327
+          },
+          "holdout": {
+            "sharpe": 0.49777382020298433,
+            "cagr": 0.10338645046310546,
+            "retorno": 0.33215272105479254,
+            "max_dd": 0.36592865642090877,
+            "calmar": 0.2825317138983108,
+            "dias": 1064
+          },
+          "vecinos_sharpe_mediano": 1.3717689795736185,
+          "vecinos_n": 8,
+          "deflated_sharpe_in_sample": 0.826697848079841,
+          "psr_holdout": 0.8044599702247242,
+          "mediana_familia_in_sample": 1.3050572597692733,
+          "mediana_familia_holdout": 0.45831076881731736,
+          "pct_familia_holdout_sharpe_pos": 0.8928571428571429
+        }
+      },
+      "walk_forward": {
+        "oos": {
+          "sharpe": 1.3470141167005147,
+          "cagr": 0.36133912823884073,
+          "retorno": 7.447989408717177,
+          "max_dd": 0.3014712080819254,
+          "calmar": 1.1985858634322588,
+          "dias": 2525
+        },
+        "por_año": [
+          {
+            "año": 2020,
+            "elegida": "donchian entry=120 exit=60 stop_atr=3.0",
+            "sharpe": 2.011,
+            "cagr": 0.847,
+            "retorno": 0.85,
+            "max_dd": 0.169,
+            "calmar": 5.025,
+            "dias": 366
+          },
+          {
+            "año": 2021,
+            "elegida": "donchian_ens lookbacks=(60, 120, 240, 480) threshold=0.5 stop_atr=3.0",
+            "sharpe": 2.669,
+            "cagr": 1.148,
+            "retorno": 1.148,
+            "max_dd": 0.167,
+            "calmar": 6.891,
+            "dias": 365
+          },
+          {
+            "año": 2022,
+            "elegida": "tsmom period=180 stop_atr=5.0",
+            "sharpe": -0.347,
+            "cagr": -0.081,
+            "retorno": -0.081,
+            "max_dd": 0.145,
+            "calmar": -0.554,
+            "dias": 365
+          },
+          {
+            "año": 2023,
+            "elegida": "tsmom period=180 stop_atr=5.0",
+            "sharpe": 1.635,
+            "cagr": 0.55,
+            "retorno": 0.55,
+            "max_dd": 0.228,
+            "calmar": 2.413,
+            "dias": 365
+          },
+          {
+            "año": 2024,
+            "elegida": "tsmom period=180 stop_atr=3.0",
+            "sharpe": 1.436,
+            "cagr": 0.522,
+            "retorno": 0.524,
+            "max_dd": 0.301,
+            "calmar": 1.733,
+            "dias": 366
+          },
+          {
+            "año": 2025,
+            "elegida": "donchian_ens lookbacks=(120, 240, 480, 960, 1920) threshold=0.75 trail_atr=4.0 stop_atr=3.0",
+            "sharpe": 0.087,
+            "cagr": 0.003,
+            "retorno": 0.003,
+            "max_dd": 0.049,
+            "calmar": 0.07,
+            "dias": 365
+          },
+          {
+            "año": 2026,
+            "elegida": "ema_cross fast=120 slow=156 trail_atr=3.0 stop_atr=2.0",
+            "sharpe": -0.779,
+            "cagr": -0.027,
+            "retorno": -0.025,
+            "max_dd": 0.049,
+            "calmar": -0.552,
+            "dias": 333
+          }
+        ],
+        "psr": 0.9997876460099173
+      },
+      "comprar_y_mantener": {
+        "cartera_in_sample": {
+          "sharpe": 1.1462781702487128,
+          "cagr": 0.8531062226294661,
+          "retorno": 50.04535763955886,
+          "max_dd": 0.8665832878825039,
+          "calmar": 0.9844480438966587,
+          "dias": 2327
+        },
+        "cartera_holdout": {
+          "sharpe": 0.23580706617391378,
+          "cagr": -0.05102688277089373,
+          "retorno": -0.14159233075003286,
+          "max_dd": 0.6871925016976108,
+          "calmar": -0.0742541320588323,
+          "dias": 1064
+        },
+        "btc_holdout": {
+          "sharpe": 0.4892136439795035,
+          "cagr": 0.1274488185417595,
+          "retorno": 0.41861923706554904,
+          "max_dd": 0.529717659135106,
+          "calmar": 0.2405976397876766,
+          "dias": 1064
+        },
+        "cartera_walk_forward": {
+          "sharpe": 1.0000554704789935,
+          "cagr": 0.6028227858326358,
+          "retorno": 25.14319423611897,
+          "max_dd": 0.8547671248027146,
+          "calmar": 0.7052479773034919,
+          "dias": 2525
+        }
+      }
+    }
+  },
+  "n_combinaciones": 464
+}
