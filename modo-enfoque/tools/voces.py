@@ -177,6 +177,37 @@ EPISODIOS = {
         ('l18', 'Atrévete. Que te vean intentarlo.', 0.9, '-10%', '-6Hz'),
         ('l19', '¿Qué harías si no te importara el qué dirán? Escríbelo en los comentarios.', 1.6, '-4%', '-4Hz'),
     ],
+    # ---- cortos de 30 s (historias cotidianas de Nico) ----
+    'c01': [
+        ('l01', 'Un plato sucio. «Lo lavo después».', 0.35, '-4%', '-5Hz'),
+        ('l02', 'Tres días después... es una montaña.', 0.45, '-6%', '-6Hz'),
+        ('l03', 'Y ahora te da tanta flojera, que ni la miras.', 0.6, '-4%', '-5Hz'),
+        ('l04', 'Escucha esto.', 0.6, '-12%', '-7Hz'),
+        ('l05', 'Lo que tardaba dos minutos, si lo dejas, se convierte en una montaña.', 0.45, '-4%', '-5Hz'),
+        ('l06', 'Si toma menos de dos minutos... hazlo ahora.', 0.5, '-6%', '-5Hz'),
+        ('l07', 'No esperes la montaña. Lava el plato.', 0.5, '-8%', '-6Hz'),
+        ('l08', '¿Qué tienes pendiente hace días? Comenta.', 1.6, '-2%', '-4Hz'),
+    ],
+    'c02': [
+        ('l01', 'Le escribiste... y te dejó en visto.', 0.4, '-4%', '-5Hz'),
+        ('l02', 'Y tu cabeza empieza: ¿está enojado? ¿Dije algo malo?', 0.4, '-2%', '-5Hz'),
+        ('l03', 'Dos horas después, ya armaste una película entera.', 0.6, '-4%', '-5Hz'),
+        ('l04', 'Escucha esto.', 0.6, '-12%', '-7Hz'),
+        ('l05', 'Sufres más por lo que imaginas... que por lo que pasa.', 0.45, '-6%', '-6Hz'),
+        ('l06', 'Si te importa, pregunta. Si no, suelta el celular.', 0.5, '-4%', '-5Hz'),
+        ('l07', 'Spoiler: estaba manejando.', 0.5, '-4%', '-4Hz'),
+        ('l08', '¿Cuántas películas te has armado? Comenta.', 1.6, '-2%', '-4Hz'),
+    ],
+    'c03': [
+        ('l01', 'Te piden un favor. Y dices que sí... otra vez.', 0.4, '-4%', '-5Hz'),
+        ('l02', 'Sí al jefe. Sí al amigo. Sí al grupo.', 0.4, '-2%', '-5Hz'),
+        ('l03', 'Y el tiempo para ti... desaparece.', 0.6, '-6%', '-6Hz'),
+        ('l04', 'Escucha esto.', 0.6, '-12%', '-7Hz'),
+        ('l05', 'Cada vez que le dices sí a todo, te dices que no a ti.', 0.45, '-6%', '-6Hz'),
+        ('l06', 'Antes de responder, di: déjame ver y te aviso.', 0.5, '-4%', '-5Hz'),
+        ('l07', 'Un no a tiempo es un sí para ti.', 0.5, '-8%', '-6Hz'),
+        ('l08', '¿A qué deberías decirle que no? Comenta.', 1.6, '-2%', '-4Hz'),
+    ],
 }
 INICIO = 0.5  # segundos de aire antes de la primera frase
 
