@@ -98,6 +98,25 @@ EPISODIOS = {
         ('l15', 'Mira hacia adelante... y da tu siguiente paso.', 0.9, '-10%', '-6Hz'),
         ('l16', '¿En qué le ganaste hoy a tu yo de ayer? Cuéntamelo en los comentarios.', 1.6, '-4%', '-4Hz'),
     ],
+    'ep5': [
+        ('l01', 'Crees que te falta fuerza de voluntad.', 0.7, '-8%', '-6Hz'),
+        ('l02', 'Pero mira dónde vives.', 0.7, '-10%', '-6Hz'),
+        ('l03', 'El celular, junto a la cama. Las galletas, a la vista. Las zapatillas, perdidas debajo de la cama.', 0.6, '-6%', '-5Hz'),
+        ('l04', 'Tu cuarto está diseñado para que fracases.', 0.8, '-8%', '-6Hz'),
+        ('l05', 'Cada objeto a tu alrededor es una invitación.', 0.6, '-6%', '-5Hz'),
+        ('l06', 'Y la fuerza de voluntad es como una batería: en la noche, ya no queda nada.', 0.7, '-6%', '-5Hz'),
+        ('l07', 'Por eso pierdes. No porque seas débil... sino porque peleas en desventaja.', 1.0, '-8%', '-6Hz'),
+        ('l08', 'Pero hay un truco.', 0.8, '-10%', '-7Hz'),
+        ('l09', 'No luches contra las tentaciones. Escóndelas.', 0.6, '-6%', '-5Hz'),
+        ('l10', 'Y lo que quieres hacer... ponlo en tu camino.', 0.7, '-8%', '-5Hz'),
+        ('l11', 'El libro, sobre la almohada. La ropa de entrenar, lista junto a la puerta. La fruta, a la vista.', 0.6, '-6%', '-5Hz'),
+        ('l12', 'Y el celular, cargando en otra habitación.', 0.8, '-8%', '-5Hz'),
+        ('l13', 'Haz que lo bueno sea fácil... y lo malo, difícil.', 0.7, '-8%', '-6Hz'),
+        ('l14', 'Cada paso extra es una barrera. Y cada barrera, una decisión que ya no tienes que tomar.', 0.8, '-6%', '-5Hz'),
+        ('l15', 'No necesitas más fuerza de voluntad. Necesitas un mejor diseño.', 0.9, '-8%', '-6Hz'),
+        ('l16', 'Tu entorno decide por ti. Así que decide tú cómo es tu entorno.', 0.9, '-10%', '-6Hz'),
+        ('l17', '¿Qué vas a cambiar hoy en tu cuarto? Escríbelo en los comentarios.', 1.6, '-4%', '-4Hz'),
+    ],
 }
 INICIO = 0.5  # segundos de aire antes de la primera frase
 
