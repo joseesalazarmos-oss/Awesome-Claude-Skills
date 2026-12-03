@@ -8,6 +8,7 @@ import { Ep5, EP5_DURATION } from './Ep5';
 import { Ep6, EP6_DURATION } from './Ep6';
 import { Ep7, EP7_DURATION } from './Ep7';
 import { Ep8, EP8_DURATION } from './Ep8';
+import { Ep9, EP9_DURATION } from './Ep9';
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -19,5 +20,6 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="Ep6" component={Ep6} durationInFrames={EP6_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="Ep7" component={Ep7} durationInFrames={EP7_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="Ep8" component={Ep8} durationInFrames={EP8_DURATION} fps={30} width={1080} height={1920} />
+      <Composition id="Ep9" component={Ep9} durationInFrames={EP9_DURATION} fps={30} width={1080} height={1920} />
   </>
 );

@@ -177,6 +177,26 @@ EPISODIOS = {
         ('l18', 'Atrévete. Que te vean intentarlo.', 0.9, '-10%', '-6Hz'),
         ('l19', '¿Qué harías si no te importara el qué dirán? Escríbelo en los comentarios.', 1.6, '-4%', '-4Hz'),
     ],
+    'ep9': [
+        ('l01', 'Son las dos de la mañana. Y sigues trabajando.', 0.7, '-8%', '-6Hz'),
+        ('l02', 'Café. Pantalla. Otro pendiente. Dormir es para débiles, te dices.', 0.7, '-6%', '-5Hz'),
+        ('l03', 'Y al día siguiente... no rindes nada.', 0.8, '-8%', '-6Hz'),
+        ('l04', 'Lees la misma página tres veces. Olvidas lo importante. Te enojas por todo.', 0.7, '-6%', '-5Hz'),
+        ('l05', 'Y aun así, sientes culpa de parar.', 0.7, '-8%', '-6Hz'),
+        ('l06', 'Como si descansar fuera rendirse.', 0.9, '-10%', '-6Hz'),
+        ('l07', 'Escucha esto.', 0.8, '-12%', '-7Hz'),
+        ('l08', 'El agotamiento no es una medalla. Es una alarma.', 0.8, '-8%', '-6Hz'),
+        ('l09', 'Tu cuerpo no es una máquina. Es una batería. Y nadie llega lejos en rojo.', 0.8, '-8%', '-5Hz'),
+        ('l10', 'Los mejores atletas no entrenan todo el día. Entrenan... y luego recuperan.', 0.7, '-6%', '-5Hz'),
+        ('l11', 'Porque el músculo no crece en el gimnasio. Crece mientras descansas.', 0.7, '-8%', '-5Hz'),
+        ('l12', 'Con tu mente pasa exactamente lo mismo.', 0.8, '-8%', '-6Hz'),
+        ('l13', 'Así que haz esto: pon una hora para apagar la pantalla.', 0.6, '-6%', '-4Hz'),
+        ('l14', 'Duerme siete u ocho horas. Sin negociar.', 0.7, '-8%', '-5Hz'),
+        ('l15', 'Y cuando sientas que no puedes más, toma una pausa corta. Respira. Camina.', 0.8, '-6%', '-5Hz'),
+        ('l16', 'Parar a tiempo también es disciplina.', 0.8, '-10%', '-6Hz'),
+        ('l17', 'Descansa para volver más fuerte. No para rendirte.', 0.9, '-10%', '-6Hz'),
+        ('l18', '¿A qué hora vas a apagar la pantalla hoy? Escríbelo en los comentarios.', 1.6, '-4%', '-4Hz'),
+    ],
 }
 INICIO = 0.5  # segundos de aire antes de la primera frase
 
