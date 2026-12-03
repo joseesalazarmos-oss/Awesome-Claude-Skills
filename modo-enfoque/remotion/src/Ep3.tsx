@@ -12,11 +12,11 @@ type SP = { L: Line; s0: number };
 const LINES = timeline.lines as Line[];
 export const EP3_DURATION = Math.ceil((timeline.duration + 1.6) * 30);
 const wt = (p: SP, i: number) => p.L.words[Math.min(i, p.L.words.length - 1)].t - p.s0;
-const ORANGE = '#FF8A3D';
-const GRAY = '#8a90a2';
+export const ORANGE = '#FF8A3D';
+export const GRAY = '#8a90a2';
 
 /* ---------- piezas ---------- */
-const Battery: React.FC<{ x: number; y: number; level: number; s?: number }> = ({ x, y, level, s = 1 }) => {
+export const Battery: React.FC<{ x: number; y: number; level: number; s?: number }> = ({ x, y, level, s = 1 }) => {
   const lv = Math.max(0, Math.min(1, level));
   const col = lv > 0.6 ? C.turq : lv > 0.3 ? C.yellow : C.red;
   const H = 230;
@@ -30,7 +30,7 @@ const Battery: React.FC<{ x: number; y: number; level: number; s?: number }> = (
   );
 };
 
-const Flame: React.FC<{ x: number; y: number; s: number; t: number; color?: string }> = ({ x, y, s, t, color = ORANGE }) => {
+export const Flame: React.FC<{ x: number; y: number; s: number; t: number; color?: string }> = ({ x, y, s, t, color = ORANGE }) => {
   if (s <= 0.01) return null;
   const w = Math.sin(t * 13) * 6, w2 = Math.cos(t * 17) * 5;
   return (
@@ -58,7 +58,7 @@ const Ember: React.FC<{ x: number; y: number; s?: number; t: number; glow?: numb
   );
 };
 
-const Cloud: React.FC<{ x: number; y: number; t: number; rain?: boolean }> = ({ x, y, t, rain = true }) => (
+export const Cloud: React.FC<{ x: number; y: number; t: number; rain?: boolean }> = ({ x, y, t, rain = true }) => (
   <g transform={`translate(${x} ${y})`}>
     {rain && Array.from({ length: 9 }).map((_, i) => {
       const q = (t * 1.6 + i * 0.37) % 1;
@@ -68,15 +68,15 @@ const Cloud: React.FC<{ x: number; y: number; t: number; rain?: boolean }> = ({ 
   </g>
 );
 
-const walkPose = (t: number, sp = 9, amp = 26): Pose => {
+export const walkPose = (t: number, sp = 9, amp = 26): Pose => {
   const sw = Math.sin(t * sp);
   return { la: [-10 - sw * 18, -4], ra: [10 + sw * 18, 4], ll: [-4 + sw * amp, sw > 0 ? 0 : -sw * 20], rl: [4 - sw * amp, sw < 0 ? 0 : sw * 20] };
 };
 
-const Check: React.FC<{ x: number; y: number; s?: number; col?: string }> = ({ x, y, s = 1, col = C.turq }) => (
+export const Check: React.FC<{ x: number; y: number; s?: number; col?: string }> = ({ x, y, s = 1, col = C.turq }) => (
   <path transform={`translate(${x} ${y}) scale(${s})`} d="M -26 2 L -8 20 L 28 -22" stroke={col} strokeWidth={14} fill="none" strokeLinecap="round" strokeLinejoin="round" />
 );
-const Cross: React.FC<{ x: number; y: number; s?: number; col?: string }> = ({ x, y, s = 1, col = C.red }) => (
+export const Cross: React.FC<{ x: number; y: number; s?: number; col?: string }> = ({ x, y, s = 1, col = C.red }) => (
   <path transform={`translate(${x} ${y}) scale(${s})`} d="M -22 -22 L 22 22 M 22 -22 L -22 22" stroke={col} strokeWidth={14} fill="none" strokeLinecap="round" />
 );
 

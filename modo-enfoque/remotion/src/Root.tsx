@@ -3,11 +3,13 @@ import { Composition } from 'remotion';
 import { Ep1, EP1_DURATION } from './Ep1';
 import { Ep2, EP2_DURATION } from './Ep2';
 import { Ep3, EP3_DURATION } from './Ep3';
+import { Ep4, EP4_DURATION } from './Ep4';
 
 export const RemotionRoot: React.FC = () => (
   <>
     <Composition id="Ep1" component={Ep1} durationInFrames={EP1_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="Ep2" component={Ep2} durationInFrames={EP2_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="Ep3" component={Ep3} durationInFrames={EP3_DURATION} fps={30} width={1080} height={1920} />
+    <Composition id="Ep4" component={Ep4} durationInFrames={EP4_DURATION} fps={30} width={1080} height={1920} />
   </>
 );

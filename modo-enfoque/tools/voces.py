@@ -76,6 +76,28 @@ EPISODIOS = {
         ('l16', 'La chispa te hace empezar. La brasa te hace llegar.', 0.9, '-10%', '-6Hz'),
         ('l17', '¿Cuántos días seguidos llevas? Escríbelo en los comentarios.', 1.6, '-4%', '-4Hz'),
     ],
+    'ep4': [
+        ('l01', 'Abres el celular... y todos van mejor que tú.', 0.8, '-8%', '-6Hz'),
+        ('l02', 'Uno tiene el cuerpo que quieres. Otro, el negocio. Otra, la vida perfecta.', 0.6, '-6%', '-5Hz'),
+        ('l03', 'Y tú te sientes atrasado.', 0.9, '-10%', '-7Hz'),
+        ('l04', 'Pero lo que ves es su mejor momento... no su proceso.', 0.6, '-8%', '-6Hz'),
+        ('l05', 'No ves las mañanas sin ganas. Los intentos fallidos. Los años que nadie aplaudió.', 0.7, '-6%', '-5Hz'),
+        ('l05b', 'Detrás de cada foto bonita, hay cien días que nadie grabó.', 0.8, '-8%', '-6Hz'),
+        ('l06', 'Estás comparando tu capítulo uno... con su capítulo veinte.', 0.6, '-8%', '-6Hz'),
+        ('l07', 'Y eso no es justo para ti.', 0.7, '-10%', '-7Hz'),
+        ('l07b', 'Porque cada vez que te comparas, te quitas un poquito las ganas de seguir.', 1.0, '-8%', '-6Hz'),
+        ('l08', 'Escucha esto.', 0.8, '-8%', '-6Hz'),
+        ('l09', 'Solo hay una persona con la que vale la pena competir.', 0.5, '-6%', '-5Hz'),
+        ('l10', 'Tu yo de ayer.', 1.0, '-12%', '-6Hz'),
+        ('l11', 'Si hoy leíste una página más que ayer, ganaste.', 0.5, '-6%', '-5Hz'),
+        ('l12', 'Si hoy te levantaste cinco minutos antes, ganaste.', 0.8, '-6%', '-5Hz'),
+        ('l12b', 'Son victorias pequeñas. Pero son tuyas. Y se acumulan.', 0.8, '-8%', '-5Hz'),
+        ('l13', 'Nadie más tiene tu punto de partida. Nadie más corre tu carrera.', 0.7, '-6%', '-5Hz'),
+        ('l13b', 'Algunos empezaron antes. Otros, con más ayuda. Eso no te hace menos.', 0.8, '-6%', '-5Hz'),
+        ('l14', 'Así que deja de mirar el carril de al lado.', 0.6, '-8%', '-5Hz'),
+        ('l15', 'Mira hacia adelante... y da tu siguiente paso.', 0.9, '-10%', '-6Hz'),
+        ('l16', '¿En qué le ganaste hoy a tu yo de ayer? Cuéntamelo en los comentarios.', 1.6, '-4%', '-4Hz'),
+    ],
 }
 INICIO = 0.5  # segundos de aire antes de la primera frase
 
