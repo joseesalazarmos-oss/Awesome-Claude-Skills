@@ -136,6 +136,26 @@ EPISODIOS = {
         ('l16', 'Tu yo del futuro te lo va a agradecer.', 0.9, '-8%', '-5Hz'),
         ('l17', '¿Qué dolor eliges hoy? Escríbelo en los comentarios.', 1.6, '-4%', '-4Hz'),
     ],
+    'ep7': [
+        ('l01', 'Suena la alarma. Y antes de abrir bien los ojos... ya tienes el celular en la mano.', 0.7, '-6%', '-5Hz'),
+        ('l02', 'Mensajes. Noticias. Videos. Problemas de otros.', 0.6, '-4%', '-5Hz'),
+        ('l03', 'Y en cinco minutos, tu mente ya no es tuya.', 0.7, '-8%', '-6Hz'),
+        ('l04', 'Le regalaste tu mañana a gente que ni siquiera conoces.', 0.8, '-8%', '-6Hz'),
+        ('l05', 'Y así empieza tu día: reaccionando. Apagando incendios.', 0.5, '-6%', '-5Hz'),
+        ('l06', 'Corriendo detrás del reloj.', 1.0, '-8%', '-6Hz'),
+        ('l07', 'Escucha esto.', 0.8, '-12%', '-7Hz'),
+        ('l08', 'La primera hora del día marca el ritmo de todas las demás.', 0.6, '-8%', '-6Hz'),
+        ('l09', 'Si la ganas... ganas el día.', 0.8, '-10%', '-6Hz'),
+        ('l09b', 'No necesitas despertarte a las cinco. Solo necesitas que tu primera hora sea tuya.', 0.8, '-8%', '-5Hz'),
+        ('l10', 'Prueba esto: la primera hora, sin celular.', 0.7, '-6%', '-5Hz'),
+        ('l11', 'Tiende la cama. Toma un vaso de agua. Muévete diez minutos.', 0.6, '-6%', '-4Hz'),
+        ('l12', 'Escribe las tres cosas más importantes de hoy.', 0.6, '-6%', '-4Hz'),
+        ('l13', 'Y haz la primera... antes de que el mundo despierte.', 0.8, '-8%', '-5Hz'),
+        ('l14', 'No es magia. Es dirección.', 0.7, '-10%', '-6Hz'),
+        ('l15', 'Tú decides hacia dónde va tu día... antes de que el día decida por ti.', 0.8, '-8%', '-5Hz'),
+        ('l16', 'Mañana, gana tu primera hora.', 0.9, '-10%', '-6Hz'),
+        ('l17', '¿Qué vas a hacer en tu primera hora? Escríbelo en los comentarios.', 1.6, '-4%', '-4Hz'),
+    ],
 }
 INICIO = 0.5  # segundos de aire antes de la primera frase
 

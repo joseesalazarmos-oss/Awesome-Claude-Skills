@@ -31,7 +31,7 @@ const Weight: React.FC<{ x: number; y: number; s?: number; col: string; label?: 
     {label && <text x={0} y={8} textAnchor="middle" fontFamily={FONT} fontSize={fs} fill="#fff" stroke={C.ink} strokeWidth={8} paintOrder="stroke" style={{ dominantBaseline: 'middle' }}>{label}</text>}
   </g>
 );
-const AlarmClock: React.FC<{ x: number; y: number; s?: number; t: number; ring?: boolean; txt?: string }> = ({ x, y, s = 1, t, ring, txt = '6:00' }) => {
+export const AlarmClock: React.FC<{ x: number; y: number; s?: number; t: number; ring?: boolean; txt?: string }> = ({ x, y, s = 1, t, ring, txt = '6:00' }) => {
   const sh = ring ? Math.sin(t * 50) * 6 : 0;
   return (
     <g transform={`translate(${x + sh} ${y}) rotate(${sh}) scale(${s})`}>
@@ -56,14 +56,14 @@ const Door: React.FC<{ x: number; col: string; n: string; open?: number; glow?: 
     </g>
   </g>
 );
-const Floor: React.FC<{ bg: string; y?: number }> = ({ bg, y = 1300 }) => (
+export const Floor: React.FC<{ bg: string; y?: number }> = ({ bg, y = 1300 }) => (
   <g>
     <rect width={1080} height={1920} fill={bg} />
     <rect y={y} width={1080} height={1920 - y} fill="#000" opacity={0.3} />
     <line x1={0} y1={y} x2={1080} y2={y} stroke={C.ink} strokeWidth={8} />
   </g>
 );
-const Bubble: React.FC<{ x: number; y: number; k: number; txt: string; fs?: number; col?: string; w?: number; tail?: number }> = ({ x, y, k, txt, fs = 62, col = C.ink, w = 190, tail = -1 }) =>
+export const Bubble: React.FC<{ x: number; y: number; k: number; txt: string; fs?: number; col?: string; w?: number; tail?: number }> = ({ x, y, k, txt, fs = 62, col = C.ink, w = 190, tail = -1 }) =>
   k <= 0 ? null : (
     <g transform={`translate(${x} ${y}) scale(${k})`}>
       <path d={`M ${-w} -80 H ${w} Q ${w + 25} -80 ${w + 25} -55 V 45 Q ${w + 25} 70 ${w} 70 H ${tail < 0 ? -20 : 70} L ${tail < 0 ? -70 : 120} 120 L ${tail < 0 ? -60 : 20} 70 H ${-w} Q ${-w - 25} 70 ${-w - 25} 45 V -55 Q ${-w - 25} -80 ${-w} -80 Z`} fill="#fff" stroke={C.ink} strokeWidth={9} />
