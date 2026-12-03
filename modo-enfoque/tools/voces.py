@@ -117,6 +117,25 @@ EPISODIOS = {
         ('l16', 'Tu entorno decide por ti. Así que decide tú cómo es tu entorno.', 0.9, '-10%', '-6Hz'),
         ('l17', '¿Qué vas a cambiar hoy en tu cuarto? Escríbelo en los comentarios.', 1.6, '-4%', '-4Hz'),
     ],
+    'ep6': [
+        ('l01', 'Todos vamos a sufrir. Eso no lo puedes evitar.', 0.7, '-8%', '-6Hz'),
+        ('l02', 'Pero sí puedes elegir cuál dolor.', 0.8, '-10%', '-6Hz'),
+        ('l03', 'El primero es el dolor de la disciplina.', 0.6, '-6%', '-5Hz'),
+        ('l04', 'Levantarte temprano. Entrenar cansado. Decir que no cuando todos dicen que sí.', 0.6, '-6%', '-5Hz'),
+        ('l05', 'Duele. Pero es un dolor pequeño. Pesa gramos.', 0.6, '-8%', '-5Hz'),
+        ('l06', 'Y se paga hoy. Un poquito cada día.', 0.9, '-8%', '-5Hz'),
+        ('l07', 'El segundo es el dolor del arrepentimiento.', 0.6, '-10%', '-7Hz'),
+        ('l08', 'El cuerpo que no cuidaste. El sueño que dejaste para mañana. La oportunidad que dejaste pasar.', 0.7, '-8%', '-6Hz'),
+        ('l09', 'Ese dolor llega tarde... y pesa toneladas.', 0.7, '-10%', '-7Hz'),
+        ('l10', 'Y lo peor es que no tiene vuelta atrás.', 1.0, '-10%', '-7Hz'),
+        ('l11', 'Escucha esto.', 0.8, '-12%', '-7Hz'),
+        ('l12', 'La disciplina duele hoy. El arrepentimiento duele para siempre.', 0.8, '-8%', '-6Hz'),
+        ('l13', 'Cada vez que eliges lo fácil, no te ahorras el dolor... solo lo dejas para después. Con intereses.', 0.8, '-6%', '-5Hz'),
+        ('l14', 'Así que elige el dolor pequeño.', 0.6, '-8%', '-5Hz'),
+        ('l15', 'Una alarma. Una repetición más. Una página más.', 0.6, '-6%', '-4Hz'),
+        ('l16', 'Tu yo del futuro te lo va a agradecer.', 0.9, '-8%', '-5Hz'),
+        ('l17', '¿Qué dolor eliges hoy? Escríbelo en los comentarios.', 1.6, '-4%', '-4Hz'),
+    ],
 }
 INICIO = 0.5  # segundos de aire antes de la primera frase
 
