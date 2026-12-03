@@ -197,6 +197,26 @@ EPISODIOS = {
         ('l17', 'Descansa para volver más fuerte. No para rendirte.', 0.9, '-10%', '-6Hz'),
         ('l18', '¿A qué hora vas a apagar la pantalla hoy? Escríbelo en los comentarios.', 1.6, '-4%', '-4Hz'),
     ],
+    'ep10': [
+        ('l01', 'Te pones una meta: correr un maratón. Compras las zapatillas.', 0.6, '-6%', '-5Hz'),
+        ('l02', 'Y a las dos semanas... ya no sales a correr.', 0.8, '-8%', '-6Hz'),
+        ('l03', 'Con el libro pasa igual. Con el gimnasio. Con el ahorro.', 0.6, '-6%', '-5Hz'),
+        ('l04', 'Y piensas: me falta fuerza de voluntad.', 0.7, '-8%', '-6Hz'),
+        ('l05', 'Pero el problema no es tu fuerza de voluntad.', 0.5, '-6%', '-5Hz'),
+        ('l06', 'Es que persigues una meta... sin cambiar quién eres.', 0.9, '-8%', '-6Hz'),
+        ('l07', 'Escucha esto.', 0.8, '-12%', '-7Hz'),
+        ('l08', 'La meta dice: quiero correr un maratón. La identidad dice: soy corredor.', 0.6, '-6%', '-5Hz'),
+        ('l09', 'Y un corredor no se pregunta si tiene ganas. Simplemente sale a correr.', 0.7, '-6%', '-5Hz'),
+        ('l10', 'Porque cada cosa que haces es un voto por la persona que quieres ser.', 0.7, '-8%', '-6Hz'),
+        ('l11', 'Lees una página: un voto por un lector. Sales a caminar: un voto por alguien sano.', 0.6, '-6%', '-5Hz'),
+        ('l12', 'No necesitas ganar todos los votos. Solo la mayoría.', 0.8, '-6%', '-5Hz'),
+        ('l13', 'Así que haz esto: termina esta frase. Soy una persona que...', 0.6, '-6%', '-5Hz'),
+        ('l14', 'Y luego pregúntate: ¿qué haría esa persona hoy?', 0.6, '-6%', '-5Hz'),
+        ('l15', 'No el próximo mes. Hoy. Aunque sean cinco minutos.', 0.7, '-6%', '-5Hz'),
+        ('l16', 'Haz eso. Y mañana, vuelve a votar.', 0.8, '-8%', '-6Hz'),
+        ('l17', 'No persigas a esa persona. Conviértete en ella.', 0.9, '-10%', '-6Hz'),
+        ('l18', 'Termina la frase en los comentarios: soy una persona que...', 0.3, '-6%', '-5Hz'),
+    ],
 }
 INICIO = 0.5  # segundos de aire antes de la primera frase
 
