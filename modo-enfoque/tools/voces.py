@@ -156,6 +156,27 @@ EPISODIOS = {
         ('l16', 'Mañana, gana tu primera hora.', 0.9, '-10%', '-6Hz'),
         ('l17', '¿Qué vas a hacer en tu primera hora? Escríbelo en los comentarios.', 1.6, '-4%', '-4Hz'),
     ],
+    'ep8': [
+        ('l01', 'Quieres subir tu primer video. Lo grabas... y lo borras.', 0.7, '-6%', '-5Hz'),
+        ('l02', 'Quieres hablar en la reunión. Tienes la idea... y te la callas.', 0.7, '-6%', '-5Hz'),
+        ('l03', '¿Por qué? Por miedo a lo que van a decir.', 0.8, '-8%', '-6Hz'),
+        ('l04', 'Te imaginas a todos mirándote. Juzgándote. Riéndose de ti.', 0.7, '-6%', '-5Hz'),
+        ('l05', 'Pero aquí va la verdad incómoda:', 0.5, '-8%', '-6Hz'),
+        ('l06', 'Nadie está pensando en ti tanto como crees.', 0.8, '-10%', '-6Hz'),
+        ('l07', 'Cada persona está ocupada en sí misma. En sus problemas. En su propio miedo al qué dirán.', 0.9, '-6%', '-5Hz'),
+        ('l08', 'Escucha esto.', 0.8, '-12%', '-7Hz'),
+        ('l09', 'El miedo a fallar en público te frena mucho más que fallar.', 0.7, '-8%', '-6Hz'),
+        ('l10', 'Si fallas, aprendes algo. Si no lo intentas, no aprendes nada.', 0.8, '-6%', '-5Hz'),
+        ('l11', 'Y la gente que se ríe de ti... casi nunca está intentando nada.', 0.8, '-8%', '-5Hz'),
+        ('l12', 'Piensa en alguien que admiras. Su primer intento también fue malo.', 0.6, '-6%', '-5Hz'),
+        ('l13', 'La diferencia es que lo hizo igual.', 0.8, '-8%', '-6Hz'),
+        ('l14', 'Así que haz esto: elige una cosa que no haces por miedo al qué dirán.', 0.6, '-6%', '-4Hz'),
+        ('l15', 'Y hazla esta semana. Mal, pero hazla.', 0.8, '-8%', '-5Hz'),
+        ('l16', 'En un año, nadie recordará tu error. Pero tú sí recordarás que te atreviste.', 0.8, '-8%', '-5Hz'),
+        ('l17', 'Su opinión no paga tus cuentas... ni cumple tus sueños.', 0.8, '-8%', '-5Hz'),
+        ('l18', 'Atrévete. Que te vean intentarlo.', 0.9, '-10%', '-6Hz'),
+        ('l19', '¿Qué harías si no te importara el qué dirán? Escríbelo en los comentarios.', 1.6, '-4%', '-4Hz'),
+    ],
 }
 INICIO = 0.5  # segundos de aire antes de la primera frase
 
