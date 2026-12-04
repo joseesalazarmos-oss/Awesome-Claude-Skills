@@ -267,7 +267,7 @@ const S4: React.FC<SP> = (p) => {
       t < tB ? (
         <g>
           <Title y={280} max={120} k={a} fill={CREAM} rot={-2}>LA TIERRA SE HUNDE</Title>
-          <Title y={410} max={110} k={r} fill="#9ed0ee" rot={2}>RÍOS CAMBIAN DE CURSO</Title>
+          <Title y={410} max={92} k={r} fill="#9ed0ee" rot={2}>RÍOS CAMBIAN DE CURSO</Title>
         </g>
       ) : <Title y={290} max={150} k={ts} fill="#9ed0ee" rot={-2}>TSUNAMI</Title>
     }>
@@ -498,7 +498,7 @@ const S14: React.FC<SP> = (p) => {
     <Stage bg={STORM} push={0.05} origin={[760, 1100]} text={
       <g>
         <Title y={280} max={130} k={a} fill={CREAM} rot={-2}>24 DE JULIO</Title>
-        <Title y={410} max={110} k={b} fill="#9ed0ee" rot={2}>DESAGÜE CONTROLADO</Title>
+        <Title y={410} max={86} k={b} fill="#9ed0ee" rot={2}>DESAGÜE CONTROLADO</Title>
       </g>
     }>
       <rect width={1080} height={1920} fill={STORM} />
