@@ -221,8 +221,25 @@ EPISODIOS = {
         ('l09', 'Y Colo-Colo... ¡campeón en la quiebra!', 0.7, '+8%', '-1Hz'),
         ('l10', '¿Qué otra hazaña del Cacique quieres ver? Comenta.', 1.6, '+7%', '-3Hz'),
     ],
+    # ---- Historias de Chile ----
+    'hc01': [
+        ('l01', 'Le cortaron las dos manos para dar un escarmiento.', 0.4, '+0%', '-5Hz'),
+        ('l02', 'Pero cometieron un error: lo dejaron vivo.', 0.7, '-4%', '-6Hz'),
+        ('l03', 'Noviembre de mil quinientos cincuenta y siete. Guerra de Arauco.', 0.35, '+4%', '-4Hz'),
+        ('l04', 'Tras la batalla de Lagunillas, el gobernador García Hurtado de Mendoza captura al guerrero mapuche Galvarino.', 0.35, '+6%', '-4Hz'),
+        ('l05', 'Para sembrar el terror, ordena cortarle las dos manos sobre un tronco... y lo devuelve a su pueblo como advertencia.', 0.6, '+5%', '-4Hz'),
+        ('l06', 'Pero Galvarino no huyó.', 0.5, '-4%', '-6Hz'),
+        ('l07', 'Se presentó ante el consejo de guerra mapuche, levantó sus brazos mutilados... y encendió la rebelión.', 0.5, '+5%', '-4Hz'),
+        ('l08', 'Días después, en la batalla de Millarapue, los españoles vieron algo que les heló la sangre.', 0.35, '+5%', '-4Hz'),
+        ('l09', 'Galvarino volvía a la primera línea, con dos cuchillas amarradas a sus antebrazos.', 0.4, '+3%', '-5Hz'),
+        ('l10', 'Y peleó con una fiereza que nadie olvidó.', 0.7, '+0%', '-5Hz'),
+        ('l11', 'Fue capturado otra vez y ejecutado.', 0.6, '-2%', '-6Hz'),
+        ('l12', 'Pero el poeta Alonso de Ercilla lo inmortalizó en La Araucana.', 0.35, '+4%', '-4Hz'),
+        ('l13', 'Y hasta hoy, Galvarino es símbolo de la resistencia del pueblo mapuche.', 0.7, '+0%', '-5Hz'),
+        ('l14', '¿Qué otra historia de Chile quieres ver? Comenta.', 1.6, '+4%', '-3Hz'),
+    ],
 }
-VOCES = {'cc01': 'es-CL-LorenzoNeural'}
+VOCES = {'cc01': 'es-CL-LorenzoNeural', 'hc01': 'es-CL-LorenzoNeural'}
 INICIO = 0.5  # segundos de aire antes de la primera frase
 
 
