@@ -1,0 +1,153 @@
+[
+ {
+  "id": "t1",
+  "text": "NORA… cinco minutitos más.",
+  "say": "Nora... cinco minutitos más.",
+  "rate": "-12%",
+  "who": "TOÑO",
+  "voice": "es-CO-GonzaloNeural",
+  "pitch": "+30Hz"
+ },
+ {
+  "id": "n1",
+  "text": "¿Cinco minutos… de qué?",
+  "say": "¿Cinco minutos... de qué?",
+  "rate": "-14%",
+  "who": "NORA",
+  "voice": "es-MX-JorgeNeural",
+  "pitch": "-12Hz"
+ },
+ {
+  "id": "t2",
+  "text": "De lo que sea.",
+  "rate": "-10%",
+  "who": "TOÑO",
+  "voice": "es-CO-GonzaloNeural",
+  "pitch": "+30Hz"
+ },
+ {
+  "id": "n2",
+  "text": "Cinco minutos.",
+  "rate": "-12%",
+  "who": "NORA",
+  "voice": "es-MX-JorgeNeural",
+  "pitch": "-12Hz"
+ },
+ {
+  "id": "t3",
+  "text": "Otros cinco…",
+  "say": "Otros cinco...",
+  "rate": "-18%",
+  "who": "TOÑO",
+  "voice": "es-CO-GonzaloNeural",
+  "pitch": "+30Hz"
+ },
+ {
+  "id": "t4",
+  "text": "¿Qué día es?",
+  "rate": "+6%",
+  "who": "TOÑO",
+  "voice": "es-CO-GonzaloNeural",
+  "pitch": "+30Hz"
+ },
+ {
+  "id": "n3",
+  "text": "Sábado. El de la otra semana.",
+  "rate": "-10%",
+  "who": "NORA",
+  "voice": "es-MX-JorgeNeural",
+  "pitch": "-12Hz"
+ },
+ {
+  "id": "t5",
+  "text": "Mmm… otros cinco.",
+  "say": "Mmm, otros cinco.",
+  "rate": "-10%",
+  "who": "TOÑO",
+  "voice": "es-CO-GonzaloNeural",
+  "pitch": "+30Hz"
+ },
+ {
+  "id": "n4",
+  "text": "Cinco.",
+  "rate": "-6%",
+  "who": "NORA",
+  "voice": "es-MX-JorgeNeural",
+  "pitch": "-12Hz"
+ },
+ {
+  "id": "n5",
+  "text": "Cinco.",
+  "rate": "+4%",
+  "who": "NORA",
+  "voice": "es-MX-JorgeNeural",
+  "pitch": "-12Hz"
+ },
+ {
+  "id": "n6",
+  "text": "Cinco.",
+  "rate": "+12%",
+  "who": "NORA",
+  "voice": "es-MX-JorgeNeural",
+  "pitch": "-12Hz"
+ },
+ {
+  "id": "t6",
+  "text": "¡¿Cuánto dormí?!",
+  "say": "¡¿Cuánto... dormí?!",
+  "rate": "+0%",
+  "who": "TOÑO",
+  "voice": "es-CO-GonzaloNeural",
+  "pitch": "+40Hz"
+ },
+ {
+  "id": "n7",
+  "text": "Lo que quisiste.",
+  "rate": "-16%",
+  "who": "NORA",
+  "voice": "es-MX-JorgeNeural",
+  "pitch": "-12Hz"
+ },
+ {
+  "id": "n8",
+  "text": "¿Otros cinco?",
+  "rate": "-14%",
+  "who": "NORA",
+  "voice": "es-MX-JorgeNeural",
+  "pitch": "-12Hz"
+ },
+ {
+  "id": "t7",
+  "text": "¡No! ¡Regrésame!",
+  "rate": "+6%",
+  "who": "TOÑO",
+  "voice": "es-CO-GonzaloNeural",
+  "pitch": "+40Hz"
+ },
+ {
+  "id": "t8",
+  "text": "¡Ya me levanté!",
+  "rate": "-6%",
+  "who": "TOÑO",
+  "voice": "es-CO-GonzaloNeural",
+  "pitch": "+30Hz",
+  "say": "¡Ya me levanté!"
+ },
+ {
+  "id": "n9",
+  "text": "Optimizado.",
+  "rate": "-10%",
+  "who": "NORA",
+  "voice": "es-MX-JorgeNeural",
+  "pitch": "-12Hz"
+ },
+ {
+  "id": "t9",
+  "text": "…cinco minutos.",
+  "say": "...cinco minutos.",
+  "rate": "-20%",
+  "who": "TOÑO",
+  "voice": "es-CO-GonzaloNeural",
+  "pitch": "+30Hz"
+ }
+]
