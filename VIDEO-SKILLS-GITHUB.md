@@ -11,6 +11,6 @@ Ocho fuentes para hacer videos con Claude escribiendo código. Cada carpeta tien
 | 5 | [awesome-opus5-5-videos](awesome-opus5-5-videos/) | yihui-dev/awesome-opus5-5-videos | MIT | 703 prompts de videos virales |
 | 6 | [awesome-claude-5-5-videos](awesome-claude-5-5-videos/) | athemeroy/awesome-claude-5-5-videos | CC BY 4.0 | Guía de campo, brief de producción, 597 casos |
 | 7 | [pdoom-video](pdoom-video/) | mexicat/pdoom-video | MIT | Videoclip en código con karaoke sincronizado |
-| 8 | _pendiente_ | — | — | La captura de pantalla corta la octava fuente |
+| 8 | [pdoom-video-heibel](pdoom-video-heibel/) | JohnHeibel/PDoomVideo | sin licencia (solo enlace) | Otro videoclip de la misma canción, pintado con p5.brush; todo lo generó el modelo |
 
 Los videos de demostración y assets pesados no se copiaron para no inflar el repo; cada `SKILL.md` dice cómo obtenerlos.
