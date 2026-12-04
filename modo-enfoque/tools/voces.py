@@ -208,7 +208,21 @@ EPISODIOS = {
         ('l07', 'Un no a tiempo es un sí para ti.', 0.5, '-8%', '-6Hz'),
         ('l08', '¿A qué deberías decirle que no? Comenta.', 1.6, '-2%', '-4Hz'),
     ],
+    # ---- Colo-Colo: historias del Cacique (voz chilena) ----
+    'cc01': [
+        ('l01', 'Estaban en quiebra... y salieron campeones.', 0.45, '+4%', '-3Hz'),
+        ('l02', 'Enero del dos mil dos. Colo-Colo, el club más popular de Chile, es declarado en quiebra.', 0.35, '+7%', '-3Hz'),
+        ('l03', 'Una deuda de más de treinta millones de dólares. Venden la sede. Muchas figuras se van.', 0.35, '+7%', '-3Hz'),
+        ('l04', 'Sueldos atrasados. Viajes en bus, de punta a punta del país.', 0.4, '+7%', '-3Hz'),
+        ('l05', 'En la banca, Jaime Pizarro, campeón de América del noventa y uno, apuesta por los cabros de la casa.', 0.35, '+7%', '-3Hz'),
+        ('l06', 'Nadie daba ni un peso por ellos.', 0.5, '+0%', '-4Hz'),
+        ('l07', 'Pero partido a partido... llegaron a la final.', 0.4, '+4%', '-3Hz'),
+        ('l08', 'Veintidós de diciembre. Contra la Católica.', 0.45, '+2%', '-4Hz'),
+        ('l09', 'Y Colo-Colo... ¡campeón en la quiebra!', 0.7, '+8%', '-1Hz'),
+        ('l10', '¿Qué otra hazaña del Cacique quieres ver? Comenta.', 1.6, '+7%', '-3Hz'),
+    ],
 }
+VOCES = {'cc01': 'es-CL-LorenzoNeural'}
 INICIO = 0.5  # segundos de aire antes de la primera frase
 
 
@@ -231,6 +245,8 @@ def decode(path):
 
 
 def main(ep):
+    global VOZ
+    VOZ = VOCES.get(ep, VOZ)
     lineas = EPISODIOS[ep]
     os.makedirs(os.path.join(BASE, 'voces'), exist_ok=True)
     os.makedirs(os.path.join(BASE, 'build'), exist_ok=True)
