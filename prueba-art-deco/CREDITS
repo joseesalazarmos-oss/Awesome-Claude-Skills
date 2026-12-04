@@ -1,0 +1,18 @@
+La torre — prueba de estilo Art Deco (n.º 38 de Lemo-Opuscar)
+
+Película, guion, animación, partitura y mezcla: hechos para este proyecto, en código.
+
+Código de terceros
+- engine/ (deco.js, type.js, bulbs.js, cam.js): motor Art Deco de Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar), MIT License (engine/LICENSE-MIT.txt).
+
+Tipografías (SIL Open Font License 1.1, textos en fonts/)
+- Limelight, Poiret One, Josefin Sans, Italiana (Google Fonts).
+
+Música (instrumentos muestreados, interpretados por la partitura de mix.py)
+- Piano: "Salamander Grand Piano V3" by Alexander Holm, licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+- Samples (CC0): Karoryfer Samples / sfzinstruments, VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+
+Voz
+- Narración: Microsoft Edge TTS (servicio en línea), voz es-MX-JorgeNeural. Su reutilización se rige por las condiciones de Microsoft; para publicar comercialmente conviene regrabarla con una voz con licencia (p. ej. ElevenLabs).
+
+Efectos de sonido: sintetizados con core/audio/sfx.py (Lemo-Opuscar, MIT).

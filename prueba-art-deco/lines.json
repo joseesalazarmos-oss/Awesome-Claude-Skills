@@ -1,0 +1,7 @@
+[
+ {"id":"vo1","text":"Nadie va a encender tu luz por ti."},
+ {"id":"vo2","text":"Pero cada piso que subes… se queda encendido.","say":"Pero cada piso que subes... se queda encendido."},
+ {"id":"vo3","text":"Un hábito. Otro. Y otro más."},
+ {"id":"vo4","text":"Desde abajo nadie lo ve. Tú sí."},
+ {"id":"vo5","text":"Enciende tu torre. Un piso a la vez."}
+]
