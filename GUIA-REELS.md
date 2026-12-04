@@ -11,7 +11,7 @@ Resumen del flujo usado en cada video, para retomarlo en cualquier sesión.
 - `voces/narracion.mp3`;
 - `remotion/`: `src/Reel.tsx` (escenas), `src/ui.tsx` (componentes comunes), `src/captions.json` / `words.json`, `public/mix.wav`.
 
-Videos hechos: innovacion-concreto, presidentes-chile, presidentes-dos-mandatos, presidentes-huelgas, balmaceda, aguirre-cerda (2 partes: Parte1/Parte2), poderes-del-estado, simbolos-presidente, constitucion, primera-junta, economia-chile-2026, monedas-chile, codelco-2026.
+Videos hechos: innovacion-concreto, presidentes-chile, presidentes-dos-mandatos, presidentes-huelgas, balmaceda, aguirre-cerda (2 partes: Parte1/Parte2), poderes-del-estado, simbolos-presidente, constitucion, primera-junta, economia-chile-2026, monedas-chile, codelco-2026, paro-camioneros.
 
 ## Pasos
 1. **Datos:** si el tema es actual o tiene fechas y cifras, verificar con búsqueda web y anotar las fuentes en `guion.md`. Tono neutral en temas políticos; sobrio en temas con víctimas.

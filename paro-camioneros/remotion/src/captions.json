@@ -1,0 +1,1298 @@
+[
+{
+"start": 0.098,
+"end": 1.824,
+"words": [
+{
+"w": "Tres",
+"t": 0.098,
+"e": 0.288,
+"hl": true,
+"brk": false
+},
+{
+"w": "días",
+"t": 0.324,
+"e": 0.514,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 0.55,
+"e": 0.598,
+"hl": false,
+"brk": false
+},
+{
+"w": "carreteras",
+"t": 0.645,
+"e": 1.074,
+"hl": false,
+"brk": false
+},
+{
+"w": "cortadas,",
+"t": 1.121,
+"e": 1.573,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 1.824,
+"end": 4.889,
+"words": [
+{
+"w": "y",
+"t": 1.824,
+"e": 1.907,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 1.907,
+"e": 1.99,
+"hl": false,
+"brk": false
+},
+{
+"w": "diésel",
+"t": 2.038,
+"e": 2.3,
+"hl": true,
+"brk": false
+},
+{
+"w": "bajó",
+"t": 2.336,
+"e": 2.55,
+"hl": false,
+"brk": false
+},
+{
+"w": "142",
+"t": 2.574,
+"e": 3.175,
+"hl": true,
+"brk": false
+},
+{
+"w": "pesos",
+"t": 3.175,
+"e": 3.776,
+"hl": false,
+"brk": false
+},
+{
+"w": "por",
+"t": 3.86,
+"e": 3.967,
+"hl": false,
+"brk": false
+},
+{
+"w": "litro.",
+"t": 3.979,
+"e": 4.289,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 5.131,
+"end": 7.1,
+"words": [
+{
+"w": "¿Qué",
+"t": 5.131,
+"e": 5.226,
+"hl": false,
+"brk": false
+},
+{
+"w": "consiguieron",
+"t": 5.274,
+"e": 5.786,
+"hl": false,
+"brk": false
+},
+{
+"w": "los",
+"t": 5.798,
+"e": 5.893,
+"hl": false,
+"brk": false
+},
+{
+"w": "camioneros?",
+"t": 5.929,
+"e": 6.5,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 7.381,
+"end": 9.071,
+"words": [
+{
+"w": "El",
+"t": 7.381,
+"e": 7.56,
+"hl": false,
+"brk": false
+},
+{
+"w": "10",
+"t": 7.607,
+"e": 7.762,
+"hl": true,
+"brk": false
+},
+{
+"w": "de",
+"t": 7.798,
+"e": 7.846,
+"hl": false,
+"brk": false
+},
+{
+"w": "noviembre,",
+"t": 7.881,
+"e": 8.333,
+"hl": true,
+"brk": true
+},
+{
+"w": "camioneros",
+"t": 8.595,
+"e": 9.024,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 9.071,
+"end": 10.595,
+"words": [
+{
+"w": "bloquearon",
+"t": 9.071,
+"e": 9.511,
+"hl": false,
+"brk": false
+},
+{
+"w": "rutas",
+"t": 9.512,
+"e": 9.857,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 9.857,
+"e": 10.0,
+"hl": false,
+"brk": false
+},
+{
+"w": "todo",
+"t": 10.048,
+"e": 10.215,
+"hl": false,
+"brk": false
+},
+{
+"w": "Chile",
+"t": 10.274,
+"e": 10.512,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 10.595,
+"end": 13.338,
+"words": [
+{
+"w": "por",
+"t": 10.595,
+"e": 10.702,
+"hl": false,
+"brk": false
+},
+{
+"w": "un",
+"t": 10.714,
+"e": 10.821,
+"hl": false,
+"brk": false
+},
+{
+"w": "alza",
+"t": 10.833,
+"e": 11.071,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 11.095,
+"e": 11.155,
+"hl": false,
+"brk": false
+},
+{
+"w": "42",
+"t": 11.202,
+"e": 11.672,
+"hl": true,
+"brk": false
+},
+{
+"w": "pesos",
+"t": 11.673,
+"e": 12.143,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 12.143,
+"e": 12.214,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 12.226,
+"e": 12.333,
+"hl": false,
+"brk": false
+},
+{
+"w": "diésel.",
+"t": 12.369,
+"e": 12.738,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 13.56,
+"end": 15.345,
+"words": [
+{
+"w": "El",
+"t": 13.56,
+"e": 13.691,
+"hl": false,
+"brk": false
+},
+{
+"w": "jueves",
+"t": 13.702,
+"e": 13.952,
+"hl": false,
+"brk": false
+},
+{
+"w": "12,",
+"t": 14.0,
+"e": 14.321,
+"hl": true,
+"brk": true
+},
+{
+"w": "en",
+"t": 14.56,
+"e": 14.643,
+"hl": false,
+"brk": false
+},
+{
+"w": "La",
+"t": 14.679,
+"e": 14.739,
+"hl": false,
+"brk": false
+},
+{
+"w": "Moneda,",
+"t": 14.762,
+"e": 15.131,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 15.345,
+"end": 17.167,
+"words": [
+{
+"w": "el",
+"t": 15.345,
+"e": 15.44,
+"hl": false,
+"brk": false
+},
+{
+"w": "Gobierno",
+"t": 15.476,
+"e": 15.833,
+"hl": false,
+"brk": false
+},
+{
+"w": "firmó",
+"t": 15.857,
+"e": 16.155,
+"hl": false,
+"brk": false
+},
+{
+"w": "con",
+"t": 16.214,
+"e": 16.381,
+"hl": false,
+"brk": false
+},
+{
+"w": "Fuerza",
+"t": 16.393,
+"e": 16.679,
+"hl": true,
+"brk": false
+},
+{
+"w": "del",
+"t": 16.702,
+"e": 16.821,
+"hl": false,
+"brk": false
+},
+{
+"w": "Norte",
+"t": 16.833,
+"e": 17.143,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 17.167,
+"end": 18.838,
+"words": [
+{
+"w": "y",
+"t": 17.167,
+"e": 17.179,
+"hl": false,
+"brk": false
+},
+{
+"w": "Camioneros",
+"t": 17.25,
+"e": 17.702,
+"hl": true,
+"brk": false
+},
+{
+"w": "Centro",
+"t": 17.702,
+"e": 17.988,
+"hl": true,
+"brk": false
+},
+{
+"w": "Sur.",
+"t": 18.012,
+"e": 18.238,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 19.083,
+"end": 21.016,
+"words": [
+{
+"w": "Uno:",
+"t": 19.083,
+"e": 19.357,
+"hl": false,
+"brk": true
+},
+{
+"w": "revertir",
+"t": 19.56,
+"e": 19.989,
+"hl": true,
+"brk": false
+},
+{
+"w": "el",
+"t": 19.988,
+"e": 20.083,
+"hl": false,
+"brk": false
+},
+{
+"w": "alza.",
+"t": 20.083,
+"e": 20.416,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 21.274,
+"end": 22.738,
+"words": [
+{
+"w": "Dos:",
+"t": 21.274,
+"e": 21.619,
+"hl": false,
+"brk": true
+},
+{
+"w": "100",
+"t": 21.81,
+"e": 22.09,
+"hl": true,
+"brk": false
+},
+{
+"w": "pesos",
+"t": 22.089,
+"e": 22.369,
+"hl": false,
+"brk": false
+},
+{
+"w": "menos",
+"t": 22.405,
+"e": 22.655,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 22.738,
+"end": 24.231,
+"words": [
+{
+"w": "por",
+"t": 22.738,
+"e": 22.845,
+"hl": false,
+"brk": false
+},
+{
+"w": "litro",
+"t": 22.869,
+"e": 23.119,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 23.155,
+"e": 23.226,
+"hl": false,
+"brk": false
+},
+{
+"w": "diésel.",
+"t": 23.262,
+"e": 23.631,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 24.464,
+"end": 26.202,
+"words": [
+{
+"w": "Tres:",
+"t": 24.464,
+"e": 24.797,
+"hl": true,
+"brk": true
+},
+{
+"w": "un",
+"t": 25.0,
+"e": 25.155,
+"hl": false,
+"brk": false
+},
+{
+"w": "techo",
+"t": 25.202,
+"e": 25.416,
+"hl": true,
+"brk": false
+},
+{
+"w": "a",
+"t": 25.417,
+"e": 25.453,
+"hl": false,
+"brk": false
+},
+{
+"w": "los",
+"t": 25.464,
+"e": 25.583,
+"hl": false,
+"brk": false
+},
+{
+"w": "combustibles",
+"t": 25.619,
+"e": 26.202,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 26.202,
+"end": 27.886,
+"words": [
+{
+"w": "hasta",
+"t": 26.202,
+"e": 26.381,
+"hl": false,
+"brk": false
+},
+{
+"w": "2027.",
+"t": 26.405,
+"e": 27.286,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 28.143,
+"end": 29.357,
+"words": [
+{
+"w": "Cuatro:",
+"t": 28.143,
+"e": 28.5,
+"hl": true,
+"brk": true
+},
+{
+"w": "más",
+"t": 28.69,
+"e": 28.857,
+"hl": false,
+"brk": false
+},
+{
+"w": "devolución",
+"t": 28.893,
+"e": 29.322,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 29.357,
+"end": 31.016,
+"words": [
+{
+"w": "del",
+"t": 29.357,
+"e": 29.44,
+"hl": false,
+"brk": false
+},
+{
+"w": "impuesto",
+"t": 29.452,
+"e": 29.821,
+"hl": false,
+"brk": false
+},
+{
+"w": "específico.",
+"t": 29.821,
+"e": 30.416,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 31.274,
+"end": 32.44,
+"words": [
+{
+"w": "El",
+"t": 31.274,
+"e": 31.405,
+"hl": false,
+"brk": false
+},
+{
+"w": "Congreso",
+"t": 31.452,
+"e": 31.845,
+"hl": false,
+"brk": false
+},
+{
+"w": "aprobó",
+"t": 31.845,
+"e": 32.119,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 32.143,
+"e": 32.238,
+"hl": false,
+"brk": false
+},
+{
+"w": "ley",
+"t": 32.25,
+"e": 32.44,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 32.44,
+"end": 33.838,
+"words": [
+{
+"w": "en",
+"t": 32.44,
+"e": 32.583,
+"hl": false,
+"brk": false
+},
+{
+"w": "cuatro",
+"t": 32.595,
+"e": 32.845,
+"hl": true,
+"brk": false
+},
+{
+"w": "días.",
+"t": 32.881,
+"e": 33.238,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 34.119,
+"end": 35.738,
+"words": [
+{
+"w": "Costo",
+"t": 34.119,
+"e": 34.381,
+"hl": false,
+"brk": false
+},
+{
+"w": "fiscal:",
+"t": 34.405,
+"e": 34.857,
+"hl": false,
+"brk": true
+},
+{
+"w": "unos",
+"t": 35.048,
+"e": 35.393,
+"hl": false,
+"brk": false
+},
+{
+"w": "500",
+"t": 35.393,
+"e": 35.738,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 35.738,
+"end": 37.266,
+"words": [
+{
+"w": "millones",
+"t": 35.738,
+"e": 36.083,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 36.119,
+"e": 36.179,
+"hl": false,
+"brk": false
+},
+{
+"w": "dólares.",
+"t": 36.214,
+"e": 36.666,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 37.536,
+"end": 39.243,
+"words": [
+{
+"w": "Y",
+"t": 37.536,
+"e": 37.643,
+"hl": false,
+"brk": false
+},
+{
+"w": "no",
+"t": 37.667,
+"e": 37.786,
+"hl": false,
+"brk": false
+},
+{
+"w": "es",
+"t": 37.821,
+"e": 37.916,
+"hl": false,
+"brk": false
+},
+{
+"w": "la",
+"t": 37.94,
+"e": 38.0,
+"hl": false,
+"brk": false
+},
+{
+"w": "primera",
+"t": 38.06,
+"e": 38.334,
+"hl": true,
+"brk": false
+},
+{
+"w": "vez.",
+"t": 38.357,
+"e": 38.643,
+"hl": false,
+"brk": true
+}
+]
+},
+{
+"start": 39.536,
+"end": 42.083,
+"words": [
+{
+"w": "En",
+"t": 39.536,
+"e": 39.679,
+"hl": false,
+"brk": false
+},
+{
+"w": "1972,",
+"t": 39.714,
+"e": 40.976,
+"hl": true,
+"brk": true
+},
+{
+"w": "contra",
+"t": 41.202,
+"e": 41.452,
+"hl": false,
+"brk": false
+},
+{
+"w": "Allende,",
+"t": 41.452,
+"e": 41.845,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 42.083,
+"end": 43.731,
+"words": [
+{
+"w": "pararon",
+"t": 42.083,
+"e": 42.452,
+"hl": false,
+"brk": false
+},
+{
+"w": "casi",
+"t": 42.476,
+"e": 42.702,
+"hl": false,
+"brk": false
+},
+{
+"w": "un",
+"t": 42.726,
+"e": 42.809,
+"hl": false,
+"brk": false
+},
+{
+"w": "mes.",
+"t": 42.857,
+"e": 43.131,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 44.012,
+"end": 46.897,
+"words": [
+{
+"w": "En",
+"t": 44.012,
+"e": 44.155,
+"hl": false,
+"brk": false
+},
+{
+"w": "1973,",
+"t": 44.202,
+"e": 45.488,
+"hl": true,
+"brk": true
+},
+{
+"w": "hasta",
+"t": 45.667,
+"e": 45.869,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 45.869,
+"e": 45.94,
+"hl": false,
+"brk": false
+},
+{
+"w": "golpe.",
+"t": 45.964,
+"e": 46.297,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 47.155,
+"end": 48.988,
+"words": [
+{
+"w": "En",
+"t": 47.155,
+"e": 47.298,
+"hl": false,
+"brk": false
+},
+{
+"w": "2020,",
+"t": 47.345,
+"e": 48.0,
+"hl": true,
+"brk": true
+},
+{
+"w": "con",
+"t": 48.25,
+"e": 48.417,
+"hl": false,
+"brk": false
+},
+{
+"w": "Piñera,",
+"t": 48.429,
+"e": 48.786,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 48.988,
+"end": 50.131,
+"words": [
+{
+"w": "lograron",
+"t": 48.988,
+"e": 49.393,
+"hl": false,
+"brk": false
+},
+{
+"w": "urgencia",
+"t": 49.417,
+"e": 49.846,
+"hl": false,
+"brk": false
+},
+{
+"w": "para",
+"t": 49.917,
+"e": 50.06,
+"hl": false,
+"brk": false
+}
+]
+},
+{
+"start": 50.131,
+"end": 51.934,
+"words": [
+{
+"w": "trece",
+"t": 50.131,
+"e": 50.381,
+"hl": true,
+"brk": false
+},
+{
+"w": "leyes",
+"t": 50.405,
+"e": 50.691,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 50.726,
+"e": 50.786,
+"hl": false,
+"brk": false
+},
+{
+"w": "seguridad.",
+"t": 50.81,
+"e": 51.334,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 52.202,
+"end": 54.071,
+"words": [
+{
+"w": "En",
+"t": 52.202,
+"e": 52.345,
+"hl": false,
+"brk": false
+},
+{
+"w": "2022,",
+"t": 52.393,
+"e": 53.167,
+"hl": true,
+"brk": true
+},
+{
+"w": "con",
+"t": 53.405,
+"e": 53.512,
+"hl": false,
+"brk": false
+},
+{
+"w": "Boric,",
+"t": 53.56,
+"e": 53.822,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 54.071,
+"end": 55.405,
+"words": [
+{
+"w": "diésel",
+"t": 54.071,
+"e": 54.297,
+"hl": true,
+"brk": false
+},
+{
+"w": "congelado",
+"t": 54.345,
+"e": 54.809,
+"hl": true,
+"brk": false
+},
+{
+"w": "y",
+"t": 54.845,
+"e": 54.881,
+"hl": false,
+"brk": false
+},
+{
+"w": "1.500",
+"t": 54.917,
+"e": 55.405,
+"hl": true,
+"brk": false
+}
+]
+},
+{
+"start": 55.405,
+"end": 57.577,
+"words": [
+{
+"w": "millones",
+"t": 55.405,
+"e": 55.893,
+"hl": false,
+"brk": false
+},
+{
+"w": "de",
+"t": 55.929,
+"e": 55.989,
+"hl": false,
+"brk": false
+},
+{
+"w": "dólares",
+"t": 56.024,
+"e": 56.393,
+"hl": false,
+"brk": false
+},
+{
+"w": "para",
+"t": 56.452,
+"e": 56.559,
+"hl": false,
+"brk": false
+},
+{
+"w": "el",
+"t": 56.607,
+"e": 56.655,
+"hl": false,
+"brk": false
+},
+{
+"w": "Mepco.",
+"t": 56.679,
+"e": 56.977,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 57.833,
+"end": 59.0,
+"words": [
+{
+"w": "Diésel",
+"t": 57.833,
+"e": 58.226,
+"hl": true,
+"brk": false
+},
+{
+"w": "y",
+"t": 58.226,
+"e": 58.274,
+"hl": false,
+"brk": false
+},
+{
+"w": "seguridad:",
+"t": 58.298,
+"e": 58.786,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 59.0,
+"end": 60.981,
+"words": [
+{
+"w": "las",
+"t": 59.0,
+"e": 59.131,
+"hl": false,
+"brk": false
+},
+{
+"w": "demandas",
+"t": 59.167,
+"e": 59.524,
+"hl": false,
+"brk": false
+},
+{
+"w": "que",
+"t": 59.583,
+"e": 59.654,
+"hl": false,
+"brk": false
+},
+{
+"w": "más",
+"t": 59.679,
+"e": 59.822,
+"hl": false,
+"brk": false
+},
+{
+"w": "se",
+"t": 59.821,
+"e": 59.928,
+"hl": false,
+"brk": false
+},
+{
+"w": "repiten.",
+"t": 59.964,
+"e": 60.381,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 61.238,
+"end": 62.803,
+"words": [
+{
+"w": "¿Qué",
+"t": 61.238,
+"e": 61.333,
+"hl": false,
+"brk": false
+},
+{
+"w": "opinas",
+"t": 61.345,
+"e": 61.678,
+"hl": false,
+"brk": false
+},
+{
+"w": "del",
+"t": 61.714,
+"e": 61.797,
+"hl": false,
+"brk": false
+},
+{
+"w": "acuerdo?",
+"t": 61.798,
+"e": 62.203,
+"hl": true,
+"brk": true
+}
+]
+},
+{
+"start": 63.071,
+"end": 64.826,
+"words": [
+{
+"w": "Te",
+"t": 63.071,
+"e": 63.166,
+"hl": false,
+"brk": false
+},
+{
+"w": "leo",
+"t": 63.19,
+"e": 63.369,
+"hl": false,
+"brk": false
+},
+{
+"w": "en",
+"t": 63.381,
+"e": 63.441,
+"hl": false,
+"brk": false
+},
+{
+"w": "los",
+"t": 63.464,
+"e": 63.559,
+"hl": false,
+"brk": false
+},
+{
+"w": "comentarios.",
+"t": 63.607,
+"e": 64.226,
+"hl": true,
+"brk": true
+}
+]
+}
+]
