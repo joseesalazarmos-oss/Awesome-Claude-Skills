@@ -254,8 +254,27 @@ EPISODIOS = {
         ('l13', '¿A quién fusilaron: al hombre que cometió el crimen... o al hombre en que se había convertido?', 0.7, '-2%', '-5Hz'),
         ('l14', 'Tú, ¿qué piensas? Comenta.', 1.6, '+0%', '-4Hz'),
     ],
+    'hc03': [
+        ('l01', 'En mil novecientos sesenta, Chile sufrió el terremoto más poderoso jamás registrado.', 0.51, '+0%', '-5Hz'),
+        ('l02', 'Pero la verdadera bomba de tiempo... comenzó después.', 0.86, '-3%', '-6Hz'),
+        ('l03', 'Veintidós de mayo. Un sismo de magnitud nueve coma cinco sacude Valdivia durante minutos interminables.', 0.51, '+3%', '-5Hz'),
+        ('l04', 'La tierra se hunde, los ríos cambian de curso, y un tsunami cruza el Pacífico hasta Hawái y Japón.', 0.66, '+3%', '-5Hz'),
+        ('l05', 'Pero en la cordillera, tres enormes derrumbes taparon el río San Pedro, el único desagüe del lago Riñihue.', 0.51, '+3%', '-5Hz'),
+        ('l06', 'Se formó un dique de tierra y barro de unos veinticuatro metros de alto.', 0.56, '+2%', '-5Hz'),
+        ('l07', 'Y el lago empezó a subir... día tras día.', 0.76, '-2%', '-6Hz'),
+        ('l08', 'Si el tapón cedía de golpe, millones de metros cúbicos de agua borrarían del mapa a Valdivia y a los pueblos del valle.', 0.56, '+3%', '-5Hz'),
+        ('l09', 'El ingeniero Raúl Sáez tomó el mando.', 0.51, '+2%', '-5Hz'),
+        ('l10', 'Cientos de trabajadores, soldados y operadores de maquinaria trabajaron día y noche, bajo lluvia torrencial y réplicas constantes.', 0.51, '+3%', '-5Hz'),
+        ('l11', 'Cavaron canales de alivio a pala y con tractores, para rebajar el tapón metro a metro.', 0.51, '+3%', '-5Hz'),
+        ('l12', 'Y cerraron los desagües de otros lagos, como Panguipulli y Calafquén, para ganar tiempo.', 0.66, '+3%', '-5Hz'),
+        ('l13', 'Fueron dos meses contra el reloj.', 0.76, '+0%', '-5Hz'),
+        ('l14', 'El veinticuatro de julio, el agua por fin rompió por los canales... de forma controlada.', 0.66, '+0%', '-5Hz'),
+        ('l15', 'El lago bajó, y Valdivia se salvó.', 0.76, '-2%', '-4Hz'),
+        ('l16', 'Hoy, el Riñihuazo es recordado como una de las mayores hazañas de la ingeniería chilena.', 0.76, '+0%', '-4Hz'),
+        ('l17', '¿Conocías esta historia? Comenta.', 1.6, '+0%', '-4Hz'),
+    ],
 }
-VOCES = {'cc01': 'es-CL-LorenzoNeural', 'hc01': 'es-CL-LorenzoNeural', 'hc02': 'es-CL-LorenzoNeural'}
+VOCES = {'cc01': 'es-CL-LorenzoNeural', 'hc01': 'es-CL-LorenzoNeural', 'hc02': 'es-CL-LorenzoNeural', 'hc03': 'es-CL-LorenzoNeural'}
 INICIO = 0.5  # segundos de aire antes de la primera frase
 
 
