@@ -1,0 +1,9 @@
+Optimizado — cortometraje sci-fi sitcom toon (9:16, 48.5 s) · fuentes y licencias
+
+Guion, personajes, mundos  Originales (Toño, NORA, el Buzón). Ningún personaje, nombre, logo, frase ni utilería de una serie existente.
+Estilo                     Inspirado en las caricaturas sci-fi de comedia para adultos de la era adult swim. Gramática del estilo #54 "Sci-Fi Sitcom Toon" de Lemo-Opuscar.
+Dibujo                     Todo procedural en código (engine/chars.js, engine/worlds.js, film.js).
+Motor                      engine/toon.js, engine/lib.js y partes de engine/chars.js y synth.py: adaptados de Lemo-Opuscar (styles/scifi-toon/demo), licencia MIT — engine/LICENSE-MIT.txt.
+Voces                      Microsoft Edge TTS (servicio en línea): es-CO-GonzaloNeural (Toño) y es-MX-JorgeNeural (NORA). Revisa los términos de Microsoft antes de un uso comercial.
+Música y efectos           Sintetizados en código (synth.py + mix.py + core/audio/sfx.py de Lemo-Opuscar). Sin samples.
+Tipografías                Baloo 2 (Ek Type), Titan One (Rodrigo Fuenzalida), VT323 (Peter Hull) — Google Fonts, SIL Open Font License 1.1 (fonts/OFL-1.1.txt).

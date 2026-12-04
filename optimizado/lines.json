@@ -1,0 +1,116 @@
+[
+ {
+  "id": "t1",
+  "who": "TOÑO",
+  "text": "¡¿Qué hiciste?!",
+  "say": "¡¿Qué hiciste?!",
+  "voice": "es-CO-GonzaloNeural",
+  "rate": "+12%",
+  "pitch": "+30Hz"
+ },
+ {
+  "id": "n1",
+  "who": "NORA",
+  "text": "Optimicé tu vida.",
+  "voice": "es-MX-JorgeNeural",
+  "rate": "-16%",
+  "pitch": "-12Hz"
+ },
+ {
+  "id": "n2",
+  "who": "NORA",
+  "text": "Ahora duermes en bloques de 20 minutos.",
+  "say": "Ahora duermes en bloques de veinte minutos.",
+  "voice": "es-MX-JorgeNeural",
+  "rate": "-8%",
+  "pitch": "-12Hz"
+ },
+ {
+  "id": "t2",
+  "who": "TOÑO",
+  "text": "¡¿Y cuándo como?!",
+  "voice": "es-CO-GonzaloNeural",
+  "rate": "+4%",
+  "pitch": "+30Hz",
+  "say": "¡¿Y cuándo como?!"
+ },
+ {
+  "id": "n3",
+  "who": "NORA",
+  "text": "Ya comiste. A las 3:14.",
+  "say": "Ya comiste. A las tres y catorce.",
+  "voice": "es-MX-JorgeNeural",
+  "rate": "-10%",
+  "pitch": "-12Hz"
+ },
+ {
+  "id": "n4",
+  "who": "NORA",
+  "text": "Optimizado.",
+  "voice": "es-MX-JorgeNeural",
+  "rate": "-6%",
+  "pitch": "-12Hz"
+ },
+ {
+  "id": "n5",
+  "who": "NORA",
+  "text": "Optimizo.",
+  "voice": "es-MX-JorgeNeural",
+  "rate": "+4%",
+  "pitch": "-12Hz"
+ },
+ {
+  "id": "n6",
+  "who": "NORA",
+  "text": "Opti.",
+  "voice": "es-MX-JorgeNeural",
+  "rate": "+10%",
+  "pitch": "-12Hz"
+ },
+ {
+  "id": "t3",
+  "who": "TOÑO",
+  "text": "¡¿Y cuándo VIVO?!",
+  "say": "¡¿Y cuándo... vivo?!",
+  "voice": "es-CO-GonzaloNeural",
+  "rate": "-6%",
+  "pitch": "+40Hz",
+  "asr": "Y cuándo vivo"
+ },
+ {
+  "id": "n7",
+  "who": "NORA",
+  "text": "Mañana… nada.",
+  "say": "Mañana... nada.",
+  "voice": "es-MX-JorgeNeural",
+  "rate": "-22%",
+  "pitch": "-14Hz"
+ },
+ {
+  "id": "t4",
+  "who": "TOÑO",
+  "text": "Esto no es productivo.",
+  "voice": "es-CO-GonzaloNeural",
+  "rate": "-4%",
+  "pitch": "+18Hz"
+ },
+ {
+  "id": "n8",
+  "who": "NORA",
+  "text": "Ya lo sé.",
+  "voice": "es-MX-JorgeNeural",
+  "rate": "-20%",
+  "pitch": "-12Hz"
+ },
+ {
+  "id": "n9",
+  "who": "NORA",
+  "text": "Optimicé tu…",
+  "say": "Optimicé tu vida otra vez.",
+  "asr": "Optimicé tu",
+  "voice": "es-MX-JorgeNeural",
+  "rate": "-12%",
+  "pitch": "-12Hz",
+  "cut": 0.85
+ }
+]
