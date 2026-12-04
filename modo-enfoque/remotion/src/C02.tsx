@@ -15,8 +15,8 @@ const MIND = '#1a1426';
 const SENT = '#3FE6C8';
 
 /* ---------- piezas ---------- */
-type Msg = { lines: string[]; mine: boolean; k: number; seen?: number };
-const ChatBubble: React.FC<{ m: Msg; y: number }> = ({ m, y }) => {
+export type Msg = { lines: string[]; mine: boolean; k: number; seen?: number };
+export const ChatBubble: React.FC<{ m: Msg; y: number }> = ({ m, y }) => {
   if (m.k <= 0) return null;
   const fs = 54, w = Math.min(420, Math.max(...m.lines.map((l) => l.length)) * fs * 0.62 + 60), h = m.lines.length * 62 + 40;
   const x = m.mine ? 420 - w : 20;
@@ -40,7 +40,7 @@ const ChatBubble: React.FC<{ m: Msg; y: number }> = ({ m, y }) => {
 };
 
 /** celular grande con chat; la pantalla mide 440×760 */
-const PhoneBig: React.FC<{ x: number; y: number; s?: number; shake?: number; msgs: Msg[]; typing?: boolean }> = ({ x, y, s = 1, shake = 0, msgs, typing }) => {
+export const PhoneBig: React.FC<{ x: number; y: number; s?: number; shake?: number; msgs: Msg[]; typing?: boolean }> = ({ x, y, s = 1, shake = 0, msgs, typing }) => {
   const { t } = useT();
   let yy = 150;
   return (
@@ -63,7 +63,7 @@ const PhoneBig: React.FC<{ x: number; y: number; s?: number; shake?: number; msg
   );
 };
 
-const Thought: React.FC<{ x: number; y: number; k: number; children: React.ReactNode; rx?: number; ry?: number; dx?: number }> = ({ x, y, k, children, rx = 90, ry = 66, dx = 0 }) =>
+export const Thought: React.FC<{ x: number; y: number; k: number; children: React.ReactNode; rx?: number; ry?: number; dx?: number }> = ({ x, y, k, children, rx = 90, ry = 66, dx = 0 }) =>
   k <= 0 ? null : (
     <g transform={`translate(${x} ${y}) scale(${k})`}>
       <circle cx={dx * 0.35} cy={ry + 40} r={16} fill="#fff" stroke={C.ink} strokeWidth={5} />
@@ -72,7 +72,7 @@ const Thought: React.FC<{ x: number; y: number; k: number; children: React.React
       {children}
     </g>
   );
-const TT: React.FC<{ s?: number; col?: string; children: string; y?: number }> = ({ s = 46, col = C.ink, children, y = 0 }) => (
+export const TT: React.FC<{ s?: number; col?: string; children: string; y?: number }> = ({ s = 46, col = C.ink, children, y = 0 }) => (
   <text x={0} y={y} textAnchor="middle" fontFamily={FONT} fontSize={s} fill={col} style={{ dominantBaseline: 'middle' }}>{children}</text>
 );
 

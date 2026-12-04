@@ -104,7 +104,7 @@ const Tower: React.FC<{ n: number; t: number; x?: number; base?: number; wob?: n
   );
 };
 
-const Stopwatch: React.FC<{ x: number; y: number; k: number; prog: number; label: string; col?: string; s?: number }> = ({ x, y, k, prog, label, col = C.turq, s = 1 }) =>
+export const Stopwatch: React.FC<{ x: number; y: number; k: number; prog: number; label: string; col?: string; s?: number }> = ({ x, y, k, prog, label, col = C.turq, s = 1 }) =>
   k <= 0 ? null : (
     <g transform={`translate(${x} ${y}) scale(${k * s})`}>
       <rect x={-22} y={-150} width={44} height={36} rx={8} fill="#2a2f40" stroke={C.ink} strokeWidth={7} />

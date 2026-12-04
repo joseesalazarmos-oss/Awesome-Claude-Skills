@@ -9,12 +9,12 @@ import { Check2, Cta, Escucha, Line, SP, Shell, Spot, Title, popLite, shortDurat
 /* Corto 3 · «Sí a todo» (aprender a decir que no) */
 const LINES = timeline.lines as Line[];
 export const C03_DURATION = shortDuration(timeline);
-const ACC = '#FF9F43';
-const BG = '#1b1f30';
-const GREEN = '#59D27A';
+export const ACC = '#FF9F43';
+export const BG = '#1b1f30';
+export const GREEN = '#59D27A';
 
 /* ---------- piezas ---------- */
-const Box: React.FC<{ x: number; y: number; w?: number; h?: number; label?: string; rot?: number }> = ({ x, y, w = 160, h = 110, label = 'FAVOR', rot = 0 }) => (
+export const Box: React.FC<{ x: number; y: number; w?: number; h?: number; label?: string; rot?: number }> = ({ x, y, w = 160, h = 110, label = 'FAVOR', rot = 0 }) => (
   <g transform={`translate(${x} ${y}) rotate(${rot})`}>
     <rect x={-w / 2} y={-h} width={w} height={h} rx={8} fill="#c8915a" stroke={C.ink} strokeWidth={7} />
     <path d={`M ${-w / 2} ${-h + 26} H ${w / 2}`} stroke={C.ink} strokeWidth={5} opacity={0.5} />
@@ -22,7 +22,7 @@ const Box: React.FC<{ x: number; y: number; w?: number; h?: number; label?: stri
   </g>
 );
 
-const Stamp: React.FC<{ x: number; y: number; k: number; txt: string; col: string; s?: number; rot?: number }> = ({ x, y, k, txt, col, s = 1, rot = -12 }) =>
+export const Stamp: React.FC<{ x: number; y: number; k: number; txt: string; col: string; s?: number; rot?: number }> = ({ x, y, k, txt, col, s = 1, rot = -12 }) =>
   k <= 0 ? null : (
     <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s * (1 + Math.max(0, 1 - k) * 1.5)})`} opacity={Math.min(1, k * 1.5)}>
       <rect x={-Math.max(110, txt.length * 30 + 30)} y={-62} width={2 * Math.max(110, txt.length * 30 + 30)} height={124} rx={16} fill="none" stroke={col} strokeWidth={12} />
@@ -31,9 +31,9 @@ const Stamp: React.FC<{ x: number; y: number; k: number; txt: string; col: strin
   );
 
 /** agenda del día: columna x 540..1010, filas desde y 520 */
-const ROW = 78, AX = 540, AW = 470, AY = 500;
+export const ROW = 78, AX = 540, AW = 470, AY = 500;
 const HOURS = ['8:00', '10:00', '12:00', '14:00', '16:00', '18:00', '20:00', '22:00'];
-const Agenda: React.FC<{ blocks: { r0: number; r1: number; label: string; col: string; k: number }[]; mine?: { r0: number; r1: number; k: number; glow?: number } }> = ({ blocks, mine }) => (
+export const Agenda: React.FC<{ blocks: { r0: number; r1: number; label: string; col: string; k: number }[]; mine?: { r0: number; r1: number; k: number; glow?: number } }> = ({ blocks, mine }) => (
   <g>
     <rect x={AX - 20} y={AY - 90} width={AW + 40} height={ROW * 8 + 110} rx={24} fill={C.paper} stroke={C.ink} strokeWidth={10} />
     <rect x={AX - 20} y={AY - 90} width={AW + 40} height={80} rx={22} fill={ACC} stroke={C.ink} strokeWidth={10} />
@@ -59,11 +59,11 @@ const Agenda: React.FC<{ blocks: { r0: number; r1: number; label: string; col: s
     ))}
   </g>
 );
-const B_JEFE = { r0: 0, r1: 3, label: 'JEFE', col: '#6b7aa8' };
-const B_AMIGO = { r0: 3, r1: 5, label: 'AMIGO', col: '#b0698f' };
-const B_GRUPO = { r0: 5, r1: 8, label: 'GRUPO', col: '#7c6bb0' };
+export const B_JEFE = { r0: 0, r1: 3, label: 'JEFE', col: '#6b7aa8' };
+export const B_AMIGO = { r0: 3, r1: 5, label: 'AMIGO', col: '#b0698f' };
+export const B_GRUPO = { r0: 5, r1: 8, label: 'GRUPO', col: '#7c6bb0' };
 
-const Book: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
+export const Book: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <path d="M 0 -50 Q -60 -70 -110 -50 V 50 Q -60 30 0 50 Z" fill="#fff" stroke={C.ink} strokeWidth={7} strokeLinejoin="round" />
     <path d="M 0 -50 Q 60 -70 110 -50 V 50 Q 60 30 0 50 Z" fill="#fff" stroke={C.ink} strokeWidth={7} strokeLinejoin="round" />

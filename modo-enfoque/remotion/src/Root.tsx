@@ -1,5 +1,8 @@
 import React from 'react';
 import { Composition } from 'remotion';
+import { C01_3D, C01_3D_DURATION } from './C01_3D';
+import { C02_3D, C02_3D_DURATION } from './C02_3D';
+import { C03_3D, C03_3D_DURATION } from './C03_3D';
 import { Ep1, EP1_DURATION } from './Ep1';
 import { Ep2, EP2_DURATION } from './Ep2';
 import { Ep3, EP3_DURATION } from './Ep3';
@@ -22,6 +25,9 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="Ep6" component={Ep6} durationInFrames={EP6_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="Ep7" component={Ep7} durationInFrames={EP7_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="Ep8" component={Ep8} durationInFrames={EP8_DURATION} fps={30} width={1080} height={1920} />
+      <Composition id="C01-3D" component={C01_3D} durationInFrames={C01_3D_DURATION} fps={30} width={1080} height={1920} />
+      <Composition id="C02-3D" component={C02_3D} durationInFrames={C02_3D_DURATION} fps={30} width={1080} height={1920} />
+      <Composition id="C03-3D" component={C03_3D} durationInFrames={C03_3D_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="C01" component={C01} durationInFrames={C01_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="C02" component={C02} durationInFrames={C02_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="C03" component={C03} durationInFrames={C03_DURATION} fps={30} width={1080} height={1920} />
