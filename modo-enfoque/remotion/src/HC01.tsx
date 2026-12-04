@@ -14,12 +14,12 @@ const BLOOD = '#B3261E';
 const NIGHT = '#0d0f18';
 const STEEL = '#A8B0BA';
 type P = [number, number];
-const rnd = (i: number) => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+export const rnd = (i: number) => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
 
 /* ================= personajes ================= */
-type Face = 'determined' | 'angry' | 'shock' | 'pain' | 'neutral' | 'proud';
-type Outfit = 'mapuche' | 'soldado' | 'gobernador';
-type Hands = 'hand' | 'wrap' | 'blade';
+export type Face = 'determined' | 'angry' | 'shock' | 'pain' | 'neutral' | 'proud' | 'sad' | 'tear';
+export type Outfit = 'mapuche' | 'soldado' | 'gobernador' | 'campesino' | 'cura';
+export type Hands = 'hand' | 'wrap' | 'blade';
 
 const Head: React.FC<{ o: Outfit; skin: string; face: Face; look?: number; v?: number }> = ({ o, skin, face, look = 0, v = 0 }) => {
   const hair = o === 'mapuche' ? '#16110e' : ['#3a2617', '#1e1510', '#5a3b22'][v % 3];
@@ -36,7 +36,10 @@ const Head: React.FC<{ o: Outfit; skin: string; face: Face; look?: number; v?: n
           {[-44, -14, 16, 46].map((x) => <rect key={x} x={x - 5} y={-40 + Math.abs(x) * 0.12} width={10} height={10} fill={GOLD} transform={`rotate(45 ${x} ${-35 + Math.abs(x) * 0.12})`} />)}
         </g>
       )}
-      {o !== 'mapuche' && (
+      {(o === 'campesino' || o === 'cura') && (
+        <path d="M -78 -10 Q -84 -92 0 -94 Q 84 -92 78 -10 Q 60 -52 0 -54 Q -60 -52 -78 -10 Z" fill={hair} stroke={C.ink} strokeWidth={7} strokeLinejoin="round" />
+      )}
+      {(o === 'soldado' || o === 'gobernador') && (
         <path d="M -66 30 Q -70 96 0 104 Q 70 96 66 30 Q 40 60 0 56 Q -40 60 -66 30 Z" fill={hair} stroke={C.ink} strokeWidth={6} strokeLinejoin="round" />
       )}
       {o === 'gobernador' && <path d="M -20 98 L 0 132 L 20 98 Z" fill={hair} stroke={C.ink} strokeWidth={5} strokeLinejoin="round" />}
@@ -52,6 +55,9 @@ const Head: React.FC<{ o: Outfit; skin: string; face: Face; look?: number; v?: n
         </g>
       )}
       {(face === 'determined' || face === 'angry' || face === 'proud') && <path d={face === 'angry' ? 'M -50 -28 L -10 -12 M 50 -28 L 10 -12' : 'M -48 -22 L -12 -16 M 48 -22 L 12 -16'} stroke={C.ink} strokeWidth={10} strokeLinecap="round" />}
+      {(face === 'sad' || face === 'tear') && <path d="M -44 -14 L -14 -26 M 44 -14 L 14 -26" stroke={C.ink} strokeWidth={7} strokeLinecap="round" />}
+      {(face === 'sad' || face === 'tear') && <path d="M -20 46 Q 0 34 20 46" stroke={C.ink} strokeWidth={7} strokeLinecap="round" fill="none" />}
+      {face === 'tear' && <path d="M 30 18 Q 24 34 30 40 Q 36 34 30 18 Z" fill="#9fd0ff" stroke={C.ink} strokeWidth={4} />}
       {face === 'shock' && <path d="M -46 -30 Q -28 -42 -12 -30 M 46 -30 Q 28 -42 12 -30" stroke={C.ink} strokeWidth={7} fill="none" strokeLinecap="round" />}
       {/* boca */}
       {face === 'angry' && <g><rect x={-28} y={30} width={56} height={22} rx={8} fill="#fff" stroke={C.ink} strokeWidth={6} /><path d="M -26 41 H 26" stroke={C.ink} strokeWidth={4} /></g>}
@@ -68,6 +74,14 @@ const Head: React.FC<{ o: Outfit; skin: string; face: Face; look?: number; v?: n
           <path d="M -50 -60 Q -30 -96 0 -100" stroke="#e9eef3" strokeWidth={8} fill="none" strokeLinecap="round" />
         </g>
       )}
+      {o === 'campesino' && (
+        <g>
+          <ellipse cx={0} cy={-46} rx={150} ry={30} fill="#d8b56a" stroke={C.ink} strokeWidth={8} />
+          <path d="M -70 -50 Q -66 -128 0 -130 Q 66 -128 70 -50 Z" fill="#d8b56a" stroke={C.ink} strokeWidth={8} strokeLinejoin="round" />
+          <path d="M -68 -66 Q 0 -80 68 -66" stroke="#3a2a1a" strokeWidth={12} fill="none" />
+          {[-110, -60, 60, 110].map((x) => <path key={x} d={`M ${x} -54 L ${x * 0.9} -38`} stroke="#a8874a" strokeWidth={4} />)}
+        </g>
+      )}
       {o === 'gobernador' && (
         <g>
           <path d="M -96 -40 Q 0 -60 96 -40 L 70 -60 Q 60 -112 0 -112 Q -60 -112 -70 -60 Z" fill="#1a1a22" stroke={C.ink} strokeWidth={8} strokeLinejoin="round" />
@@ -79,11 +93,11 @@ const Head: React.FC<{ o: Outfit; skin: string; face: Face; look?: number; v?: n
 };
 
 type PPose = { la?: [number, number]; ra?: [number, number]; ll?: [number, number]; rl?: [number, number] };
-const Person: React.FC<{
+export const Person: React.FC<{
   x: number; y: number; s?: number; o?: Outfit; v?: number; pose?: PPose; face?: Face; rot?: number; flip?: boolean;
   hands?: Hands; look?: number; hold?: React.ReactNode; front?: React.ReactNode; legs?: boolean; shine?: number; dark?: number;
 }> = ({ x, y, s = 1, o = 'mapuche', v = 0, pose = {}, face = 'neutral', rot = 0, flip, hands = 'hand', look = 0, hold, front, legs = true, shine = 0, dark = 0 }) => {
-  const skin = o === 'mapuche' ? ['#A86B44', '#9A6240', '#B57A50'][v % 3] : ['#E7C3A0', '#DDB591', '#EDCCAA'][v % 3];
+  const skin = o === 'mapuche' ? ['#A86B44', '#9A6240', '#B57A50'][v % 3] : o === 'campesino' ? '#C48C60' : ['#E7C3A0', '#DDB591', '#EDCCAA'][v % 3];
   const la = pose.la ?? [-14, -6], ra = pose.ra ?? [14, 6], ll = pose.ll ?? [-4, 0], rl = pose.rl ?? [4, 0];
   const LS: P = [-72, -168], RS: P = [72, -168];
   const fl = hands === 'hand' ? 76 : 62;
@@ -92,8 +106,8 @@ const Person: React.FC<{
   const LH: P = [-36, -10], RH: P = [36, -10];
   const lk = step(LH, ll[0], 92), lf = step(lk, ll[1], 88);
   const rk = step(RH, rl[0], 92), rf = step(rk, rl[1], 88);
-  const sleeve = o === 'mapuche' ? skin : o === 'soldado' ? '#8e2a2a' : '#22222b';
-  const pants = o === 'mapuche' ? '#4a3424' : o === 'soldado' ? '#6b2222' : '#22222b';
+  const sleeve = o === 'mapuche' ? skin : o === 'soldado' ? '#8e2a2a' : o === 'campesino' ? '#8a7a64' : o === 'cura' ? '#15151a' : '#22222b';
+  const pants = o === 'mapuche' ? '#4a3424' : o === 'soldado' ? '#6b2222' : o === 'campesino' ? '#4a4038' : '#22222b';
   const end = (e: P, h: P, k: number) => {
     if (hands === 'hand') return <circle cx={h[0]} cy={h[1]} r={21} fill={skin} stroke={C.ink} strokeWidth={6} />;
     const dx = h[0] - e[0], dy = h[1] - e[1], L = Math.hypot(dx, dy) || 1, ux = dx / L, uy = dy / L;
@@ -146,6 +160,21 @@ const Person: React.FC<{
           <path d="M -50 -160 Q -60 -100 -44 -50" stroke="#eef2f5" strokeWidth={10} fill="none" strokeLinecap="round" />
         </g>
       )}
+      {o === 'campesino' && (
+        <g>
+          <path d="M -98 -178 Q 0 -200 98 -178 L 118 -20 Q 0 -4 -118 -20 Z" fill="#7a6a56" stroke={C.ink} strokeWidth={8} strokeLinejoin="round" />
+          {[-80, -66].map((y) => <path key={y} d={`M -110 ${y} L 110 ${y}`} stroke="#3e342a" strokeWidth={8} />)}
+          <path d="M -30 -190 Q 0 -170 30 -190" fill="none" stroke={C.ink} strokeWidth={8} />
+        </g>
+      )}
+      {o === 'cura' && (
+        <g>
+          <path d="M -82 -178 Q 0 -196 82 -178 Q 96 -60 104 90 Q 0 104 -104 90 Q -96 -60 -82 -178 Z" fill="#15151a" stroke={C.ink} strokeWidth={8} strokeLinejoin="round" />
+          <rect x={-16} y={-190} width={32} height={16} rx={4} fill="#fff" stroke={C.ink} strokeWidth={4} />
+          <path d="M 0 -160 V 80" stroke="#2c2c36" strokeWidth={5} />
+          {[-140, -110, -80, -50, -20].map((y) => <circle key={y} cx={10} cy={y} r={4} fill="#444" />)}
+        </g>
+      )}
       {o === 'gobernador' && (
         <g>
           <path d="M -80 -176 Q 0 -196 80 -176 Q 90 -100 76 -30 Q 0 -16 -76 -30 Q -90 -100 -80 -176 Z" fill="#c9a23a" stroke={C.ink} strokeWidth={8} strokeLinejoin="round" />
@@ -166,7 +195,7 @@ const Person: React.FC<{
 };
 
 /* ================= decorados ================= */
-const Araucaria: React.FC<{ x: number; y: number; s?: number; col?: string }> = ({ x, y, s = 1, col = '#14231c' }) => (
+export const Araucaria: React.FC<{ x: number; y: number; s?: number; col?: string }> = ({ x, y, s = 1, col = '#14231c' }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`} fill={col} stroke={C.ink} strokeWidth={5}>
     <rect x={-10} y={-420} width={20} height={420} />
     {[0, 1, 2, 3].map((i) => {
@@ -176,7 +205,7 @@ const Araucaria: React.FC<{ x: number; y: number; s?: number; col?: string }> = 
   </g>
 );
 
-const Land: React.FC<{ sky: [string, string]; ground?: string; volcano?: boolean; t: number; smoke?: boolean; trees?: boolean; horizon?: number }> = ({ sky, ground = '#1f2a1e', volcano = true, t, smoke, trees = true, horizon = 1240 }) => (
+export const Land: React.FC<{ sky: [string, string]; ground?: string; volcano?: boolean; t: number; smoke?: boolean; trees?: boolean; horizon?: number }> = ({ sky, ground = '#1f2a1e', volcano = true, t, smoke, trees = true, horizon = 1240 }) => (
   <g>
     <defs>
       <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={sky[0]} /><stop offset="1" stopColor={sky[1]} /></linearGradient>
@@ -203,7 +232,7 @@ const Land: React.FC<{ sky: [string, string]; ground?: string; volcano?: boolean
   </g>
 );
 
-const Fire: React.FC<{ x: number; y: number; s?: number; t: number }> = ({ x, y, s = 1, t }) => {
+export const Fire: React.FC<{ x: number; y: number; s?: number; t: number }> = ({ x, y, s = 1, t }) => {
   const f = (k: number) => Math.sin(t * 13 + k) * 12;
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
@@ -215,7 +244,7 @@ const Fire: React.FC<{ x: number; y: number; s?: number; t: number }> = ({ x, y,
   );
 };
 
-const Embers: React.FC<{ t: number; n?: number; col?: string; y0?: number }> = ({ t, n = 30, col = '#ffb347', y0 = 1500 }) => (
+export const Embers: React.FC<{ t: number; n?: number; col?: string; y0?: number }> = ({ t, n = 30, col = '#ffb347', y0 = 1500 }) => (
   <g>
     {Array.from({ length: n }).map((_, i) => {
       const ph = (t * (0.25 + rnd(i) * 0.3) + rnd(i + 5)) % 1;
@@ -224,13 +253,13 @@ const Embers: React.FC<{ t: number; n?: number; col?: string; y0?: number }> = (
   </g>
 );
 
-const Mist: React.FC<{ t: number; y?: number; op?: number }> = ({ t, y = 1150, op = 0.35 }) => (
+export const Mist: React.FC<{ t: number; y?: number; op?: number }> = ({ t, y = 1150, op = 0.35 }) => (
   <g opacity={op}>
     {[0, 1, 2].map((i) => <ellipse key={i} cx={((t * 40 * (i + 1) + i * 400) % 1600) - 260} cy={y + i * 60} rx={520} ry={70} fill="#c9d3e0" />)}
   </g>
 );
 
-const Pill: React.FC<{ x: number; y: number; k: number; txt: string; fs?: number; fill?: string; col?: string }> = ({ x, y, k, txt, fs = 50, fill = '#f3ead6', col = C.ink }) => {
+export const Pill: React.FC<{ x: number; y: number; k: number; txt: string; fs?: number; fill?: string; col?: string }> = ({ x, y, k, txt, fs = 50, fill = '#f3ead6', col = C.ink }) => {
   if (k <= 0) return null;
   const w = txt.length * fs * 0.56 + 60;
   return (
@@ -241,10 +270,10 @@ const Pill: React.FC<{ x: number; y: number; k: number; txt: string; fs?: number
   );
 };
 
-const Flash: React.FC<{ t: number; at: number; col?: string; d?: number }> = ({ t, at, col = '#fff', d = 0.35 }) =>
+export const Flash: React.FC<{ t: number; at: number; col?: string; d?: number }> = ({ t, at, col = '#fff', d = 0.35 }) =>
   t < at || t > at + d ? null : <rect width={1080} height={1920} fill={col} opacity={1 - (t - at) / d} />;
 
-const shakeAt = (t: number, at: number, amp = 14) => (t > at && t < at + 0.4 ? Math.sin(t * 90) * amp * (1 - (t - at) / 0.4) : 0);
+export const shakeAt = (t: number, at: number, amp = 14) => (t > at && t < at + 0.4 ? Math.sin(t * 90) * amp * (1 - (t - at) / 0.4) : 0);
 
 /* ================= ESCENAS ================= */
 

@@ -238,8 +238,24 @@ EPISODIOS = {
         ('l13', 'Y hasta hoy, Galvarino es símbolo de la resistencia del pueblo mapuche.', 0.7, '+0%', '-5Hz'),
         ('l14', '¿Qué otra historia de Chile quieres ver? Comenta.', 1.6, '+4%', '-3Hz'),
     ],
+    'hc02': [
+        ('l01', 'En mil novecientos sesenta y tres, Chile fusiló a un hombre...', 0.3, '-2%', '-6Hz'),
+        ('l02', 'que recién en la cárcel había aprendido a leer y a escribir.', 0.7, '+0%', '-6Hz'),
+        ('l03', 'Agosto de mil novecientos sesenta. Nahueltoro, cerca de San Carlos.', 0.4, '+2%', '-5Hz'),
+        ('l04', 'Jorge del Carmen Valenzuela, un campesino analfabeto, hundido en la miseria y el alcohol...', 0.3, '+2%', '-5Hz'),
+        ('l05', 'asesinó a Rosa Rivas y a sus cinco hijos.', 0.8, '-4%', '-6Hz'),
+        ('l06', 'La prensa lo llamó: el Chacal de Nahueltoro. Y el país exigió la pena máxima.', 0.6, '+2%', '-5Hz'),
+        ('l07', 'Pero en la cárcel de Chillán, ocurrió algo inesperado.', 0.5, '+0%', '-5Hz'),
+        ('l08', 'Un sacerdote le enseñó a leer y a escribir. Aprendió a fabricar guitarras.', 0.4, '+2%', '-5Hz'),
+        ('l09', 'Y por primera vez... comprendió lo que había hecho.', 0.8, '-4%', '-6Hz'),
+        ('l10', 'Intelectuales y ciudadanos pidieron el indulto.', 0.35, '+2%', '-5Hz'),
+        ('l11', 'Pero el presidente Jorge Alessandri lo rechazó.', 0.6, '+0%', '-5Hz'),
+        ('l12', 'El treinta de abril de mil novecientos sesenta y tres, fue fusilado en Chillán.', 0.9, '-2%', '-6Hz'),
+        ('l13', '¿A quién fusilaron: al hombre que cometió el crimen... o al hombre en que se había convertido?', 0.7, '-2%', '-5Hz'),
+        ('l14', 'Tú, ¿qué piensas? Comenta.', 1.6, '+0%', '-4Hz'),
+    ],
 }
-VOCES = {'cc01': 'es-CL-LorenzoNeural', 'hc01': 'es-CL-LorenzoNeural'}
+VOCES = {'cc01': 'es-CL-LorenzoNeural', 'hc01': 'es-CL-LorenzoNeural', 'hc02': 'es-CL-LorenzoNeural'}
 INICIO = 0.5  # segundos de aire antes de la primera frase
 
 
