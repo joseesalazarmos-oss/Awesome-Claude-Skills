@@ -273,8 +273,24 @@ EPISODIOS = {
         ('l16', 'Hoy, el Riñihuazo es recordado como una de las mayores hazañas de la ingeniería chilena.', 0.76, '+0%', '-4Hz'),
         ('l17', '¿Conocías esta historia? Comenta.', 1.6, '+0%', '-4Hz'),
     ],
+    'hc04': [
+        ('l01', 'Salieron a marchar por la cordillera con ropa ligera y sin equipo de montaña.', 0.4, '+0%', '-5Hz'),
+        ('l02', 'En pocas horas, el clima desató una de las peores tragedias militares de Chile en tiempos de paz.', 0.8, '-2%', '-6Hz'),
+        ('l03', 'Dieciocho de mayo de dos mil cinco. Volcán Antuco, Región del Biobío.', 0.5, '+0%', '-5Hz'),
+        ('l04', 'Cerca de quinientos conscriptos, la mayoría de apenas dieciocho años...', 0.3, '+0%', '-5Hz'),
+        ('l05', 'recibieron la orden de marchar unos veintiocho kilómetros por los faldeos del volcán, pese al pronóstico de mal tiempo.', 0.7, '+2%', '-5Hz'),
+        ('l06', 'A mitad de camino... cayó de golpe el viento blanco.', 0.6, '-2%', '-6Hz'),
+        ('l07', 'Ráfagas de más de cien kilómetros por hora. Temperaturas bajo cero. Visibilidad... casi nula.', 0.6, '+0%', '-5Hz'),
+        ('l08', 'Desorientados y sin ropa térmica, los jóvenes quedaron atrapados en la nieve.', 0.5, '+0%', '-5Hz'),
+        ('l09', 'Muchos murieron de hipotermia... tratando de proteger a sus compañeros más débiles.', 0.9, '-4%', '-6Hz'),
+        ('l10', 'Cuarenta y cuatro conscriptos y un sargento perdieron la vida.', 0.8, '-4%', '-6Hz'),
+        ('l11', 'Chile entero quedó de luto.', 0.6, '-2%', '-5Hz'),
+        ('l12', 'La tragedia cambió para siempre los protocolos del servicio militar y la seguridad en la alta montaña.', 0.6, '+0%', '-5Hz'),
+        ('l13', 'Hoy, cada dieciocho de mayo, el Día del Soldado Conscripto los recuerda.', 0.7, '-2%', '-4Hz'),
+        ('l14', '¿Crees que se pudo evitar? Comenta.', 1.6, '+0%', '-4Hz'),
+    ],
 }
-VOCES = {'cc01': 'es-CL-LorenzoNeural', 'hc01': 'es-CL-LorenzoNeural', 'hc02': 'es-CL-LorenzoNeural', 'hc03': 'es-CL-LorenzoNeural'}
+VOCES = {'cc01': 'es-CL-LorenzoNeural', 'hc01': 'es-CL-LorenzoNeural', 'hc02': 'es-CL-LorenzoNeural', 'hc03': 'es-CL-LorenzoNeural', 'hc04': 'es-CL-LorenzoNeural'}
 INICIO = 0.5  # segundos de aire antes de la primera frase
 
 
