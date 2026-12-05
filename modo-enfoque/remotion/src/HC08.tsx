@@ -49,7 +49,7 @@ const S2: React.FC<SP> = (p) => {
       <Sky kind="dawn" t={t} />
       <Morro t={t} flag="pe" dark={0.25} />
       {it[0] > 0 && <g transform={`translate(840 1250) scale(${Math.min(1, it[0])})`}><Mine x={0} y={0} s={1.2} /><T y={-80} fs={46} fill={PAPER}>MINAS</T></g>}
-      {it[1] > 0 && <g transform={`translate(560 560) scale(${Math.min(1, it[1])})`}><Cannon x={0} y={0} s={0.9} /><T x={40} y={-120} fs={46} fill={PAPER}>CAÑONES</T></g>}
+      {it[1] > 0 && <g transform={`translate(800 700) scale(${Math.min(1, it[1])})`}><Cannon x={0} y={0} s={0.9} /><T x={40} y={-120} fs={46} fill={PAPER}>CAÑONES</T></g>}
       {it[2] > 0 && <Pill x={540} y={440} k={Math.min(1, it[2])} txt="~2.000 DEFENSORES" fs={52} fill={GOLD} />}
     </Stage>
   );
