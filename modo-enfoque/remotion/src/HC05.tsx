@@ -333,7 +333,7 @@ const S11: React.FC<SP> = (p) => {
   const { t } = useT();
   const a = usePop(wt(p, 4) - 0.15, 9);
   return (
-    <Stage bg={TUNNEL} push={0.08} origin={[800, 1300]} text={<Title y={290} max={130} k={a} fill={CREAM} rot={-2}>AÚN HABÍA QUE SACARLOS</Title>}>
+    <Stage bg={TUNNEL} push={0.04} origin={[540, 900]} text={<Title y={290} max={70} k={a} fill={CREAM} rot={-2}>AÚN HABÍA QUE SACARLOS</Title>}>
       <Section t={t} block={1} />
       <line x1={805} y1={520} x2={805} y2={1170} stroke={GOLD} strokeWidth={6} strokeDasharray="16 14" />
       <OText x={880} y={900} size={70} fill={GOLD} anchor="start">?</OText>
