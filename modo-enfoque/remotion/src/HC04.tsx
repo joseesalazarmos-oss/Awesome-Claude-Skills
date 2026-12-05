@@ -227,7 +227,7 @@ const S6: React.FC<SP> = (p) => {
   const wall = tw(t, hit - 0.2, hit + 0.9, -1300, 0, (x) => x * x);
   const wf = tw(t, hit, hit + 1.2, 0, 1);
   return (
-    <Stage bg={SKY} push={0.05} origin={[540, 1100]} text={<Title y={300} max={128} k={a} fill="#fff" rot={-2}>VIENTO BLANCO</Title>}>
+    <Stage bg={SKY} push={0.05} origin={[540, 1100]} text={<Title y={300} max={104} k={a} fill="#fff" rot={-2}>VIENTO BLANCO</Title>}>
       <rect width={1080} height={1920} fill={SKY} />
       <Mountain />
       {Array.from({ length: 5 }).map((_, i) => {
