@@ -223,7 +223,7 @@ const S10: React.FC<SP> = (p) => {
         <g transform={`translate(540 1000) scale(${Math.min(1, nm)})`}>
           <rect x={-420} y={-120} width={840} height={240} rx={18} fill={PAPER} stroke={C.ink} strokeWidth={10} />
           <OText x={0} y={-30} size={78} fill={RED}>JORGE</OText>
-          <OText x={0} y={64} size={70} fill={C.ink}>MARTÍNEZ ARÉVALO</OText>
+          <OText x={0} y={64} size={70} fill="#4aa3df">MARTÍNEZ ARÉVALO</OText>
         </g>
       ) : null
     }>
