@@ -289,8 +289,26 @@ EPISODIOS = {
         ('l13', 'Hoy, cada dieciocho de mayo, el Día del Soldado Conscripto los recuerda.', 0.7, '-2%', '-4Hz'),
         ('l14', '¿Crees que se pudo evitar? Comenta.', 1.6, '+0%', '-4Hz'),
     ],
+    'hc05': [
+        ('l01', 'Una roca de setecientas mil toneladas selló la salida de una mina en el desierto de Atacama.', 0.4, '+0%', '-5Hz'),
+        ('l02', 'Durante diecisiete días, el mundo entero los dio por muertos.', 0.8, '-3%', '-6Hz'),
+        ('l03', 'Cinco de agosto de dos mil diez. Mina San José, cerca de Copiapó.', 0.4, '+0%', '-5Hz'),
+        ('l04', 'Un derrumbe masivo dejó atrapados a treinta y tres mineros, a unos setecientos metros bajo tierra.', 0.5, '+2%', '-5Hz'),
+        ('l05', 'En el refugio quedaban raciones de atún, leche y agua... para un par de días.', 0.6, '+0%', '-5Hz'),
+        ('l06', 'Arriba, las máquinas perforaban a ciegas, buscando un espacio del tamaño de una habitación.', 0.4, '+2%', '-5Hz'),
+        ('l07', 'Abajo, los mineros racionaron la comida: un par de cucharadas de atún... cada cuarenta y ocho horas.', 0.7, '+0%', '-5Hz'),
+        ('l08', 'Hasta que el veintidós de agosto, una sonda volvió a la superficie con un papel amarrado.', 0.4, '+0%', '-5Hz'),
+        ('l09', 'Escrito con plumón rojo, decía: Estamos bien en el refugio los treinta y tres.', 0.7, '-2%', '-4Hz'),
+        ('l10', 'Chile entero estalló de alegría.', 0.4, '+2%', '-3Hz'),
+        ('l11', 'Pero aún había que sacarlos.', 0.4, '+0%', '-5Hz'),
+        ('l12', 'Se perforó un ducto de rescate, y bajó la cápsula Fénix dos.', 0.5, '+0%', '-5Hz'),
+        ('l13', 'El trece de octubre, después de sesenta y nueve días, los treinta y tres salieron con vida.', 0.6, '-2%', '-4Hz'),
+        ('l14', 'Millones de personas lo vieron en vivo, en todo el mundo.', 0.4, '+0%', '-4Hz'),
+        ('l15', 'Fue uno de los rescates mineros más impresionantes de la historia.', 0.6, '+0%', '-4Hz'),
+        ('l16', '¿Dónde estabas tú ese día? Comenta.', 1.6, '+0%', '-4Hz'),
+    ],
 }
-VOCES = {'cc01': 'es-CL-LorenzoNeural', 'hc01': 'es-CL-LorenzoNeural', 'hc02': 'es-CL-LorenzoNeural', 'hc03': 'es-CL-LorenzoNeural', 'hc04': 'es-CL-LorenzoNeural'}
+VOCES = {'cc01': 'es-CL-LorenzoNeural', 'hc01': 'es-CL-LorenzoNeural', 'hc02': 'es-CL-LorenzoNeural', 'hc03': 'es-CL-LorenzoNeural', 'hc04': 'es-CL-LorenzoNeural', 'hc05': 'es-CL-LorenzoNeural'}
 INICIO = 0.5  # segundos de aire antes de la primera frase
 
 

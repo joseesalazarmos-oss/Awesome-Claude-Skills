@@ -18,7 +18,7 @@ export const rnd = (i: number) => { const x = Math.sin(i * 127.1 + 311.7) * 4375
 
 /* ================= personajes ================= */
 export type Face = 'determined' | 'angry' | 'shock' | 'pain' | 'neutral' | 'proud' | 'sad' | 'tear';
-export type Outfit = 'mapuche' | 'soldado' | 'gobernador' | 'campesino' | 'cura' | 'obrero' | 'ingeniero' | 'conscripto';
+export type Outfit = 'mapuche' | 'soldado' | 'gobernador' | 'campesino' | 'cura' | 'obrero' | 'ingeniero' | 'conscripto' | 'minero';
 export type Hands = 'hand' | 'wrap' | 'blade';
 
 const Head: React.FC<{ o: Outfit; skin: string; face: Face; look?: number; v?: number }> = ({ o, skin, face, look = 0, v = 0 }) => {
@@ -36,7 +36,7 @@ const Head: React.FC<{ o: Outfit; skin: string; face: Face; look?: number; v?: n
           {[-44, -14, 16, 46].map((x) => <rect key={x} x={x - 5} y={-40 + Math.abs(x) * 0.12} width={10} height={10} fill={GOLD} transform={`rotate(45 ${x} ${-35 + Math.abs(x) * 0.12})`} />)}
         </g>
       )}
-      {(o === 'campesino' || o === 'cura' || o === 'obrero' || o === 'ingeniero' || o === 'conscripto') && (
+      {(o === 'campesino' || o === 'cura' || o === 'obrero' || o === 'ingeniero' || o === 'conscripto' || o === 'minero') && (
         <path d="M -78 -10 Q -84 -92 0 -94 Q 84 -92 78 -10 Q 60 -52 0 -54 Q -60 -52 -78 -10 Z" fill={hair} stroke={C.ink} strokeWidth={7} strokeLinejoin="round" />
       )}
       {(o === 'soldado' || o === 'gobernador') && (
@@ -88,6 +88,14 @@ const Head: React.FC<{ o: Outfit; skin: string; face: Face; look?: number; v?: n
           <path d="M -40 -96 Q 0 -110 40 -96" stroke="#3c4530" strokeWidth={6} fill="none" />
         </g>
       )}
+      {o === 'minero' && (
+        <g>
+          <path d="M -84 -34 Q -84 -120 0 -122 Q 84 -120 84 -34 Z" fill="#f1efe8" stroke={C.ink} strokeWidth={8} strokeLinejoin="round" />
+          <path d="M -104 -30 Q 0 -46 104 -30 L 100 -18 Q 0 -32 -100 -18 Z" fill="#d6d3c8" stroke={C.ink} strokeWidth={6} strokeLinejoin="round" />
+          <circle cx={0} cy={-80} r={24} fill="#fff3b0" stroke={C.ink} strokeWidth={6} />
+          <circle cx={0} cy={-80} r={12} fill="#fffbe0" />
+        </g>
+      )}
       {(o === 'obrero' || o === 'ingeniero') && (
         <g>
           <path d="M -84 -34 Q -84 -120 0 -122 Q 84 -120 84 -34 Z" fill={o === 'obrero' ? '#f2b631' : '#f1efe8'} stroke={C.ink} strokeWidth={8} strokeLinejoin="round" />
@@ -110,7 +118,7 @@ export const Person: React.FC<{
   x: number; y: number; s?: number; o?: Outfit; v?: number; pose?: PPose; face?: Face; rot?: number; flip?: boolean;
   hands?: Hands; look?: number; hold?: React.ReactNode; front?: React.ReactNode; legs?: boolean; shine?: number; dark?: number;
 }> = ({ x, y, s = 1, o = 'mapuche', v = 0, pose = {}, face = 'neutral', rot = 0, flip, hands = 'hand', look = 0, hold, front, legs = true, shine = 0, dark = 0 }) => {
-  const skin = o === 'mapuche' ? ['#A86B44', '#9A6240', '#B57A50'][v % 3] : o === 'campesino' ? '#C48C60' : (o === 'obrero' || o === 'conscripto') ? ['#C48C60', '#B07A52', '#D7A57C'][v % 3] : ['#E7C3A0', '#DDB591', '#EDCCAA'][v % 3];
+  const skin = o === 'mapuche' ? ['#A86B44', '#9A6240', '#B57A50'][v % 3] : o === 'campesino' ? '#C48C60' : (o === 'obrero' || o === 'conscripto' || o === 'minero') ? ['#C48C60', '#B07A52', '#D7A57C'][v % 3] : ['#E7C3A0', '#DDB591', '#EDCCAA'][v % 3];
   const la = pose.la ?? [-14, -6], ra = pose.ra ?? [14, 6], ll = pose.ll ?? [-4, 0], rl = pose.rl ?? [4, 0];
   const LS: P = [-72, -168], RS: P = [72, -168];
   const fl = hands === 'hand' ? 76 : 62;
@@ -119,8 +127,8 @@ export const Person: React.FC<{
   const LH: P = [-36, -10], RH: P = [36, -10];
   const lk = step(LH, ll[0], 92), lf = step(lk, ll[1], 88);
   const rk = step(RH, rl[0], 92), rf = step(rk, rl[1], 88);
-  const sleeve = o === 'mapuche' ? skin : o === 'soldado' ? '#8e2a2a' : o === 'campesino' ? '#8a7a64' : o === 'cura' ? '#15151a' : o === 'obrero' ? '#2f5a46' : o === 'conscripto' ? '#5a6644' : o === 'ingeniero' ? '#8a7a62' : '#22222b';
-  const pants = o === 'mapuche' ? '#4a3424' : o === 'soldado' ? '#6b2222' : o === 'campesino' ? '#4a4038' : o === 'obrero' ? '#3a3a42' : o === 'conscripto' ? '#4f5a3a' : o === 'ingeniero' ? '#4a4438' : '#22222b';
+  const sleeve = o === 'mapuche' ? skin : o === 'soldado' ? '#8e2a2a' : o === 'campesino' ? '#8a7a64' : o === 'cura' ? '#15151a' : o === 'obrero' ? '#2f5a46' : o === 'conscripto' ? '#5a6644' : o === 'minero' ? '#e07a2a' : o === 'ingeniero' ? '#8a7a62' : '#22222b';
+  const pants = o === 'mapuche' ? '#4a3424' : o === 'soldado' ? '#6b2222' : o === 'campesino' ? '#4a4038' : o === 'obrero' ? '#3a3a42' : o === 'conscripto' ? '#4f5a3a' : o === 'minero' ? '#c96a20' : o === 'ingeniero' ? '#4a4438' : '#22222b';
   const end = (e: P, h: P, k: number) => {
     if (hands === 'hand') return <circle cx={h[0]} cy={h[1]} r={21} fill={skin} stroke={C.ink} strokeWidth={6} />;
     const dx = h[0] - e[0], dy = h[1] - e[1], L = Math.hypot(dx, dy) || 1, ux = dx / L, uy = dy / L;
@@ -185,6 +193,13 @@ export const Person: React.FC<{
           <path d="M -98 -178 Q 0 -198 98 -178 L 116 10 Q 0 24 -116 10 Z" fill="#2f5a46" stroke={C.ink} strokeWidth={8} strokeLinejoin="round" />
           <path d="M 0 -186 V 14" stroke="#1e3a2e" strokeWidth={6} />
           <path d="M -40 -190 L 0 -150 L 40 -190" fill="none" stroke={C.ink} strokeWidth={7} />
+        </g>
+      )}
+      {o === 'minero' && (
+        <g>
+          <path d="M -96 -178 Q 0 -198 96 -178 L 114 -4 Q 0 10 -114 -4 Z" fill="#e07a2a" stroke={C.ink} strokeWidth={8} strokeLinejoin="round" />
+          <path d="M -108 -70 L 108 -70" stroke="#e8e8e0" strokeWidth={14} />
+          <path d="M -60 -184 L -60 -6 M 60 -184 L 60 -6" stroke="#e8e8e0" strokeWidth={12} />
         </g>
       )}
       {o === 'conscripto' && (
