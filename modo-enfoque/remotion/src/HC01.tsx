@@ -18,7 +18,7 @@ export const rnd = (i: number) => { const x = Math.sin(i * 127.1 + 311.7) * 4375
 
 /* ================= personajes ================= */
 export type Face = 'determined' | 'angry' | 'shock' | 'pain' | 'neutral' | 'proud' | 'sad' | 'tear';
-export type Outfit = 'mapuche' | 'soldado' | 'gobernador' | 'campesino' | 'cura' | 'obrero' | 'ingeniero' | 'conscripto' | 'minero' | 'linea' | 'peruano';
+export type Outfit = 'mapuche' | 'soldado' | 'gobernador' | 'campesino' | 'cura' | 'obrero' | 'ingeniero' | 'conscripto' | 'minero' | 'linea' | 'peruano' | 'civil';
 export type Hands = 'hand' | 'wrap' | 'blade';
 
 const Head: React.FC<{ o: Outfit; skin: string; face: Face; look?: number; v?: number }> = ({ o, skin, face, look = 0, v = 0 }) => {
@@ -36,7 +36,7 @@ const Head: React.FC<{ o: Outfit; skin: string; face: Face; look?: number; v?: n
           {[-44, -14, 16, 46].map((x) => <rect key={x} x={x - 5} y={-40 + Math.abs(x) * 0.12} width={10} height={10} fill={GOLD} transform={`rotate(45 ${x} ${-35 + Math.abs(x) * 0.12})`} />)}
         </g>
       )}
-      {(o === 'campesino' || o === 'cura' || o === 'obrero' || o === 'ingeniero' || o === 'conscripto' || o === 'minero' || o === 'linea' || o === 'peruano') && (
+      {(o === 'campesino' || o === 'cura' || o === 'civil' || o === 'obrero' || o === 'ingeniero' || o === 'conscripto' || o === 'minero' || o === 'linea' || o === 'peruano') && (
         <path d="M -78 -10 Q -84 -92 0 -94 Q 84 -92 78 -10 Q 60 -52 0 -54 Q -60 -52 -78 -10 Z" fill={hair} stroke={C.ink} strokeWidth={7} strokeLinejoin="round" />
       )}
       {(o === 'soldado' || o === 'gobernador') && (
@@ -134,7 +134,7 @@ export const Person: React.FC<{
   const LH: P = [-36, -10], RH: P = [36, -10];
   const lk = step(LH, ll[0], 92), lf = step(lk, ll[1], 88);
   const rk = step(RH, rl[0], 92), rf = step(rk, rl[1], 88);
-  const sleeve = o === 'mapuche' ? skin : o === 'soldado' ? '#8e2a2a' : o === 'campesino' ? '#8a7a64' : o === 'cura' ? '#15151a' : o === 'obrero' ? '#2f5a46' : o === 'conscripto' ? '#5a6644' : o === 'minero' ? '#e07a2a' : o === 'linea' ? '#1f2d55' : o === 'peruano' ? '#cdbf9c' : o === 'ingeniero' ? '#8a7a62' : '#22222b';
+  const sleeve = o === 'mapuche' ? skin : o === 'soldado' ? '#8e2a2a' : o === 'campesino' ? '#8a7a64' : o === 'cura' ? '#15151a' : o === 'civil' ? '#3b3430' : o === 'obrero' ? '#2f5a46' : o === 'conscripto' ? '#5a6644' : o === 'minero' ? '#e07a2a' : o === 'linea' ? '#1f2d55' : o === 'peruano' ? '#cdbf9c' : o === 'ingeniero' ? '#8a7a62' : '#22222b';
   const pants = o === 'mapuche' ? '#4a3424' : o === 'soldado' ? '#6b2222' : o === 'campesino' ? '#4a4038' : o === 'obrero' ? '#3a3a42' : o === 'conscripto' ? '#4f5a3a' : o === 'minero' ? '#c96a20' : o === 'linea' ? '#a8322a' : o === 'peruano' ? '#e9e4d6' : o === 'ingeniero' ? '#4a4438' : '#22222b';
   const end = (e: P, h: P, k: number) => {
     if (hands === 'hand') return <circle cx={h[0]} cy={h[1]} r={21} fill={skin} stroke={C.ink} strokeWidth={6} />;
@@ -233,6 +233,15 @@ export const Person: React.FC<{
           <path d="M -24 -190 L 0 -130 L 24 -190 Z" fill="#f1efe8" stroke={C.ink} strokeWidth={5} />
           <path d="M -6 -170 L 6 -170 L 10 -110 L 0 -98 L -10 -110 Z" fill="#3a3a5a" />
           <path d="M -40 -186 L -12 -120 M 40 -186 L 12 -120" stroke="#5f523e" strokeWidth={7} />
+        </g>
+      )}
+      {o === 'civil' && (
+        <g>
+          <path d="M -86 -178 Q 0 -196 86 -178 Q 98 -60 100 70 Q 0 84 -100 70 Q -98 -60 -86 -178 Z" fill="#3b3430" stroke={C.ink} strokeWidth={8} strokeLinejoin="round" />
+          <path d="M -30 -190 L 0 -110 L 30 -190 Z" fill="#f1efe8" stroke={C.ink} strokeWidth={5} />
+          <path d="M -22 -178 L 0 -168 L 22 -178 L 22 -160 L 0 -168 L -22 -160 Z" fill="#111" stroke={C.ink} strokeWidth={3} />
+          <path d="M -34 -188 L -6 -104 M 34 -188 L 6 -104" stroke="#2a2420" strokeWidth={7} />
+          {[-90, -60, -30].map((y) => <circle key={y} cx={14} cy={y} r={5} fill="#8a7a5a" />)}
         </g>
       )}
       {o === 'cura' && (

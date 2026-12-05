@@ -256,7 +256,7 @@ const S12: React.FC<SP> = (p) => {
       <path d={`M 220 1120 L 220 1040 L 1000 1040`} stroke="#c9752a" strokeWidth={8} fill="none" strokeDasharray={`${1200 * w} 1200`} />
       <path d={`M 480 1240 L 480 1040 M 740 1120 L 740 1040`} stroke="#c9752a" strokeWidth={8} fill="none" opacity={w} />
       <g transform="translate(1000 1040)" opacity={w}><rect x={-40} y={-40} width={80} height={80} rx={10} fill="#5a4030" stroke={C.ink} strokeWidth={6} /><path d="M -14 -24 L 6 -2 L -8 2 L 14 24" stroke={GOLD} strokeWidth={8} fill="none" /></g>
-      <Person x={800} y={880} s={0.62} o="cura" v={1} face="determined" look={-1} pose={{ la: [40, 100], ra: [40, 110] }} />
+      <Person x={800} y={880} s={0.62} o="civil" v={1} face="determined" look={-1} pose={{ la: [40, 100], ra: [40, 110] }} />
     </Stage>
   );
 };
@@ -292,7 +292,7 @@ const S14: React.FC<SP> = (p) => {
     }>
       <Desert t={t} kind="day" h={1150} />
       <Soldier x={250} y={1480} s={0.7} side="cl" pose="stand" v={1} />
-      <Person x={540} y={1480} s={0.7} o="cura" v={1} face="sad" pose={{ la: [-14, -6], ra: [14, 6] }} />
+      <Person x={540} y={1480} s={0.7} o="civil" v={1} face="sad" pose={{ la: [-14, -6], ra: [14, 6] }} />
       <Soldier x={830} y={1480} s={0.7} side="cl" pose="stand" v={2} flip />
       {pl > 0 && (
         <g transform={`translate(540 800) rotate(-4) scale(${Math.min(1, pl)})`}>
@@ -410,8 +410,9 @@ const S20: React.FC<SP> = (p) => {
     }>
       <Sky kind="dusk" t={t} />
       <Morro t={t} flag="pe" top={820} />
-      <Person x={wx} y={1370} s={0.6} o="cura" v={1} flip face="neutral" pose={{ la: [-14, -6], ra: [-150, -170], ll: [Math.sin(t * 6) * 18, 0], rl: [-Math.sin(t * 6) * 18, 0] }} />
+      <Person x={wx} y={1370} s={0.6} o="civil" v={1} flip face="neutral" pose={{ la: [-14, -6], ra: [-150, -170], ll: [Math.sin(t * 6) * 18, 0], rl: [-Math.sin(t * 6) * 18, 0] }} />
       <g transform={`translate(${wx - 70} 1100)`}>
+        <rect x={-4} y={-6} width={8} height={130} fill="#5a4030" />
         <path d={`M 0 0 Q -50 ${10 + Math.sin(t * 5) * 8} -100 0 L -100 70 Q -50 ${80 + Math.sin(t * 5 + 1) * 8} 0 70 Z`} fill="#fff" stroke={C.ink} strokeWidth={5} />
       </g>
     </Stage>
