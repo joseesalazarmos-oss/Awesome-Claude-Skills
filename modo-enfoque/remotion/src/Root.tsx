@@ -24,6 +24,7 @@ import { HC08, HC08_DURATION } from './HC08';
 import { HC09, HC09_DURATION } from './HC09';
 import { HC10, HC10_DURATION } from './HC10';
 import { HC11, HC11_DURATION } from './HC11';
+import { HC12, HC12_DURATION } from './HC12';
 import { C02, C02_DURATION } from './C02';
 import { C03, C03_DURATION } from './C03';
 
@@ -48,6 +49,7 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="HC09" component={HC09} durationInFrames={HC09_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="HC10" component={HC10} durationInFrames={HC10_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="HC11" component={HC11} durationInFrames={HC11_DURATION} fps={30} width={1080} height={1920} />
+      <Composition id="HC12" component={HC12} durationInFrames={HC12_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="CC01" component={CC01} durationInFrames={CC01_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="C01-3D" component={C01_3D} durationInFrames={C01_3D_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="C02-3D" component={C02_3D} durationInFrames={C02_3D_DURATION} fps={30} width={1080} height={1920} />

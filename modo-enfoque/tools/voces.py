@@ -505,8 +505,27 @@ EPISODIOS = {
         ('l29', 'Dieciséis regiones, cientos de islas... y un pedazo de hielo en el fin del mundo.', 0.6, '-4%', '-5Hz'),
         ('l30', '¿Cuál de estos lugares te gustaría conocer? Déjalo en los comentarios, y síguenos en Chile Contado.', 0.6, '+0%', '-4Hz'),
     ],
+    'hc12': [
+        ('l01', 'Era el ministro mejor evaluado del gobierno. Y en veinticinco minutos... quedó fuera.', 0.6, '+2%', '-5Hz'),
+        ('l02', 'Esto es Chile Contado. Hoy: la salida de Iván Poduje del Ministerio de Vivienda.', 0.5, '+8%', '-4Hz'),
+        ('l03', 'Viernes cuatro de diciembre. Tras una reunión de unos veinticinco minutos en La Moneda, el presidente José Antonio Kast le pide la renuncia.', 0.4, '+8%', '-4Hz'),
+        ('l04', 'El detonante: una entrevista en El Mercurio.', 0.3, '+8%', '-4Hz'),
+        ('l05', 'La Dirección de Presupuestos, la Dipres, había informado que Vivienda ejecutó solo el cuarenta y siete coma cinco por ciento de su inversión hasta octubre.', 0.3, '+8%', '-4Hz'),
+        ('l06', 'Poduje respondió que esos datos estaban malos. Según él, la cifra real era sesenta y siete coma tres por ciento.', 0.3, '+8%', '-4Hz'),
+        ('l07', 'Y criticó con dureza al director de Presupuestos, José Pablo Gómez.', 0.3, '+8%', '-4Hz'),
+        ('l08', 'Desde el gobierno respondieron que la cifra se mide igual para todos los ministerios.', 0.4, '+8%', '-4Hz'),
+        ('l09', 'Pero el choque no era nuevo.', 0.3, '+2%', '-5Hz'),
+        ('l10', 'En abril, frente a los recortes del ministro de Hacienda, Jorge Quiroz, Poduje dijo que Quiroz era «un ministro más».', 0.3, '+8%', '-4Hz'),
+        ('l11', 'En junio lo volvió a criticar en público. Y en octubre tuvo que pedir disculpas por llamar «loco» al presidente argentino, Javier Milei.', 0.3, '+8%', '-4Hz'),
+        ('l12', 'La Moneda ya lo había llamado al orden.', 0.4, '+8%', '-4Hz'),
+        ('l13', 'Esa noche, el vocero Gonzalo Arenas lo resumió así: las diferencias se deben trabajar internamente.', 0.4, '+8%', '-4Hz'),
+        ('l14', 'La paradoja: según Cadem, Poduje tenía un cincuenta y uno por ciento de aprobación. Uno de los ministros mejor evaluados.', 0.3, '+8%', '-4Hz'),
+        ('l15', 'La oposición criticó la decisión y apuntó contra Hacienda.', 0.3, '+8%', '-4Hz'),
+        ('l16', 'Es el cuarto ministro que sale del gabinete desde marzo. Mientras se define su reemplazo, asume como subrogante la subsecretaria Natalia Aguilar.', 0.5, '+8%', '-4Hz'),
+        ('l17', '¿Fue la decisión correcta, o el gobierno perdió a su ministro más popular? Déjalo en los comentarios, y síguenos en Chile Contado.', 0.5, '+8%', '-4Hz'),
+    ],
 }
-VOCES = {'cc01': 'es-CL-LorenzoNeural', 'hc01': 'es-CL-LorenzoNeural', 'hc02': 'es-CL-LorenzoNeural', 'hc03': 'es-CL-LorenzoNeural', 'hc04': 'es-CL-LorenzoNeural', 'hc05': 'es-CL-LorenzoNeural', 'hc06': 'es-CL-LorenzoNeural', 'hc07': 'es-CL-LorenzoNeural', 'hc08': 'es-CL-LorenzoNeural', 'hc09': 'es-CL-LorenzoNeural', 'hc10': 'es-CL-LorenzoNeural', 'hc11': 'es-CL-LorenzoNeural'}
+VOCES = {'cc01': 'es-CL-LorenzoNeural', 'hc01': 'es-CL-LorenzoNeural', 'hc02': 'es-CL-LorenzoNeural', 'hc03': 'es-CL-LorenzoNeural', 'hc04': 'es-CL-LorenzoNeural', 'hc05': 'es-CL-LorenzoNeural', 'hc06': 'es-CL-LorenzoNeural', 'hc07': 'es-CL-LorenzoNeural', 'hc08': 'es-CL-LorenzoNeural', 'hc09': 'es-CL-LorenzoNeural', 'hc10': 'es-CL-LorenzoNeural', 'hc11': 'es-CL-LorenzoNeural', 'hc12': 'es-CL-LorenzoNeural'}
 INICIO = 0.5  # segundos de aire antes de la primera frase
 
 
