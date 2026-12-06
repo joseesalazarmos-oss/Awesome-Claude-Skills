@@ -332,7 +332,7 @@ const S7: React.FC<SP> = (p) => {
 const S8: React.FC<SP> = (p) => {
   const { t } = useT();
   const a = usePop(0.05, 9);
-  const ks = [0, 1, 2, 3, 4, 5].map((i) => popLite(t, wt(p, 9) - 0.2 + i * 0.12));
+  const ks = [0, 1, 2, 3, 4, 5].map((i) => popLite(t, 0.15 + i * 0.12));
   return (
     <Stage bg={BG} push={0.03} origin={[540, 900]} text={
       <g>
@@ -494,8 +494,8 @@ const S13: React.FC<SP> = (p) => {
 /* l14 La paradoja: según Cadem, 51 % de aprobación. Uno de los ministros mejor evaluados. */
 const S14: React.FC<SP> = (p) => {
   const { t } = useT();
-  const a = usePop(0.05, 9), b = usePop(wt(p, 3) - 0.1, 9), st = usePop(wt(p, 17) - 0.1, 10);
-  const v = tw(t, wt(p, 7), wt(p, 12), 0, 1);
+  const a = usePop(0.05, 9), b = usePop(0.15, 9), st = usePop(wt(p, 17) - 0.1, 10);
+  const v = tw(t, 0.3, wt(p, 12), 0, 1);
   return (
     <Stage bg={BG} push={0.03} origin={[540, 900]} text={
       <g>
